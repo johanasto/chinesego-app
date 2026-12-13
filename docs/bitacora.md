@@ -17,13 +17,18 @@ Formato: fecha · decisión · por qué · qué cambia.
 | 2026-12-13 | **Empezar a construir ya** y refinar sobre la marcha, con esta bitácora. | Los problemas importantes solo aparecen probando en el teléfono. | Se ejecuta el PASO 0 de la v3.1. |
 | 2026-12-13 | Licencias: orden desde el día uno (fuente y licencia por ítem, CEDICT aparte, Arphic incluido, fuentes renombradas, pantalla de créditos). Revisión legal antes de cobrar. | Es barato hacerlo ahora y caro después. | P6, P12. |
 
+| 2026-12-13 | La v0.1 sale con **todo HSK 1** (300 palabras + ~100 chunks ≈ 400 ítems). | Preferencia del usuario: tener el nivel completo desde el principio. | spec 001-mvp, RF-03.1. Fecha realista ≈ 21-02-2027. |
+| 2026-12-13 | Sin revisor nativo por ahora: el contenido sale como `revisado-ia` con aviso visible. | No hay un nativo disponible; se mantiene el costo cero. | spec RF-03.2 y SC-007. |
+| 2026-12-13 | **Pruebas según ISTQB** (CTFL v4.0) y **arquitectura limpia** como reglas del proyecto. Constitución 1.0.0 → 1.1.0 (XI ampliado, V ampliado, XIV nuevo, DoR/DoD y defectos). | Petición del usuario: actuar como QA senior y arquitecto. | Nuevos docs/estrategia-pruebas.md y docs/guia-arquitectura-y-codigo.md. |
+| 2026-12-13 | Revisión de la spec como QA: nuevos RNF-11 a RNF-14, RF-18.1, SC-008, casos límite (medianoche, reloj atrasado, cierre durante guardado, letra al 200 %) e importación con versión de formato y límite de 20 MB. | Huecos de fiabilidad, seguridad, accesibilidad y trazabilidad. | spec 001-mvp. |
+
 ## 2. Ideas y ajustes pendientes
 
 Todo lo que surja al probar. Se asigna a una versión cuando se decide.
 
 | Fecha | Idea o ajuste | Origen | Versión propuesta | Estado |
 |---|---|---|---|---|
-| 2026-12-13 | ¿Hay un revisor nativo disponible ~30 min/semana? Si no, el contenido queda `revisado-ia` con aviso. | Auditoría | — | Pregunta abierta |
+| 2026-12-13 | Buscar un revisor nativo (amigo o intercambio de idiomas gratuito) para ir pasando ítems a `verificado-nativo`. | Auditoría | cualquier versión | Idea abierta |
 | 2026-12-13 | Crear los subagentes `linguista-nativo`, `revisor-diseno` y `revisor-arquitectura` (propuesta en auditoria/02). | Auditoría | v0.1 | Pregunta abierta |
 | 2026-12-13 | ¿Reinstalar Spec Kit desde la versión estable 1.5.0 en lugar de la de desarrollo? | Instalación | — | Pendiente |
 

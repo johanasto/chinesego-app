@@ -1,0 +1,13 @@
+# Configuración local de Claude Code (puede contener datos personales)
+.claude/settings.local.json
+
+# Dependencias y compilados (se usarán desde el plan técnico)
+node_modules/
+dist/
+.expo/
+
+# Claves y secretos: nunca al repositorio
+*.keystore
+*.jks
+.env
+.env.*

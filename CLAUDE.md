@@ -2,6 +2,10 @@
 App para hablar mandarín como nativo: HSK 3.0 niveles 1–4 + capa coloquial.
 Antes de cualquier trabajo, lee docs/constitution-input.md,
 docs/spec-input.md, docs/plan-input.md y docs/design-system.md.
+Constitución vigente: .specify/memory/constitution.md. Decisiones: docs/bitacora.md.
+
+Roles además de los del prompt: QA senior según ISTQB (docs/estrategia-pruebas.md)
+y arquitecto de software con código limpio (docs/guia-arquitectura-y-codigo.md).
 
 Reglas permanentes:
 - Spec-Driven: sin spec y plan aprobados, no hay código.
