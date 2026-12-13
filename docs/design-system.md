@@ -14,7 +14,7 @@ pincel. Todo lo demás, sobrio.
 | bg             | #E9EEEB     | #1C2530     | Fondo                   |
 | surface-raised | #F7F9F8     | #26313E     | Tarjetas, burbujas      |
 | border         | #C9D2CE     | #44505E     | Bordes decorativos      |
-| border-strong  | [NECESITA CLARIFICACIÓN: valor ≥ 3:1] | [ídem] | Bordes que informan |
+| border-strong  | #6F7C78     | #7D8A99     | Bordes que informan (3,70 y 4,40:1 sobre bg) |
 | text           | #1B1F22     | #E8E4DA     | Texto principal         |
 | text-secondary | #55605C     | #A7A29A     | Texto de apoyo          |
 | primary · 青   | #1F4A46     | #8FCFC0     | Botón principal         |
@@ -22,13 +22,13 @@ pincel. Todo lo demás, sobrio.
 | farol (fill)   | #E0B45A     | #E0B45A     | Burbuja del usuario (en claro, con borde ≥ 3:1) |
 | farol (texto)  | #7E5605     | #E0B45A     | Etiquetas "más natural" |
 | on-farol       | #3A2A08     | #3A2A08     | Texto sobre farol       |
-| sello · 朱砂   | #B5352B     | [NECESITA CLARIFICACIÓN: ≈ #D0493E o borde claro; hoy 2,59:1] | Sellos (texto #F3E9E4) |
+| sello · 朱砂   | #B5352B     | #D9584C     | Sellos. Texto: #F3E9E4 en claro; #1C2530 en oscuro (4,02:1, texto grande ≥ 24 px) |
 
 ## Tonos (siempre con su curva; colores exclusivos de los tonos)
 | Tono   | Claro   | Oscuro  | Curva                 |
 |--------|---------|---------|-----------------------|
-| 1      | [NECESITA CLARIFICACIÓN: distinto de 朱砂] | #F08A7E | Alta y plana |
-| 2      | [NECESITA CLARIFICACIÓN: distinto de farol] | [ídem] | Sube |
+| 1      | #9C2257 (baya) | #F08A7E | Alta y plana |
+| 2      | #64449A (violeta) | #B9A2F0 | Sube |
 | 3      | #2E6B4F | #7CC4A0 | Baja y vuelve a subir |
 | 4      | #2A4A7A | #8EB4F0 | Cae                   |
 | neutro | #6A5D48 | #A7A29A | Punto                 |

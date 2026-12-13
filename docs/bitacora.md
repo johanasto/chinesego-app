@@ -21,6 +21,8 @@ Formato: fecha · decisión · por qué · qué cambia.
 | 2026-12-13 | Sin revisor nativo por ahora: el contenido sale como `revisado-ia` con aviso visible. | No hay un nativo disponible; se mantiene el costo cero. | spec RF-03.2 y SC-007. |
 | 2026-12-13 | **Pruebas según ISTQB** (CTFL v4.0) y **arquitectura limpia** como reglas del proyecto. Constitución 1.0.0 → 1.1.0 (XI ampliado, V ampliado, XIV nuevo, DoR/DoD y defectos). | Petición del usuario: actuar como QA senior y arquitecto. | Nuevos docs/estrategia-pruebas.md y docs/guia-arquitectura-y-codigo.md. |
 | 2026-12-13 | Revisión de la spec como QA: nuevos RNF-11 a RNF-14, RF-18.1, SC-008, casos límite (medianoche, reloj atrasado, cierre durante guardado, letra al 200 %) e importación con versión de formato y límite de 20 MB. | Huecos de fiabilidad, seguridad, accesibilidad y trazabilidad. | spec 001-mvp. |
+| 2026-12-13 | **Plan técnico 001-mvp (propuesta)**: Expo 58 con web de una sola página, SQLite en ambas plataformas, EAS con `fingerprint`, Cloudflare Pages, Jest + Playwright, zustand y pipeline ofou/HSK3.0 + pypinyin + MeloTTS o Kokoro. | Investigación verificada (research.md). | ADR 0001–0007, plan.md. |
+| 2026-12-13 | Colores pendientes del design-system: border-strong #6F7C78 / #7D8A99, sello oscuro #D9584C (texto #1C2530), tono 1 claro #9C2257, tono 2 #64449A / #B9A2F0. | Cumplen el contraste calculado; distintos de 朱砂 y farol. | Pendiente de verlos en pantalla. |
 
 ## 2. Ideas y ajustes pendientes
 

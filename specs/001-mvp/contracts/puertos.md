@@ -1,0 +1,83 @@
+# Contrato: puertos (interfaces internas)
+
+Los puertos los define el dominio o la aplicación; los adaptadores los implementan.
+Cada puerto tiene **una prueba de contrato** que pasan tanto su adaptador real como su
+doble de prueba (principio de Liskov; docs/estrategia-pruebas.md §4).
+
+Firmas en TypeScript conceptual: `Result<T, E>` = éxito con `T` o error tipado `E`.
+
+```ts
+// platform
+interface ClockPort { now(): Instant; today(): LocalDate }            // nunca Date.now() en el dominio
+interface IdPort { newId(): string }
+
+// review
+interface ReviewCardRepository {
+  getDue(learnerId: LearnerId, until: Instant): Promise<ReviewCard[]>
+  get(learnerId: LearnerId, itemId: ItemId): Promise<ReviewCard | null>
+  saveAnswer(card: ReviewCard, log: ReviewLog): Promise<Result<void, StorageError>> // atómico (RNF-11)
+  setSuspended(learnerId: LearnerId, itemIds: ItemId[], suspended: boolean): Promise<void>
+}
+
+// curriculum
+interface ContentRepository {
+  getItem(id: ItemId): Promise<Item | null>
+  listUnits(level: Level): Promise<Unit[]>
+  listNewItems(learnerId: LearnerId, limit: number, opts: { slang: boolean }): Promise<Item[]>
+  contentVersion(): Promise<string>
+}
+
+// learner-pace / progress
+interface LearnerRepository { get(): Promise<Learner | null>; save(l: Learner): Promise<void> }
+interface SettingsRepository { get(id: LearnerId): Promise<Settings>; save(s: Settings): Promise<void> }
+interface SessionRepository { getForDate(id: LearnerId, d: LocalDate): Promise<StudySession | null>; save(s: StudySession): Promise<void> }
+interface ProgressRepository {
+  recordActivity(id: LearnerId, d: LocalDate, delta: StudyDayDelta): Promise<void>
+  listDays(id: LearnerId, from: LocalDate, to: LocalDate): Promise<StudyDay[]>
+  getSeals(id: LearnerId): Promise<SealState[]>; saveSeal(s: SealState): Promise<void>
+}
+
+// speech
+interface AudioPlayerPort {
+  play(ref: AudioRef, opts: { rate: number }): Promise<Result<void, AudioError>>
+  stop(): void
+  isPlaying(): boolean
+}
+interface RecorderPort {
+  permission(): Promise<'granted' | 'denied' | 'undetermined'>
+  start(): Promise<Result<void, RecorderError>>      // RecorderError: denied | busy | interrupted
+  stop(): Promise<Result<Recording, RecorderError>>
+  isRecording(): boolean
+  onInterrupted(cb: () => void): Unsubscribe
+}
+
+// design-system (feedback de interfaz)
+interface FeedbackPort {                              // consulta AudioPlayerPort y RecorderPort
+  cue(kind: 'correct' | 'wrong' | 'seal' | 'session_done'): void  // callado si se graba o suena audio de estudio (RNF-09)
+}
+
+// platform
+interface ReminderPort {
+  schedule(time: 'HH:MM', text: ReminderText): Promise<Result<void, ReminderError>>
+  skipToday(): Promise<void>                          // RF-18.1
+  cancel(): Promise<void>
+  isSupported(): boolean                              // en web puede ser false → recordatorio dentro de la app
+}
+interface BackupPort {
+  exportTo(file: BackupFile): Promise<Result<void, BackupError>>
+  pickAndRead(): Promise<Result<unknown, BackupError>>   // el contenido se valida después, fuera del adaptador
+}
+interface PersistencePort { requestPersistent(): Promise<boolean> }   // web: storage.persist()
+interface UpdatePort { status(): Promise<UpdateState>; applyAndRestart(): Promise<void>; onStatusChange(cb): Unsubscribe }
+
+// v0.1: implementaciones vacías, listas para v0.4 (principio IV)
+interface AuthPort { currentLearner(): Promise<LearnerId> }       // local: el único estudiante
+interface SyncPort { sync(): Promise<Result<void, 'not_available'>> }
+interface EntitlementsPort { has(feature: string): boolean }      // local: siempre true
+```
+
+Errores tipados (sin excepciones para lo esperable):
+- `StorageError = 'quota_exceeded' | 'io_error'`
+- `AudioError = 'missing_file' | 'decode_error'`
+- `BackupError = 'cancelled' | 'too_large' | 'unreadable' | 'invalid_schema' | 'newer_format'`
+- `ReminderError = 'permission_denied' | 'unsupported'`
