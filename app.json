@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Mandarín de Calle",
+    "slug": "mandarin-de-calle",
+    "scheme": "mandarindecalle",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "pe.mandarindecalle.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#E9EEEB",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "single",
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Mandarín de Calle usa el micrófono solo para que te escuches al practicar. Las grabaciones no salen del teléfono."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

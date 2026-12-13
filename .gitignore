@@ -11,3 +11,23 @@ dist/
 *.jks
 .env
 .env.*
+
+# Expo / Metro / native (de la plantilla de Expo)
+web-build/
+expo-env.d.ts
+.kotlin/
+*.orig.*
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+.metro-health-check*
+npm-debug.*
+*.tsbuildinfo
+/ios
+/android
+credentials.json
+test-results/
+playwright-report/
+coverage/

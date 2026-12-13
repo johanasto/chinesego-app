@@ -1,0 +1,14 @@
+# Cabeceras para Cloudflare Pages (ADR 0002 y 0004).
+# COOP/COEP: necesarias para SQLite en la web (WASM + SharedArrayBuffer).
+/*
+  Cross-Origin-Embedder-Policy: credentialless
+  Cross-Origin-Opener-Policy: same-origin
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Permissions-Policy: microphone=(self), camera=(), geolocation=()
+
+# La app nunca se cachea en el navegador sin revalidar: así llega la nueva versión.
+/index.html
+  Cache-Control: no-cache
+/sw.js
+  Cache-Control: no-cache

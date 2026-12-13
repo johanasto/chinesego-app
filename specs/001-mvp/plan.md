@@ -115,7 +115,7 @@ specs/001-mvp/
 ### Source Code (repository root)
 
 ```text
-app/                              # Expo Router: solo pantallas finas
+src/app/                          # Expo Router (convención del SDK 58): solo pantallas finas
 ├── _layout.tsx
 ├── index.tsx                     # Hoy
 ├── bienvenida.tsx
@@ -158,7 +158,7 @@ docs/adr/                # 0001–0007
 
 **Structure Decision**:
 - Un solo proyecto Expo con monolito modular en `src/modules`.
-- Las rutas de `app/` solo componen pantallas y llaman a los casos de uso que reciben por
+- Las rutas de `src/app/` solo componen pantallas y llaman a los casos de uso que reciben por
   contexto.
 - El pipeline de contenido es una herramienta aparte, porque no se envía con la app.
 

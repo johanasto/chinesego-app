@@ -20,15 +20,15 @@ quickstart.md)
 
 **Propósito:** crear el proyecto y la prueba técnica de riesgo (T0 del plan).
 
-- [ ] T001 Crear el proyecto Expo SDK 58 con TypeScript y Expo Router en la raíz (`package.json`, `app.json`, `tsconfig.json` con `strict`), con `web.output: "single"` (ADR 0001)
-- [ ] T002 Configurar Metro para `.wasm` y añadir `public/_headers` con COOP `same-origin` y COEP `credentialless` (ADR 0002) en `metro.config.js` y `public/_headers`
-- [ ] T003 Prueba técnica de riesgo: pantalla temporal en `app/_spike.tsx` que escribe, lee y recarga una fila de SQLite y graba y reproduce 3 s de audio; ejecutar en Chrome, Firefox, Safari (si hay) y Android con Expo Go; anotar el resultado en `docs/bitacora.md` y activar el plan B del ADR 0002 si SQLite web falla
-- [ ] T004 Instalar y configurar ESLint plano con eslint-config-expo, más una regla que prohíbe colores hex y `fontFamily` fuera de `src/modules/design-system/tokens/`, en `eslint.config.js`
-- [ ] T005 [P] Instalar Jest 30 + jest-expo + @testing-library/react-native + fast-check; cobertura mínima del 80 % (líneas y ramas) en `src/modules/*/domain/**`, en `jest.config.js`
-- [ ] T006 [P] Instalar dependency-cruiser con las reglas de la guía de arquitectura (el dominio no importa nada externo; los módulos solo se importan por su `index.ts`; `app/` no importa adaptadores) en `.dependency-cruiser.cjs`
-- [ ] T007 [P] Instalar Playwright y @axe-core/playwright, con configuración que sirve `dist/` en local y proyectos para los temas claro y oscuro, en `playwright.config.ts`
-- [ ] T008 Scripts `typecheck`, `lint`, `arch`, `test`, `test:e2e`, `content:validate` y `check` (los cuatro primeros juntos) en `package.json`; ampliar `.gitignore` con `credentials.json` y `dist/`
-- [ ] T009 [P] Crear las carpetas de módulos vacías con su `index.ts` según plan.md (`src/modules/{curriculum,review,learner-pace,progress,speech,design-system,updates,platform}/`)
+- [x] T001 Crear el proyecto Expo SDK 58 con TypeScript y Expo Router en la raíz (`package.json`, `app.json`, `tsconfig.json` con `strict`), con `web.output: "single"` (ADR 0001)
+- [x] T002 Configurar Metro para `.wasm` y añadir `public/_headers` con COOP `same-origin` y COEP `credentialless` (ADR 0002) en `metro.config.js` y `public/_headers`
+- [ ] T003 (parcial: web Chrome ✅; faltan Android con Expo Go, Firefox y Safari, que prueba el usuario) Prueba técnica de riesgo: pantalla temporal en `src/app/spike.tsx` que escribe, lee y recarga una fila de SQLite y graba y reproduce 3 s de audio; ejecutar en Chrome, Firefox, Safari (si hay) y Android con Expo Go; anotar el resultado en `docs/bitacora.md` y activar el plan B del ADR 0002 si SQLite web falla
+- [x] T004 Instalar y configurar ESLint plano con eslint-config-expo, más una regla que prohíbe colores hex y `fontFamily` fuera de `src/modules/design-system/tokens/`, en `eslint.config.js`
+- [x] T005 [P] Instalar Jest 30 + jest-expo + @testing-library/react-native + fast-check; cobertura mínima del 80 % (líneas y ramas) en `src/modules/*/domain/**`, en `jest.config.js`
+- [x] T006 [P] Instalar dependency-cruiser con las reglas de la guía de arquitectura (el dominio no importa nada externo; los módulos solo se importan por su `index.ts`; `app/` no importa adaptadores) en `.dependency-cruiser.cjs`
+- [x] T007 [P] Instalar Playwright y @axe-core/playwright, con configuración que sirve `dist/` en local y proyectos para los temas claro y oscuro, en `playwright.config.ts`
+- [x] T008 Scripts `typecheck`, `lint`, `arch`, `test`, `test:e2e`, `content:validate` y `check` (los cuatro primeros juntos) en `package.json`; ampliar `.gitignore` con `credentials.json` y `dist/`
+- [x] T009 [P] Crear las carpetas de módulos vacías con su `index.ts` según plan.md (`src/modules/{curriculum,review,learner-pace,progress,speech,design-system,updates,platform}/`)
 
 **Punto de control:** `npm run check` pasa en un proyecto vacío y la prueba técnica está
 anotada en la bitácora.
