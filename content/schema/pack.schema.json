@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pack.schema.json",
+  "title": "Manifiesto del paquete de contenido",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "version_esquema": {
+      "const": 1
+    },
+    "creado": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "archivos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "ruta": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "bytes": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "ruta",
+          "sha256",
+          "bytes"
+        ]
+      }
+    }
+  },
+  "required": [
+    "version",
+    "version_esquema",
+    "creado",
+    "archivos"
+  ]
+}

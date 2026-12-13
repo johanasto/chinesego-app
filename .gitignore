@@ -31,3 +31,9 @@ credentials.json
 test-results/
 playwright-report/
 coverage/
+
+# Entorno de Python del pipeline y datos descargados
+tools/content-pipeline/.venv/
+tools/content-pipeline/data/raw/
+__pycache__/
+.pytest_cache/

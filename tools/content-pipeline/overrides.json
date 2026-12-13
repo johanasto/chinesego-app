@@ -1,0 +1,38 @@
+{
+  "_nota": "Lecturas corregidas a mano (tonos numéricos, 5 = neutro, una lectura por carácter). 'diccionario' afecta a ambas lecturas; 'habla' solo al pinyin hablado. Cada entrada debe revisarla un humano: estado revisado-ia.",
+  "diccionario": {
+    "谢谢": "xie4 xie5",
+    "妈妈": "ma1 ma5",
+    "爸爸": "ba4 ba5",
+    "哥哥": "ge1 ge5",
+    "姐姐": "jie3 jie5",
+    "弟弟": "di4 di5",
+    "妹妹": "mei4 mei5",
+    "奶奶": "nai3 nai5",
+    "爷爷": "ye2 ye5",
+    "看看": "kan4 kan5",
+    "东西": "dong1 xi5",
+    "对不起": "dui4 bu5 qi3",
+    "朋友": "peng2 you5",
+    "先生": "xian1 sheng5",
+    "名字": "ming2 zi5",
+    "时候": "shi2 hou5",
+    "认识": "ren4 shi5",
+    "喜欢": "xi3 huan5",
+    "觉得": "jue2 de5",
+    "知道": "zhi1 dao5",
+    "意思": "yi4 si5",
+    "衣服": "yi1 fu5",
+    "已经": "yi3 jing1",
+    "一会儿": "yi2 hui4 er5",
+    "师傅": "shi1 fu5",
+    "加个": "jia1 ge5"
+  },
+  "habla": {
+    "那个": "nei4 ge5",
+    "这个": "zhei4 ge5",
+    "哪个": "nei3 ge5",
+    "一下": "yi2 xia5",
+    "就是嘛": "jiu4 shi5 ma5"
+  }
+}

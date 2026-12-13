@@ -1,0 +1,269 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "item.schema.json",
+  "title": "Ítem de contenido (palabra o chunk) — content/schema/README.md",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[wc][0-9]{3,4}[a-z]?$",
+      "description": "w = palabra, c = chunk"
+    },
+    "tipo": {
+      "enum": [
+        "palabra",
+        "chunk"
+      ]
+    },
+    "hanzi": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "pinyin": {
+      "type": "string",
+      "minLength": 1,
+      "description": "De diccionario, con 一/不 ya cambiados"
+    },
+    "pinyin_habla": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Con todos los cambios de tono"
+    },
+    "es": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "literal": {
+      "type": "string",
+      "minLength": 1
+    },
+    "nivel": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 4
+    },
+    "nivel_excepcion": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "registro": {
+      "enum": [
+        "estandar",
+        "neutro",
+        "coloquial",
+        "internet"
+      ]
+    },
+    "region": {
+      "enum": [
+        "general",
+        "norte",
+        "norte-pekin",
+        "sur"
+      ]
+    },
+    "vigencia": {
+      "enum": [
+        "estable",
+        "de-moda",
+        "en-declive"
+      ]
+    },
+    "revisado_en": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"
+    },
+    "funcion": {
+      "enum": [
+        "reaccion",
+        "acuerdo",
+        "muletilla",
+        "conector",
+        "cortesia",
+        "situacional",
+        "particula",
+        "tratamiento",
+        "chengyu"
+      ]
+    },
+    "uso": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 280
+    },
+    "libro": {
+      "type": "string",
+      "description": "Equivalente de libro; puede ser \"\""
+    },
+    "estado": {
+      "enum": [
+        "borrador-ia",
+        "revisado-ia",
+        "revisado-humano",
+        "verificado-nativo"
+      ]
+    },
+    "fuente": {
+      "type": "string",
+      "minLength": 1
+    },
+    "licencia": {
+      "type": "string",
+      "minLength": 1
+    },
+    "unidad": {
+      "type": "string",
+      "pattern": "^hsk[1-4]-u[0-9]{2}$"
+    },
+    "audio": {
+      "$ref": "#/$defs/audio"
+    },
+    "ejemplos": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/ejemplo"
+      }
+    },
+    "duda": {
+      "type": "string",
+      "description": "Duda abierta para el revisor nativo (no se muestra en la app)"
+    }
+  },
+  "required": [
+    "id",
+    "tipo",
+    "hanzi",
+    "pinyin",
+    "pinyin_habla",
+    "es",
+    "literal",
+    "nivel",
+    "registro",
+    "region",
+    "vigencia",
+    "uso",
+    "libro",
+    "estado",
+    "fuente",
+    "licencia",
+    "unidad",
+    "audio",
+    "ejemplos"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "tipo": {
+            "const": "chunk"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "funcion"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "registro": {
+            "const": "internet"
+          }
+        },
+        "required": [
+          "registro"
+        ]
+      },
+      "then": {
+        "required": [
+          "revisado_en"
+        ],
+        "properties": {
+          "revisado_en": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "audio": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "archivo": {
+          "type": "string",
+          "pattern": "^audio/[a-z0-9_-]+\\.(opus|m4a|mp3)$"
+        },
+        "duracion_ms": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "voz": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sintetica": {
+          "const": true
+        }
+      },
+      "required": [
+        "archivo",
+        "duracion_ms",
+        "voz",
+        "sintetica"
+      ]
+    },
+    "ejemplo": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "hanzi": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pinyin": {
+          "type": "string"
+        },
+        "pinyin_habla": {
+          "type": "string"
+        },
+        "es": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fuente": {
+          "type": "string",
+          "minLength": 1
+        },
+        "licencia": {
+          "type": "string",
+          "minLength": 1
+        },
+        "audio": {
+          "$ref": "#/$defs/audio"
+        }
+      },
+      "required": [
+        "hanzi",
+        "pinyin",
+        "pinyin_habla",
+        "es",
+        "fuente",
+        "licencia",
+        "audio"
+      ]
+    }
+  }
+}

@@ -47,8 +47,9 @@
     "test:watch": "jest --watch",
     "export:web": "expo export -p web",
     "test:e2e": "npm run export:web && playwright test",
-    "content:validate": "python tools/content-pipeline/validate.py",
-    "check": "npm run typecheck && npm run lint && npm run arch && npm run test"
+    "content:validate": "node tools/py.mjs tools/content-pipeline/validate.py",
+    "check": "npm run typecheck && npm run lint && npm run arch && npm run test",
+    "content:test": "node tools/py.mjs -m pytest -q tools/content-pipeline/tests"
   },
   "private": true,
   "engines": {

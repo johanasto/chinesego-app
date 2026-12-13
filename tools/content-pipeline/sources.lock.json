@@ -1,0 +1,53 @@
+{
+  "descargado": "2026-12-13T22:20:36+00:00",
+  "fuentes": {
+    "hsk-vocab": {
+      "url": "https://raw.githubusercontent.com/ofou/hsk/main/%E8%AF%8D%E6%B1%87.csv",
+      "archivo": "hsk_vocab.csv",
+      "bytes": 394891,
+      "sha256": "72cdd4ab308c20b6405d0dd6843ac8afa895439801ad3433b1538400d5186aa7",
+      "licencia": "MIT",
+      "atribucion": "ofou/hsk (temario HSK 2025, 《HSK考试大纲》)"
+    },
+    "hsk-syllabus": {
+      "url": "https://raw.githubusercontent.com/ofou/hsk/main/%E5%A4%A7%E7%BA%B2.csv",
+      "archivo": "hsk_syllabus.csv",
+      "bytes": 527,
+      "sha256": "c6ecfd392d4c1b17d328eb89fa429bdfb4eebe654c7264f486424ed9509ab0fc",
+      "licencia": "MIT",
+      "atribucion": "ofou/hsk"
+    },
+    "cedict": {
+      "url": "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+      "archivo": "cedict.txt.gz",
+      "bytes": 3990911,
+      "sha256": "a33399e4e1055e69b71a60f5ae73790ef05917230c5406e7e3edf232cf4a66cb",
+      "licencia": "CC BY-SA 4.0",
+      "atribucion": "CC-CEDICT, MDBG"
+    },
+    "tatoeba-cmn": {
+      "url": "https://downloads.tatoeba.org/exports/per_language/cmn/cmn_sentences.tsv.bz2",
+      "archivo": "cmn_sentences.tsv.bz2",
+      "bytes": 1261971,
+      "sha256": "1cd5a2b08087461ca741ebc99241356d48991a667c73f67333e988426245ed7a",
+      "licencia": "CC BY 2.0 FR",
+      "atribucion": "Tatoeba"
+    },
+    "tatoeba-spa": {
+      "url": "https://downloads.tatoeba.org/exports/per_language/spa/spa_sentences.tsv.bz2",
+      "archivo": "spa_sentences.tsv.bz2",
+      "bytes": 6395418,
+      "sha256": "b3f3d9f18d67da9710273b37b82f9c72e067944fb40ec1b2f80adc12375fc1b1",
+      "licencia": "CC BY 2.0 FR",
+      "atribucion": "Tatoeba"
+    },
+    "tatoeba-cmn-spa": {
+      "url": "https://downloads.tatoeba.org/exports/per_language/cmn/cmn-spa_links.tsv.bz2",
+      "archivo": "cmn-spa_links.tsv.bz2",
+      "bytes": 73239,
+      "sha256": "f2513e874582954d82dce3d2138c40c56f887b6727ae0d77ffb8859cb2cbbb79",
+      "licencia": "CC BY 2.0 FR",
+      "atribucion": "Tatoeba"
+    }
+  }
+}
