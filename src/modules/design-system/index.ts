@@ -1,3 +1,10 @@
-// API pública del módulo "design-system". Otros módulos y las pantallas solo importan desde aquí
-// (docs/guia-arquitectura-y-codigo.md). Se completa en las tareas de cada historia.
-export {};
+// API pública del módulo "design-system".
+export { AppText } from './components/AppText';
+export { Button } from './components/Button';
+export { Card } from './components/Card';
+export { HanziWithPinyin, type Syllable } from './components/HanziWithPinyin';
+export { ProgressBar } from './components/ProgressBar';
+export { Tag } from './components/Tag';
+export { resolveTheme, type ThemePreference } from './theme/resolveTheme';
+export { ThemeProvider, useTheme, type Theme } from './theme/ThemeProvider';
+export * from './tokens';

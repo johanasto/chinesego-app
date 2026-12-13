@@ -1,6 +1,20 @@
 import { Stack } from 'expo-router';
 
-// Navegación raíz. Los proveedores (tema, casos de uso) llegan en la Fase 2 (T013, T017).
+import { ServicesProvider } from '../app-shell/Providers';
+import { ThemeProvider, useTheme } from '../modules/design-system';
+
+// Navegación raíz: tema (RF-16) y servicios (raíz de composición, ADR 0006).
 export default function RootLayout() {
-  return <Stack screenOptions={{ headerShown: false }} />;
+  return (
+    <ThemeProvider>
+      <ServicesProvider>
+        <ThemedStack />
+      </ServicesProvider>
+    </ThemeProvider>
+  );
+}
+
+function ThemedStack() {
+  const { colors } = useTheme();
+  return <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: colors.bg } }} />;
 }
