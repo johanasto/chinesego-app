@@ -1,2 +1,4 @@
-// Utilidades compartidas sin dependencias (Result, tipos de marca). Se completa en T010.
-export {};
+// Utilidades compartidas sin dependencias externas.
+export * from './brand';
+export * from './localDate';
+export * from './result';
