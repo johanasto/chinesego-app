@@ -19,12 +19,19 @@ interface ReviewCardRepository {
   setSuspended(learnerId: LearnerId, itemIds: ItemId[], suspended: boolean): Promise<void>
 }
 
-// curriculum
+// curriculum (solo lectura). Elegir los ítems nuevos de un estudiante combina contenido y
+// repaso: es un caso de uso de learner-pace, no parte de este puerto (decisión de T024).
 interface ContentRepository {
   getItem(id: ItemId): Promise<Item | null>
-  listUnits(level: Level): Promise<Unit[]>
-  listNewItems(learnerId: LearnerId, limit: number, opts: { slang: boolean }): Promise<Item[]>
+  listItems(level: Level): Promise<readonly Item[]>     // en orden de estudio
+  listUnits(level: Level): Promise<readonly Unit[]>
   contentVersion(): Promise<string>
+}
+
+// platform: base de datos (ADR 0002). expo-sqlite en la app; sql.js en las pruebas.
+interface SqlDatabase {
+  run / all / first / exec
+  transaction<T>(work: (tx) => Promise<T>): Promise<T>  // todo o nada (RNF-11)
 }
 
 // learner-pace / progress

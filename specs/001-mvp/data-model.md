@@ -13,6 +13,10 @@ Tipos base:
 
 ## 1. Contenido (módulo `curriculum`) — solo lectura en la app
 
+> Los **archivos** de contenido usan los nombres en español de content/schema/README.md
+> (`pinyin_habla`, `nivel`, `registro`…) y se validan con content/schema/*.schema.json.
+> El adaptador `contentRecord.ts` los traduce a este modelo en inglés (decisión de T020).
+
 ### Item
 | Campo | Tipo | Regla |
 |---|---|---|

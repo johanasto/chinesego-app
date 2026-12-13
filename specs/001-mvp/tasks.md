@@ -38,25 +38,25 @@ anotada en la bitácora.
 ## Fase 2: Base (bloquea todas las historias)
 
 ### Compartido y plataforma
-- [ ] T010 [P] `Result<T,E>`, tipos de marca (`LearnerId`, `ItemId`, `UnitId`, `SessionId`, `LocalDate`, `Instant`) y utilidades de fecha local con sus pruebas, en `src/shared/` y `src/shared/*.test.ts`
-- [ ] T011 [P] Prueba de contrato y adaptadores de `ClockPort` e `IdPort` (real y reloj fijo de prueba) en `src/modules/platform/` (contracts/puertos.md)
-- [ ] T012 Adaptador SQLite: apertura, migraciones versionadas (migración 001 con las tablas de data-model.md §2–§5) y ayuda para transacciones, en `src/modules/platform/adapters/sqlite/`; prueba de migración en `tests/integration/migrations.test.ts`
-- [ ] T013 Raíz de composición con adaptadores reales y dobles, y proveedor de React para inyectar los casos de uso, en `src/app-shell/composition.ts` y `src/app-shell/Providers.tsx` (ADR 0006)
-- [ ] T014 [P] Puertos vacíos `AuthPort` (único estudiante local), `SyncPort` (`not_available`) y `EntitlementsPort` (siempre true) en `src/modules/platform/` (principio IV)
+- [x] T010 [P] `Result<T,E>`, tipos de marca (`LearnerId`, `ItemId`, `UnitId`, `SessionId`, `LocalDate`, `Instant`) y utilidades de fecha local con sus pruebas, en `src/shared/` y `src/shared/*.test.ts`
+- [x] T011 [P] Prueba de contrato y adaptadores de `ClockPort` e `IdPort` (real y reloj fijo de prueba) en `src/modules/platform/` (contracts/puertos.md)
+- [x] T012 Adaptador SQLite: apertura, migraciones versionadas (migración 001 con las tablas de data-model.md §2–§5) y ayuda para transacciones, en `src/modules/platform/adapters/sqlite/`; prueba de migración en `tests/integration/migrations.test.ts`
+- [x] T013 Raíz de composición con adaptadores reales y dobles, y proveedor de React para inyectar los casos de uso, en `src/app-shell/composition.ts` y `src/app-shell/Providers.tsx` (ADR 0006)
+- [x] T014 [P] Puertos vacíos `AuthPort` (único estudiante local), `SyncPort` (`not_available`) y `EntitlementsPort` (siempre true) en `src/modules/platform/` (principio IV)
 
 ### Design-system
-- [ ] T015 Tokens de color de ambos temas, tipografía, espaciado y movimiento desde docs/design-system.md, en `src/modules/design-system/tokens/`
-- [ ] T016 Prueba de contraste WCAG sobre la lista explícita de pares texto/fondo (≥ 4,5) y gráfico/fondo (≥ 3), con letra grande del sello ≥ 3, en `src/modules/design-system/tokens/contrast.test.ts` (RNF-10)
-- [ ] T017 Proveedor de tema (claro, oscuro, automático) y hook `useTheme`, en `src/modules/design-system/theme/`
-- [ ] T018 [P] Componentes base accesibles (Botón, Texto, Tarjeta, Etiqueta, Barra de progreso, Hanzi con pinyin por carácter): objetivos ≥ 48 dp, `accessibilityLabel` obligatorio y escalado de letra, en `src/modules/design-system/components/`, con pruebas de componente (RNF-13)
-- [ ] T019 Fuentes recortadas y renombradas: script `tools/fonts/subset.py` (fontTools) que lee los caracteres del contenido y genera WOFF2 y TTF en `assets/fonts/`, con su licencia en `assets/fonts/LICENSES.md` (RNF-06)
+- [x] T015 Tokens de color de ambos temas, tipografía, espaciado y movimiento desde docs/design-system.md, en `src/modules/design-system/tokens/`
+- [x] T016 Prueba de contraste WCAG sobre la lista explícita de pares texto/fondo (≥ 4,5) y gráfico/fondo (≥ 3), con letra grande del sello ≥ 3, en `src/modules/design-system/tokens/contrast.test.ts` (RNF-10)
+- [x] T017 Proveedor de tema (claro, oscuro, automático) y hook `useTheme`, en `src/modules/design-system/theme/`
+- [x] T018 [P] Componentes base accesibles (Botón, Texto, Tarjeta, Etiqueta, Barra de progreso, Hanzi con pinyin por carácter): objetivos ≥ 48 dp, `accessibilityLabel` obligatorio y escalado de letra, en `src/modules/design-system/components/`, con pruebas de componente (RNF-13)
+- [x] T019 (script y prueba hechos; la generación real con LXGW WenKai, Noto Sans SC y Ma Shan Zheng se hace en la Fase 12, cuando exista todo el texto) Fuentes recortadas y renombradas: script `tools/fonts/subset.py` (fontTools) que lee los caracteres del contenido y genera WOFF2 y TTF en `assets/fonts/`, con su licencia en `assets/fonts/LICENSES.md` (RNF-06)
 
 ### Contenido (puede ir en paralelo con el resto de la fase)
-- [ ] T020 Esquema JSON de Item, Example, AudioRef, Unit y ContentPack según data-model.md §1 (Item.level, Item.register, Item.region, Item.currency, Item.reviewStatus, Item.examples ≥ 1, Unit.itemIds 8–12), en `content/schema/*.schema.json`
-- [ ] T021 Validador en Python con pruebas de datos buenos y malos (incluidos valores límite: 7, 8, 12 y 13 ítems por unidad; `verificado-nativo` prohibido; falta de audio o de licencia), en `tools/content-pipeline/validate.py` y `tools/content-pipeline/tests/`
-- [ ] T022 Descarga y lectura de las fuentes de datos (ofou/HSK3.0 nivel 1, CC-CEDICT, Tatoeba cmn–spa y cmn–eng) con sumas SHA-256, en `tools/content-pipeline/sources.py` (ADR 0007)
-- [ ] T023 Generador de pinyin y pinyin hablado (pypinyin con `tone_sandhi=True` + lista manual en `tools/content-pipeline/overrides.yaml`), comparado con la muestra revisada de 50 ítems en `tools/content-pipeline/tests/test_pinyin.py`
-- [ ] T024 Adaptador de lectura del paquete de contenido (`ContentRepository` sobre JSON empaquetado) con su prueba de contrato, en `src/modules/curriculum/adapters/` (contracts/puertos.md)
+- [x] T020 Esquema JSON de Item, Example, AudioRef, Unit y ContentPack según data-model.md §1 (Item.level, Item.register, Item.region, Item.currency, Item.reviewStatus, Item.examples ≥ 1, Unit.itemIds 8–12), en `content/schema/*.schema.json`
+- [x] T021 Validador en Python con pruebas de datos buenos y malos (incluidos valores límite: 7, 8, 12 y 13 ítems por unidad; `verificado-nativo` prohibido; falta de audio o de licencia), en `tools/content-pipeline/validate.py` y `tools/content-pipeline/tests/`
+- [x] T022 Descarga y lectura de las fuentes de datos (ofou/HSK3.0 nivel 1, CC-CEDICT, Tatoeba cmn–spa y cmn–eng) con sumas SHA-256, en `tools/content-pipeline/sources.py` (ADR 0007)
+- [x] T023 (muestra automática de 35 casos de libro + coincidencia con la semilla; la muestra de 50 revisada por una persona sigue pendiente) Generador de pinyin y pinyin hablado (pypinyin con `tone_sandhi=True` + lista manual en `tools/content-pipeline/overrides.yaml`), comparado con la muestra revisada de 50 ítems en `tools/content-pipeline/tests/test_pinyin.py`
+- [x] T024 Adaptador de lectura del paquete de contenido (`ContentRepository` sobre JSON empaquetado; elegir ítems nuevos pasa a ser un caso de uso de learner-pace) con su prueba de contrato, en `src/modules/curriculum/adapters/` (contracts/puertos.md)
 
 **Punto de control:** la base está lista; las historias pueden empezar.
 
