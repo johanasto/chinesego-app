@@ -52,7 +52,7 @@ docs/estrategia-pruebas.md.
 aparte (`tools/content-pipeline/`).
 
 **Performance Goals**:
-- Arranque en frío < 3 s en un Android de gama media (RNF-01).
+- La app abre en < 2 s desde la segunda apertura en el teléfono del usuario (RNF-03).
 - Audio < 0,5 s tras el toque.
 - Animaciones a 60 fps; sin trabas al pasar de una actividad a otra.
 
