@@ -146,6 +146,24 @@ describe('ExercisePanel', () => {
     expect(onAnswer).not.toHaveBeenCalled();
   });
 
+  it('avisa del acierto o el error en cuanto se ve el resultado (sonido y vibración, US7)', async () => {
+    const onFeedback = jest.fn();
+    const exercise: SessionExercise = { ...base, type: 'audio_to_meaning', item: item(), options, correctId: 'c001' };
+    const view = await inTheme(
+      <ExercisePanel exercise={exercise} audio={createFakeAudioPlayer().player} recorder={createFakeRecorder().recorder} onAnswer={jest.fn()} onFeedback={onFeedback} />,
+    );
+    await fireEvent.press(screen.getByRole('button', { name: 'Tranqui, no pasa nada' }));
+    expect(onFeedback).toHaveBeenLastCalledWith('correct');
+    await act(async () => view.unmount());
+    const selfRated: SessionExercise = { ...base, type: 'hanzi_to_reading', item: item() };
+    await inTheme(
+      <ExercisePanel exercise={selfRated} audio={createFakeAudioPlayer().player} recorder={createFakeRecorder().recorder} onAnswer={jest.fn()} onFeedback={onFeedback} />,
+    );
+    await fireEvent.press(screen.getByRole('button', { name: 'Mostrar lectura' }));
+    await fireEvent.press(screen.getByRole('button', { name: 'Otra vez' }));
+    expect(onFeedback).toHaveBeenLastCalledWith('wrong');
+  });
+
   describe('significado → decirlo con grabación (US5)', () => {
     const sayIt = (keepRecordings = false): SessionExercise => ({ ...base, keepRecordings, type: 'meaning_to_speech', item: item() });
 

@@ -21,6 +21,8 @@ type Props = {
   busy?: boolean;
   /** Abre la ficha del ítem (solo cuando ya se ve la respuesta). */
   onOpenItem?: (itemId: string) => void;
+  /** Sonido y vibración del momento (US7): acierto o error, en cuanto se ve el resultado. */
+  onFeedback?: (kind: 'correct' | 'wrong') => void;
 };
 
 const INSTRUCTIONS: Record<SessionExercise['type'], string> = {
@@ -30,8 +32,16 @@ const INSTRUCTIONS: Record<SessionExercise['type'], string> = {
   complete_chunk: 'Completa la frase',
 };
 
-export function ExercisePanel({ exercise, audio, recorder, onAnswer, busy, onOpenItem }: Props) {
-  const [chosen, setChosen] = useState<string | null>(null);
+export function ExercisePanel({ exercise, audio, recorder, onAnswer, busy, onOpenItem, onFeedback }: Props) {
+  const [chosen, setChosenState] = useState<string | null>(null);
+  const setChosen = (id: string) => {
+    setChosenState(id);
+    onFeedback?.('correctId' in exercise && id === exercise.correctId ? 'correct' : 'wrong');
+  };
+  const rate = (rating: Rating) => {
+    onFeedback?.(rating === 'again' ? 'wrong' : 'correct');
+    onAnswer(rating);
+  };
   const [revealed, setRevealed] = useState(false);
   const { item, showPinyin, audioRate } = exercise;
 
@@ -60,7 +70,7 @@ export function ExercisePanel({ exercise, audio, recorder, onAnswer, busy, onOpe
       <ListenButton item={item} audio={audio} rate={audioRate} autoLabel="Escuchar el modelo" />
       {openItem}
       <AppText color="textSecondary">¿Qué tal te fue?</AppText>
-      <RatingButtons onRate={onAnswer} disabled={busy} />
+      <RatingButtons onRate={rate} disabled={busy} />
     </View>
   );
 

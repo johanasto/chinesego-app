@@ -11,7 +11,7 @@ type Summary = { total: number; reviews: number; fresh: number; spoken: number; 
 
 export default function SessionEndScreen() {
   const router = useRouter();
-  const { auth, study, progress } = useServices();
+  const { auth, study, progress, feedback } = useServices();
   const [summary, setSummary] = useState<Summary | null>(null);
 
   useEffect(() => {
@@ -19,17 +19,19 @@ export default function SessionEndScreen() {
       const learner = await auth.currentLearner();
       const session = await study.today(learner);
       const count = (kind: string) => session.activities.filter((a) => a.kind === kind).length;
+      // US6: sellos estampados en esta sesión (nada si se ocultan, RF-19).
+      const stamped = session.startedAt === null ? [] : await progress.stampedSince(learner, session.startedAt);
+      feedback.cue(stamped.length > 0 ? 'seal' : 'session_done'); // un solo sonido: el más importante
       setSummary({
         total: session.cursor,
         reviews: count('review'),
         fresh: count('new'),
         spoken: count('production'),
         tomorrow: await study.dueTomorrow(learner),
-        // US6: sellos estampados en esta sesión (nada si se ocultan, RF-19).
-        stamped: session.startedAt === null ? [] : await progress.stampedSince(learner, session.startedAt),
+        stamped,
       });
     })();
-  }, [auth, study, progress]);
+  }, [auth, study, progress, feedback]);
 
   return (
     <ScrollView contentContainerStyle={{ flexGrow: 1, justifyContent: 'center', padding: spacing.xl, gap: spacing.lg }}>

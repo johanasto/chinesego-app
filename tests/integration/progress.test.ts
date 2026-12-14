@@ -9,6 +9,7 @@ import { migrate } from '../../src/modules/platform/adapters/sqlite/migrations';
 import { createSqliteSettingsRepository } from '../../src/modules/learner-pace/adapters/sqliteLearnerPaceRepositories';
 import { createFakeAudioPlayer } from '../../src/modules/speech/adapters/fakeAudioPlayer';
 import { createFakeRecorder } from '../../src/modules/speech/adapters/fakeRecorder';
+import { createFakeFeedback } from '../../src/modules/design-system/feedback/fakeFeedback';
 import { asInstant, isOk, type LearnerId } from '../../src/shared';
 import { createSqlJsDatabase } from '../support/sqlJsDatabase';
 
@@ -16,6 +17,7 @@ jest.mock('expo-sqlite', () => ({}));
 jest.mock('expo-crypto', () => ({ randomUUID: () => 'x' }));
 jest.mock('expo-audio', () => ({}));
 jest.mock('expo-file-system', () => ({}));
+jest.mock('expo-haptics', () => ({ ImpactFeedbackStyle: {} }));
 jest.mock('expo-notifications', () => ({ setNotificationHandler: jest.fn() }));
 
 // Lunes 14 de diciembre de 2026, 19:00.
@@ -35,6 +37,7 @@ const world = async (): Promise<World> => {
     content: loadBundledContent(),
     audio: createFakeAudioPlayer().player,
     recorder: createFakeRecorder().recorder,
+    feedback: createFakeFeedback().feedback,
     reminders: createFakeReminders(clock).reminders,
   });
   return { services, clock, db, learner: await services.auth.currentLearner() };

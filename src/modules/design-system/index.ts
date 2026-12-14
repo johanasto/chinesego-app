@@ -10,3 +10,6 @@ export { TextField } from './components/TextField';
 export { resolveTheme, type ThemePreference } from './theme/resolveTheme';
 export { ThemeProvider, useTheme, type Theme } from './theme/ThemeProvider';
 export * from './tokens';
+export { createFeedback } from './feedback/createFeedback';
+export { decideFeedback, type FeedbackKind, type HapticStrength, type SoundName } from './feedback/decideFeedback';
+export type { FeedbackPort, FeedbackSignals, HapticOutput, SoundOutput } from './feedback/feedbackPort';

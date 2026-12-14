@@ -70,8 +70,9 @@ interface RecorderPort {
 // Recording = { uri: string; durationMs: number }  (temporal, sin base de datos)
 
 // design-system (feedback de interfaz)
-interface FeedbackPort {                              // consulta AudioPlayerPort y RecorderPort
+interface FeedbackPort {                              // consulta AudioPlayerPort y RecorderPort (inyectados como señales)
   cue(kind: 'correct' | 'wrong' | 'seal' | 'session_done'): void  // callado si se graba o suena audio de estudio (RNF-09)
+  configure(prefs: { uiSounds: boolean; haptics: boolean }): void  // interruptores de Ajustes (T060)
 }
 
 // platform

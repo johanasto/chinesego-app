@@ -1,6 +1,7 @@
 import { composeServices, loadBundledContent, type Infrastructure } from '../../src/app-shell/composition';
 import { createFakeAudioPlayer } from '../../src/modules/speech/adapters/fakeAudioPlayer';
 import { createFakeRecorder } from '../../src/modules/speech/adapters/fakeRecorder';
+import { createFakeFeedback } from '../../src/modules/design-system/feedback/fakeFeedback';
 import { createFakeReminders } from '../../src/modules/platform/adapters/reminders/fakeReminders';
 import { createFixedClock } from '../../src/modules/platform/adapters/fixedClock';
 import { createSequentialIds } from '../../src/modules/platform/adapters/sequentialIds';
@@ -11,6 +12,7 @@ jest.mock('expo-sqlite', () => ({}));
 jest.mock('expo-crypto', () => ({ randomUUID: () => 'x' }));
 jest.mock('expo-audio', () => ({}));
 jest.mock('expo-file-system', () => ({}));
+jest.mock('expo-haptics', () => ({ ImpactFeedbackStyle: {} }));
 jest.mock('expo-notifications', () => ({ setNotificationHandler: jest.fn() }));
 
 const infra = async (): Promise<Infrastructure> => {
@@ -25,6 +27,7 @@ const infra = async (): Promise<Infrastructure> => {
     content: loadBundledContent(),
     audio: createFakeAudioPlayer().player,
     recorder: createFakeRecorder().recorder,
+    feedback: createFakeFeedback().feedback,
   };
 };
 

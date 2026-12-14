@@ -30,6 +30,8 @@ import type { AuthPort, ClockPort, EntitlementsPort, IdPort, ReminderPort, SqlDa
 import { createProgressService, trackProgress, type ProgressService } from '../modules/progress';
 import { createSqliteProgressRepository } from '../modules/progress/adapters/sqliteProgressRepository';
 import { createSqliteReviewCardRepository } from '../modules/review/adapters/sqliteReviewCardRepository';
+import { createFeedback, type FeedbackPort } from '../modules/design-system';
+import { createExpoHaptics, createExpoSounds } from '../modules/design-system/feedback/expoFeedbackOutputs';
 import type { AudioPlayerPort, RecorderPort } from '../modules/speech';
 import { createExpoAudioPlayer } from '../modules/speech/adapters/expoAudioPlayer';
 import { createExpoRecorder } from '../modules/speech/adapters/expoRecorder';
@@ -45,6 +47,8 @@ export type AppServices = {
   readonly content: ContentRepository;
   readonly audio: AudioPlayerPort;
   readonly recorder: RecorderPort;
+  /** Sonidos y vibración de la interfaz (US7). */
+  readonly feedback: FeedbackPort;
   readonly events: EventBus<StudyEvents>;
   readonly study: StudyService;
   readonly items: ItemQuery;
@@ -54,7 +58,7 @@ export type AppServices = {
   readonly progress: ProgressService;
 };
 
-export type Infrastructure = Pick<AppServices, 'clock' | 'ids' | 'db' | 'content' | 'audio' | 'recorder' | 'reminders'>;
+export type Infrastructure = Pick<AppServices, 'clock' | 'ids' | 'db' | 'content' | 'audio' | 'recorder' | 'feedback' | 'reminders'>;
 
 /** Arma los servicios a partir de la infraestructura (real o de prueba). */
 export const composeServices = (infra: Infrastructure): AppServices => {
@@ -119,13 +123,22 @@ export const createProductionServices = async (): Promise<AppServices> => {
   await migrate(db);
   // Aún no hay archivos de audio empaquetados: el reproductor responde "missing_audio".
   const audio = createExpoAudioPlayer(() => null);
+  const recorder = createExpoRecorder();
+  // RNF-09: la interfaz calla mientras se graba o suena el estudio. El modo silencio del
+  // teléfono no se puede leer con Expo: se controla con el interruptor "Sonidos" (bitácora).
+  const feedback = createFeedback({
+    sounds: createExpoSounds(),
+    haptics: createExpoHaptics(),
+    signals: { recording: () => recorder.isRecording(), studyAudioPlaying: () => audio.isPlaying(), silentMode: () => false },
+  });
   return composeServices({
     db,
     clock: systemClock,
     ids: randomIds,
     content: loadBundledContent(),
     audio,
-    recorder: createExpoRecorder(),
+    recorder,
+    feedback,
     reminders: createReminders(systemClock),
   });
 };
