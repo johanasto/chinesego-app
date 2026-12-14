@@ -156,9 +156,9 @@ sello se ven bien (quickstart §2.6).
 
 - [x] T059 [P] [US7] Tabla de decisión de `FeedbackPort` (sonidos activados o no × vibración activada o no × grabando × audio de estudio sonando × modo silencio), en `src/modules/design-system/feedback/feedback.test.ts` (RF-11.1, RNF-09)
 - [x] T060 [US7] `FeedbackPort` con expo-audio (`preload`) y expo-haptics, y sonidos < 300 ms y < 200 KB en total en `assets/sounds/` con su licencia, en `src/modules/design-system/feedback/`
-- [ ] T061 [US7] Pantalla Ajustes `app/ajustes/index.tsx` con todos los campos de Settings (data-model.md §2); al desactivar la jerga se llama a `ReviewCardRepository.setSuspended` (suspende sin borrar, RF-11)
-- [ ] T062 [US7] Pantalla Créditos y licencias `app/ajustes/creditos.tsx` generada desde los `LICENSES.md` del contenido, las fuentes y los sonidos, más el aviso "voz sintética" (RF-03.3)
-- [ ] T063 [US7] Prueba combinatoria por pares de ajustes (tema × pinyin × sonidos × vibración × reducir movimiento × jerga, unos 10 casos) en `tests/e2e/us7-settings-pairwise.spec.ts`
+- [x] T061 [US7] Pantalla Ajustes `app/ajustes/index.tsx` con todos los campos de Settings (data-model.md §2); al desactivar la jerga se llama a `ReviewCardRepository.setSuspended` (suspende sin borrar, RF-11)
+- [x] T062 [US7] Pantalla Créditos y licencias `app/ajustes/creditos.tsx` generada desde los `LICENSES.md` del contenido, las fuentes y los sonidos, más el aviso "voz sintética" (RF-03.3)
+- [x] T063 [US7] Prueba combinatoria por pares de ajustes (tema × pinyin × sonidos × vibración × reducir movimiento × jerga, unos 10 casos) en `tests/e2e/us7-settings-pairwise.spec.ts`
 
 ---
 
