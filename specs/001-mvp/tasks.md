@@ -105,9 +105,9 @@ anotada en la bitácora.
 
 **Prueba independiente:** cambiar el ritmo y ver la fecha nueva al instante (quickstart §2.5).
 
-- [ ] T042 [P] [US3] Pruebas de `Pace` y `estimateFinishDate` para HSK 1 y HSK 4 (5/10/20 nuevos al día, días mínimos 1–7, ítems ya vistos), en `src/modules/learner-pace/domain/pace.test.ts` (RF-02)
-- [ ] T043 [US3] `Pace` y `estimateFinishDate` en `src/modules/learner-pace/domain/pace.ts`, y `SettingsRepository` en SQLite (data-model.md §2: Settings.pace, Settings.targetRetention 0,80–0,95, Settings.minDaysPerWeek 1–7) en `src/modules/learner-pace/adapters/`
-- [ ] T044 [US3] Selector de ritmo con la fecha estimada, para la bienvenida y los ajustes, en `src/modules/learner-pace/ui/PacePicker.tsx`
+- [x] T042 [P] [US3] Pruebas de `Pace` y `estimateFinishDate` para HSK 1 y HSK 4 (5/10/20 nuevos al día, días mínimos 1–7, ítems ya vistos), en `src/modules/learner-pace/domain/pace.test.ts` (RF-02)
+- [x] T043 [US3] `Pace` y `estimateFinishDate` en `src/modules/learner-pace/domain/pace.ts`, y `SettingsRepository` en SQLite (data-model.md §2: Settings.pace, Settings.targetRetention 0,80–0,95, Settings.minDaysPerWeek 1–7) en `src/modules/learner-pace/adapters/`
+- [x] T044 [US3] Selector de ritmo con la fecha estimada, para la bienvenida y los ajustes, en `src/modules/learner-pace/ui/PacePicker.tsx` (usado ya en `src/app/ajustes/index.tsx`, que de momento solo tiene el ritmo; la bienvenida lo usará en T048 y el resto de Ajustes llega con T061; prueba de sistema en `tests/e2e/us3-pace.spec.ts`)
 
 ---
 

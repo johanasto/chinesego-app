@@ -37,6 +37,11 @@ export type StudyService = {
     rating: Rating;
     elapsedMs: number;
   }): Promise<Result<StudySession, AnswerError>>;
+  /**
+   * Tras cambiar el ritmo o un ajuste: si la sesión de hoy aún no se empezó, se rehace
+   * con los ajustes nuevos (US3). Una sesión ya empezada no se toca.
+   */
+  replanIfNotStarted(learnerId: LearnerId): Promise<void>;
   /** Repasos que vencen mañana (pantalla de fin de sesión). */
   dueTomorrow(learnerId: LearnerId): Promise<number>;
 };
@@ -68,7 +73,7 @@ export const createStudyService = (deps: StudyDeps): StudyService => {
     return fixed;
   };
 
-  const compose = async (learnerId: LearnerId): Promise<StudySession> => {
+  const compose = async (learnerId: LearnerId, reuseId?: SessionId): Promise<StudySession> => {
     const now = clock.now();
     const prefs = await settings.get(learnerId);
     const [due, seen, recent, levelItems] = await Promise.all([
@@ -84,7 +89,7 @@ export const createStudyService = (deps: StudyDeps): StudyService => {
       practicePool: await candidatesFor(recent.map((c) => c.itemId)),
       slangEnabled: prefs.slangEnabled,
     });
-    const session = planSession(asSessionId(ids.newId()), learnerId, activities, clock.today(), now);
+    const session = planSession(reuseId ?? asSessionId(ids.newId()), learnerId, activities, clock.today(), now);
     await sessions.save(session);
     return session;
   };
@@ -160,6 +165,13 @@ export const createStudyService = (deps: StudyDeps): StudyService => {
         });
       }
       return ok(updated);
+    },
+
+    replanIfNotStarted: async (learnerId) => {
+      const latest = await sessions.latest(learnerId);
+      if (!latest || latest.studyDate !== clock.today() || latest.status !== 'planned') return;
+      if ((await cards.listAnswers(latest.id)).length > 0) return;
+      await compose(learnerId, latest.id);
     },
 
     dueTomorrow: async (learnerId) => {

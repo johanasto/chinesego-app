@@ -55,6 +55,7 @@ export default function TodayScreen() {
       <AppText color="textSecondary" variant="caption">
         Versión de prueba: contenido de la semilla, sin audio todavía.
       </AppText>
+      <Button label="Cambiar ritmo" variant="secondary" onPress={() => router.push('/ajustes')} />
       <Button label="Prueba técnica (T003)" variant="secondary" onPress={() => router.push('/spike')} />
     </ScrollView>
   );

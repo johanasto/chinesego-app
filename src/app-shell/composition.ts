@@ -3,7 +3,15 @@
 import devPack from '../../content/packs/dev/pack.json';
 import type { ContentRepository } from '../modules/curriculum';
 import { loadJsonContentRepository, type ContentPackData } from '../modules/curriculum/adapters/jsonContentRepository';
-import { createItemQuery, createStudyService, type ItemQuery, type StudyEvents, type StudyService } from '../modules/learner-pace';
+import {
+  createItemQuery,
+  createPaceService,
+  createStudyService,
+  type ItemQuery,
+  type PaceService,
+  type StudyEvents,
+  type StudyService,
+} from '../modules/learner-pace';
 import {
   createSqliteSessionRepository,
   createSqliteSettingsRepository,
@@ -31,6 +39,7 @@ export type AppServices = {
   readonly events: EventBus<StudyEvents>;
   readonly study: StudyService;
   readonly items: ItemQuery;
+  readonly pace: PaceService;
 };
 
 export type Infrastructure = Pick<AppServices, 'clock' | 'ids' | 'db' | 'content' | 'audio'>;
@@ -59,7 +68,8 @@ export const composeServices = (infra: Infrastructure): AppServices => {
     events,
   });
   const items = createItemQuery({ content: infra.content, cards, settings });
-  return { ...infra, auth: createLocalAuth(currentLearner), sync: noSync, entitlements: everythingIncluded, events, study, items };
+  const pace = createPaceService({ clock: infra.clock, content: infra.content, cards, settings, study });
+  return { ...infra, auth: createLocalAuth(currentLearner), sync: noSync, entitlements: everythingIncluded, events, study, items, pace };
 };
 
 /**

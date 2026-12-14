@@ -1,5 +1,6 @@
 // API pública del módulo "learner-pace": ritmo, ajustes y sesión diaria.
 export type { StudyEvents } from './application/events';
+export { createPaceService, type PaceOption, type PacePlan, type PaceService } from './application/paceService';
 export { createItemQuery, type ItemDetail, type ItemQuery } from './application/itemQuery';
 export type { ChoiceOption, ExerciseView } from './application/exerciseView';
 export {
@@ -10,8 +11,10 @@ export {
   type StudyService,
 } from './application/studyService';
 export type { Activity, ActivityKind, ExerciseType } from './domain/composeSession';
-export { PACES, type Pace, type PaceName } from './domain/pace';
+export { ITEMS_TO_FINISH, PACES, type FinishEstimate, type Pace, type PaceName } from './domain/pace';
 export { currentActivity, type StudySession } from './domain/session';
 export { DEFAULT_SETTINGS, parseSettings, type PinyinMode, type Settings } from './domain/settings';
 export type { SessionRepository, SettingsRepository } from './ports/repositories';
 export { ExercisePanel, RATING_LABELS, RatingButtons } from './ui/exercises';
+export { formatLongDate } from './ui/formatDate';
+export { PACE_LABELS, PacePicker } from './ui/PacePicker';

@@ -16,7 +16,7 @@ Une cada requisito con su tarea de implementación, su prueba y su nivel de prue
 | RF-03.1 Todo HSK 1, 75/25 en 7 días | T073, T076 | T021, T077 | Integración / simulación | ⬜ |
 | RF-03.2 Aviso `revisado-ia` | T039, T074 | T021, T041 | Estática (validador) + componente | 🟨 componente ✅, falta T074 |
 | RF-03.3 Fuente, licencia y créditos | T062 | T021, T079 | Estática + sistema | ⬜ |
-| RF-02 Ritmo y fecha estimada | T043, T044 | T042 | Componente / particiones | ⬜ |
+| RF-02 Ritmo y fecha estimada | T043, T044 | T042, pace.test (integración), us3-pace.spec | Componente / particiones + valores límite + sistema | ✅ |
 | RF-01 ¿Empiezas de cero? + prueba de 30 | T046, T048 | T045 | Componente / límites 0 y 30 | ⬜ |
 | RF-18 Plan si-entonces + recordatorio | T047, T048 | T045 | Componente / tabla de decisión | ⬜ |
 | RF-18.1 Sin recordatorio si ya estudió | T049 | T045 | Componente / tabla de decisión | ⬜ |
