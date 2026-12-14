@@ -1,7 +1,7 @@
 // Casos de uso de la sesión diaria (US1): empezar o retomar, construir el ejercicio y responder.
 import type { ClockPort, IdPort } from '../../platform';
 import type { ContentRepository, Item } from '../../curriculum';
-import { isSlang } from '../../curriculum';
+import { isSlang, pinyinVisibility } from '../../curriculum';
 import { createScheduler, type Rating, type ReviewCardRepository } from '../../review';
 import { asSessionId, err, ok, type EventBus, type ItemId, type LearnerId, type Result, type SessionId } from '../../../shared';
 import { composeSession, type Activity, type Candidate } from '../domain/composeSession';
@@ -13,9 +13,6 @@ import { buildExerciseView, type ExerciseView } from './exerciseView';
 
 /** Ejercicio listo para pantalla: la vista + si se muestra el pinyin + la velocidad del audio. */
 export type SessionExercise = ExerciseView & { readonly showPinyin: boolean; readonly audioRate: number };
-
-/** Con "desvanecido", el pinyin se oculta tras 3 aciertos con el ítem (RF-11). */
-export const FADE_AFTER_SUCCESSES = 3;
 
 export type StudyDeps = {
   readonly clock: ClockPort;
@@ -109,9 +106,7 @@ export const createStudyService = (deps: StudyDeps): StudyService => {
         settings.get(session.learnerId),
         cards.get(session.learnerId, item.id),
       ]);
-      const showPinyin =
-        prefs.pinyinMode === 'siempre' ||
-        (prefs.pinyinMode === 'desvanecido' && (card?.successCount ?? 0) < FADE_AFTER_SUCCESSES);
+      const showPinyin = pinyinVisibility(prefs.pinyinMode, card?.successCount ?? 0);
       return { ...buildExerciseView(activity, item, sameLevel, `${session.id}:${index}`), showPinyin, audioRate: prefs.audioRate };
     },
 

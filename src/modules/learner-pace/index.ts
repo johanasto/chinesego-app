@@ -1,9 +1,9 @@
 // API pública del módulo "learner-pace": ritmo, ajustes y sesión diaria.
 export type { StudyEvents } from './application/events';
+export { createItemQuery, type ItemDetail, type ItemQuery } from './application/itemQuery';
 export type { ChoiceOption, ExerciseView } from './application/exerciseView';
 export {
   createStudyService,
-  FADE_AFTER_SUCCESSES,
   type AnswerError,
   type SessionExercise,
   type StudyDeps,

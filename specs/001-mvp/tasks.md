@@ -93,11 +93,11 @@ anotada en la bitácora.
 **Objetivo:** ver toda la información de un ítem, con audio y etiquetas honestas.
 **Prueba independiente:** abrir un ítem coloquial y uno estándar (quickstart §2.3).
 
-- [ ] T037 [P] [US2] Pruebas del modo de pinyin (siempre / desvanecido tras ≥ 3 aciertos con `ReviewCard.successCount` / nunca) por partición de equivalencia y valores 2/3/4, en `src/modules/curriculum/domain/pinyinVisibility.test.ts`
-- [ ] T038 [US2] Regla `pinyinVisibility` en `src/modules/curriculum/domain/pinyinVisibility.ts`
-- [ ] T039 [US2] Componentes Etiquetas (Item.register, Item.region, Item.currency, Item.level, Item.reviewStatus de data-model.md §1) y Aviso de estado "revisado por IA", en `src/modules/curriculum/ui/` (RF-03.2)
-- [ ] T040 [US2] Pantalla Ficha `app/item/[id].tsx`: hanzi, pinyin (Item.pinyin) y pinyin hablado (Item.pinyinSpoken), audio con velocidad (Settings.audioRate), traducciones (Item.es, Item.literal), nota (Item.usage), ejemplo con audio (Item.examples) y "de libro" (Item.bookEquivalent)
-- [ ] T041 [US2] Prueba de componente de la ficha: estado visible, ninguna información solo por color y lector de pantalla, en `src/modules/curriculum/ui/ItemCard.test.tsx`
+- [x] T037 [P] [US2] Pruebas del modo de pinyin (siempre / desvanecido tras ≥ 3 aciertos con `ReviewCard.successCount` / nunca) por partición de equivalencia y valores 2/3/4, en `src/modules/curriculum/domain/pinyinVisibility.test.ts`
+- [x] T038 [US2] Regla `pinyinVisibility` en `src/modules/curriculum/domain/pinyinVisibility.ts`
+- [x] T039 [US2] Componentes Etiquetas (Item.register, Item.region, Item.currency, Item.level, Item.reviewStatus de data-model.md §1) y Aviso de estado "revisado por IA", en `src/modules/curriculum/ui/` (RF-03.2)
+- [x] T040 [US2] Pantalla Ficha `src/app/item/[id].tsx` (consulta `ItemQuery` en learner-pace; prueba de sistema en `tests/e2e/us2-item.spec.ts`): hanzi, pinyin (Item.pinyin) y pinyin hablado (Item.pinyinSpoken), audio con velocidad (Settings.audioRate), traducciones (Item.es, Item.literal), nota (Item.usage), ejemplo con audio (Item.examples) y "de libro" (Item.bookEquivalent)
+- [x] T041 [US2] Prueba de componente de la ficha: estado visible, ninguna información solo por color y lector de pantalla, en `src/modules/curriculum/ui/ItemCard.test.tsx`
 
 ---
 

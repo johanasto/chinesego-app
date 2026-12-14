@@ -11,7 +11,14 @@ import type { SessionExercise } from '../../application/studyService';
 import { Choices, ItemHanzi, ItemNotices, ListenButton } from './parts';
 import { RatingButtons } from './RatingButtons';
 
-type Props = { exercise: SessionExercise; audio: AudioPlayerPort; onAnswer: (rating: Rating) => void; busy?: boolean };
+type Props = {
+  exercise: SessionExercise;
+  audio: AudioPlayerPort;
+  onAnswer: (rating: Rating) => void;
+  busy?: boolean;
+  /** Abre la ficha del ítem (solo cuando ya se ve la respuesta). */
+  onOpenItem?: (itemId: string) => void;
+};
 
 const INSTRUCTIONS: Record<SessionExercise['type'], string> = {
   audio_to_meaning: 'Escucha y elige qué significa',
@@ -20,11 +27,14 @@ const INSTRUCTIONS: Record<SessionExercise['type'], string> = {
   complete_chunk: 'Completa la frase',
 };
 
-export function ExercisePanel({ exercise, audio, onAnswer, busy }: Props) {
+export function ExercisePanel({ exercise, audio, onAnswer, busy, onOpenItem }: Props) {
   const [chosen, setChosen] = useState<string | null>(null);
   const [revealed, setRevealed] = useState(false);
   const { item, showPinyin, audioRate } = exercise;
 
+  const openItem = onOpenItem ? (
+    <Button label="Ver ficha completa" variant="secondary" onPress={() => onOpenItem(item.id)} />
+  ) : null;
   const correct = 'correctId' in exercise && chosen === exercise.correctId;
   const choiceFeedback =
     chosen === null ? null : (
@@ -34,6 +44,7 @@ export function ExercisePanel({ exercise, audio, onAnswer, busy }: Props) {
         </AppText>
         <ItemHanzi item={item} showPinyin />
         <AppText>{item.es}</AppText>
+        {openItem}
         <Button label="Continuar" disabled={busy} onPress={() => onAnswer(correct ? 'good' : 'again')} />
       </View>
     );
@@ -44,6 +55,7 @@ export function ExercisePanel({ exercise, audio, onAnswer, busy }: Props) {
       <AppText variant="bodyLarge">{item.es}</AppText>
       {item.usage ? <AppText color="textSecondary">{item.usage}</AppText> : null}
       <ListenButton item={item} audio={audio} rate={audioRate} autoLabel="Escuchar el modelo" />
+      {openItem}
       <AppText color="textSecondary">¿Qué tal te fue?</AppText>
       <RatingButtons onRate={onAnswer} disabled={busy} />
     </View>

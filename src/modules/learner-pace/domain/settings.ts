@@ -1,6 +1,7 @@
 // Ajustes del estudiante con sus valores por defecto (data-model.md §2, RF-11).
 import type { PaceName } from './pace';
 
+// Mismo conjunto que curriculum/pinyinVisibility (el dominio no importa otros módulos).
 export type PinyinMode = 'siempre' | 'desvanecido' | 'nunca';
 export type ThemeSetting = 'claro' | 'oscuro' | 'auto';
 

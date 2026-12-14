@@ -102,7 +102,14 @@ export default function SessionScreen() {
       ) : null}
       {problem ? <AppText accessibilityRole="alert">{problem}</AppText> : null}
       {loaded ? (
-        <ExercisePanel key={`${loaded.session.id}:${loaded.session.cursor}`} exercise={loaded.exercise} audio={audio} onAnswer={answer} busy={busy} />
+        <ExercisePanel
+          key={`${loaded.session.id}:${loaded.session.cursor}`}
+          exercise={loaded.exercise}
+          audio={audio}
+          onAnswer={answer}
+          busy={busy}
+          onOpenItem={(itemId) => router.push({ pathname: '/item/[id]', params: { id: itemId } })}
+        />
       ) : problem ? null : (
         <AppText color="textSecondary">Cargando…</AppText>
       )}

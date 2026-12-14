@@ -2,8 +2,8 @@
 import { useState } from 'react';
 import { View } from 'react-native';
 
-import { needsStatusNotice, toSyllables, type Item } from '../../../curriculum';
-import { AppText, Button, HanziWithPinyin, spacing, Tag } from '../../../design-system';
+import { ItemTags, toSyllables, type Item } from '../../../curriculum';
+import { AppText, Button, HanziWithPinyin, spacing } from '../../../design-system';
 import type { AudioPlayerPort } from '../../../speech';
 import type { ChoiceOption } from '../../application/exerciseView';
 
@@ -18,23 +18,9 @@ export function ItemHanzi({ item, showPinyin, hero }: { item: Item; showPinyin: 
   );
 }
 
-const REGISTER_LABEL: Partial<Record<Item['register'], string>> = { coloquial: 'Coloquial', internet: 'Jerga de internet' };
-const STATUS_LABEL: Record<Item['reviewStatus'], string> = {
-  'borrador-ia': 'Borrador de IA, sin revisar',
-  'revisado-ia': 'Revisado por IA, pendiente de nativo',
-  'revisado-humano': 'Revisado por una persona, pendiente de nativo',
-  'verificado-nativo': 'Verificado por nativo',
-};
-
-/** Etiquetas de registro y aviso de estado de revisión (RF-03.2). */
+/** Etiquetas compactas dentro de un ejercicio: registro coloquial y estado (RF-03.2). */
 export function ItemNotices({ item }: { item: Item }) {
-  const register = REGISTER_LABEL[item.register];
-  return (
-    <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: spacing.xs }}>
-      {register ? <Tag label={register} tone="farol" /> : null}
-      {needsStatusNotice(item) ? <Tag label={STATUS_LABEL[item.reviewStatus]} /> : null}
-    </View>
-  );
+  return <ItemTags item={item} compact />;
 }
 
 type AudioProps = { item: Item; audio: AudioPlayerPort; rate: number; autoLabel?: string };

@@ -11,10 +11,10 @@ Une cada requisito con su tarea de implementación, su prueba y su nivel de prue
 | RF-06 Composición 50/20/30 | T031 | T026 | Componente / tabla de decisión | ✅ |
 | RF-06.1 Tope +20 % | T031 | T026 | Componente / valores límite | ✅ |
 | RF-06.2 Pausar y retomar | T032, T035 | T027, T036 | Componente + sistema / transición de estados | ✅ |
-| RF-03 Ficha completa | T039, T040 | T041 | Componente | ⬜ |
-| RF-03 Modos de pinyin | T038 | T037 | Componente / particiones + límites | ⬜ |
+| RF-03 Ficha completa | T039, T040 | T041, us2-item.spec | Componente + sistema | ✅ |
+| RF-03 Modos de pinyin | T038 | T037, itemQuery.test | Componente / particiones + límites | ✅ |
 | RF-03.1 Todo HSK 1, 75/25 en 7 días | T073, T076 | T021, T077 | Integración / simulación | ⬜ |
-| RF-03.2 Aviso `revisado-ia` | T039, T074 | T021, T041 | Estática (validador) + componente | ⬜ |
+| RF-03.2 Aviso `revisado-ia` | T039, T074 | T021, T041 | Estática (validador) + componente | 🟨 componente ✅, falta T074 |
 | RF-03.3 Fuente, licencia y créditos | T062 | T021, T079 | Estática + sistema | ⬜ |
 | RF-02 Ritmo y fecha estimada | T043, T044 | T042 | Componente / particiones | ⬜ |
 | RF-01 ¿Empiezas de cero? + prueba de 30 | T046, T048 | T045 | Componente / límites 0 y 30 | ⬜ |

@@ -3,7 +3,7 @@
 import devPack from '../../content/packs/dev/pack.json';
 import type { ContentRepository } from '../modules/curriculum';
 import { loadJsonContentRepository, type ContentPackData } from '../modules/curriculum/adapters/jsonContentRepository';
-import { createStudyService, type StudyEvents, type StudyService } from '../modules/learner-pace';
+import { createItemQuery, createStudyService, type ItemQuery, type StudyEvents, type StudyService } from '../modules/learner-pace';
 import {
   createSqliteSessionRepository,
   createSqliteSettingsRepository,
@@ -30,6 +30,7 @@ export type AppServices = {
   readonly audio: AudioPlayerPort;
   readonly events: EventBus<StudyEvents>;
   readonly study: StudyService;
+  readonly items: ItemQuery;
 };
 
 export type Infrastructure = Pick<AppServices, 'clock' | 'ids' | 'db' | 'content' | 'audio'>;
@@ -46,16 +47,19 @@ export const composeServices = (infra: Infrastructure): AppServices => {
     return learner;
   };
   const events = createEventBus<StudyEvents>();
+  const cards = createSqliteReviewCardRepository(infra.db);
+  const settings = createSqliteSettingsRepository(infra.db);
   const study = createStudyService({
     clock: infra.clock,
     ids: infra.ids,
     content: infra.content,
-    cards: createSqliteReviewCardRepository(infra.db),
+    cards,
     sessions: createSqliteSessionRepository(infra.db),
-    settings: createSqliteSettingsRepository(infra.db),
+    settings,
     events,
   });
-  return { ...infra, auth: createLocalAuth(currentLearner), sync: noSync, entitlements: everythingIncluded, events, study };
+  const items = createItemQuery({ content: infra.content, cards, settings });
+  return { ...infra, auth: createLocalAuth(currentLearner), sync: noSync, entitlements: everythingIncluded, events, study, items };
 };
 
 /**
