@@ -1,0 +1,34 @@
+# Ejemplos redactados por la IA (BORRADOR, T073) para las palabras sin frase corta en Tatoeba.
+# número del temario | hanzi | español
+8|我早上吃了两个包子。|Esta mañana me comí dos baozi.
+14|谢谢你！——不客气。|¡Gracias! —De nada.
+75|北京很好玩儿。|Pekín es muy divertido.
+90|我们今天晚上吃饺子吧。|Esta noche comamos jiaozi.
+100|我明天去医院看病。|Mañana voy al médico.
+127|我想吃面条儿。|Quiero comer fideos.
+135|你喜欢哪些水果？|¿Qué frutas te gustan?
+191|学校前边有一个书店。|Delante de la escuela hay una librería.
+213|外边下雨了。|Afuera está lloviendo.
+235|小朋友，你几岁了？|Pequeño, ¿cuántos años tienes?
+237|我女儿在小学读书。|Mi hija estudia en la primaria.
+238|他儿子是小学生。|Su hijo está en la primaria.
+280|请到这边来。|Venga por aquí, por favor.
+292|她在中学工作。|Ella trabaja en una escuela secundaria.
+293|我妹妹是中学生。|Mi hermana menor está en la secundaria.
+227|你几点下班？|¿A qué hora sales del trabajo?
+255|我吃了一半。|Me comí la mitad.
+291|我们中午吃饺子。|Al mediodía comemos jiaozi.
+178|我上午有课。|Tengo clase por la mañana.
+264|有的人喜欢喝茶。|A algunas personas les gusta el té.
+16|你们有什么菜？|¿Qué platos tienen?
+105|这个苹果三块钱。|Esta manzana cuesta tres yuanes.
+120|对不起！——没关系。|¡Perdón! —No importa.
+121|你怎么了？——没事。|¿Qué te pasa? —Nada, no pasa nada.
+218|喂？你在哪儿？|¿Aló? ¿Dónde estás?
+265|今天有点儿冷。|Hoy hace un poco de frío.
+271|老师，再见！|¡Adiós, profesor!
+19|我去超市买水果。|Voy al súper a comprar fruta.
+29|我到学校了。|Ya llegué a la escuela.
+55|现在三点十分。|Son las tres y diez.
+104|我家有五口人。|En mi familia somos cinco.
+172|五月一日我们不上班。|El uno de mayo no trabajamos.

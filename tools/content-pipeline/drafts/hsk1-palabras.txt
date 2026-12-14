@@ -1,0 +1,303 @@
+# Glosario de HSK 1 en español (BORRADOR DE IA, T073). Una línea por palabra del temario:
+# número | español | literal | uso | registro (opcional, por defecto neutro) | región (opcional, por defecto general)
+# El número es el del temario HSK 2025 (ofou/hsk). Lo revisa un segundo modelo (T074) y, más adelante, una persona.
+1|amar; encantar|amor, amar|Para personas y para gustos fuertes: 我爱你 «te quiero», 我爱吃饺子 «me encantan los jiaozi».
+2|ocho|ocho|Número de la suerte en China: suena parecido a 发 «prosperar».
+3|papá|papá (repetido)|Lo normal en casa. La segunda sílaba va en tono neutro: bàba.
+4|(partícula de sugerencia o suposición)|partícula|Al final de la frase: 走吧 «vamos», 你是老师吧？ «eres profesor, ¿no?». Suaviza órdenes.
+5|de día; durante el día|blanco + día|Lo contrario de 晚上 «por la noche».
+6|cien|cien|一百 «cien», 两百 «doscientos».
+7|medio; mitad|mitad|Con horas: 三点半 «las tres y media». 一半 es «la mitad» de algo.
+8|baozi (bollo relleno al vapor)|bollo + sufijo|Desayuno típico del norte; se compran en la calle muy temprano.
+9|vaso; taza|copa + sufijo|Se cuenta con 个: 一个杯子. 一杯水 es «un vaso de agua».
+10|(clasificador de libros y cuadernos)|raíz, tomo|一本书 «un libro». Se pone entre el número y el sustantivo.
+11|lado|borde, lado|Casi siempre en compuestos: 这边 «por aquí», 外边 «afuera», 左边 «la izquierda».
+12|enfermedad; enfermarse|enfermedad|Como sustantivo: 他的病 «su enfermedad». Como verbo: 他病了 «se enfermó».
+13|no|no|Niega el presente y el futuro: 我不去. Para el pasado se usa 没. Cambia a bú antes de cuarto tono.
+14|de nada|no seas cortés|La respuesta normal a 谢谢. Entre amigos también se oye 没事儿.
+15|no (hagas); no quiero|no + querer|Prohibir: 不要说话 «no hables». También rechazar: 我不要 «no quiero».
+16|plato (de comida); verdura|verdura|点菜 «pedir los platos» en el restaurante. 中国菜 «comida china».
+17|té|té|喝茶 «tomar té». En un restaurante suelen servirlo sin pedirlo.
+18|cantar|cantar|唱歌 «cantar canciones»; el karaoke (KTV) es un plan muy común.
+19|supermercado|súper + mercado|Préstamo del inglés supermarket adaptado.
+20|coche; vehículo|vehículo|Sirve para casi cualquier vehículo: 开车 «manejar», 坐车 «ir en coche/bus».
+21|comer|comer|吃饭 «comer» en general, aunque no haya arroz. 你吃了吗？ es un saludo entre conocidos.
+22|taxi|salir + alquilar + vehículo|En la calle también se dice 打车 «tomar un taxi» y 的士 en el sur.
+23|ponerse; llevar puesto (ropa, zapatos)|vestir|Para ropa y zapatos: 穿衣服. Para gorros y gafas se usa 戴.
+24|llamar por teléfono|golpear + teléfono|打 sirve para muchas acciones: 打电话 «llamar», 打车 «tomar taxi».
+25|grande; mayor (de edad)|grande|你多大？ «¿cuántos años tienes?» (a un adulto joven).
+26|todos; todo el mundo|grande + familia|Dirigirse a un grupo: 大家好 «hola a todos».
+27|universidad|gran + estudio|上大学 «ir a la universidad».
+28|universitario; estudiante universitario|universidad + estudiante|Compuesto de 大学 + 学生.
+29|llegar; hasta|llegar|到了 «ya llegué». Como «hasta»: 从八点到九点 «de ocho a nueve».
+30|(partícula de posesión o descripción)|partícula|我的书 «mi libro», 好吃的菜 «comida rica». Se pronuncia de, sin tono.
+31|hermano menor|hermano menor (repetido)|Para el mayor: 哥哥.
+32|(prefijo de los ordinales)|orden|第一 «primero», 第二天 «el segundo día / al día siguiente».
+33|(punto de la hora); un poco|punto|三点 «las tres». 一点儿 «un poco». También 点菜 «pedir comida».
+34|teléfono; número de teléfono|eléctrico + palabra|你的电话是多少？ «¿cuál es tu número?».
+35|computadora|eléctrico + cerebro|笔记本电脑 es «laptop».
+36|televisión|eléctrico + mirar|看电视 «ver la tele».
+37|película; cine|eléctrico + sombra|看电影 «ver una película».
+38|cine (la sala)|película + local|去电影院 «ir al cine».
+39|tienda; local|tienda|Suele ir en compuestos: 饭店, 书店, 商店.
+40|cosa; cosas|este + oeste|买东西 «hacer compras». La segunda sílaba va neutra: dōngxi.
+41|todos; todo (adverbio)|todo|Va antes del verbo: 我们都去 «vamos todos».
+42|leer (en voz alta); estudiar|leer|读书 «estudiar / leer libros». 读 en voz alta; para leer en silencio también 看.
+43|estudiar; ir a la escuela|leer + libro|他在读书 puede ser «está leyendo» o «está estudiando (en la escuela)».
+44|correcto; cierto; (dirigido) a|correcto|对！ «¡exacto!». 对不起 «perdón». Como preposición: 对他很好 «es bueno con él».
+45|perdón; lo siento|no poder mirar de frente|Disculpa seria. Para algo leve (pasar, llamar) es más natural 不好意思.
+46|mucho; muchos; más de|mucho|很多人 «mucha gente». En preguntas: 多大？ «¿qué tamaño / edad?».
+47|cuánto; cuántos|mucho + poco|Para cantidades grandes o precios: 多少钱？ «¿cuánto cuesta?». Para menos de diez se usa 几.
+48|hijo|hijo + sufijo|Hija es 女儿.
+49|dos|dos|Para contar y en números: 二十. Antes de clasificador se usa 两: 两个人.
+50|comida; arroz cocido|comida|吃饭 «comer». 早饭, 午饭, 晚饭: desayuno, almuerzo, cena.
+51|hotel; restaurante|comida + local|Según el lugar puede ser hotel o restaurante grande.
+52|habitación; cuarto|casa + espacio|En un hotel: 我的房间.
+53|avión|volar + máquina|坐飞机 «ir en avión».
+54|muy; extremadamente|no + común|Más fuerte que 很: 非常好 «buenísimo».
+55|minuto; (unidad de dinero: céntimo)|dividir|Con la hora: 五点十分 «las cinco y diez». En dinero, 一分 es la centésima parte de un yuan.
+56|minuto (duración)|minuto + reloj|Duración: 十分钟 «diez minutos». Para la hora del reloj basta 分.
+57|contento; alegre|alto + interés|很高兴认识你 «encantado de conocerte».
+58|hermano mayor|hermano mayor (repetido)|Para el menor: 弟弟.
+59|canción|canción|唱歌 «cantar», 听歌 «escuchar música».
+60|(clasificador general)|unidad|El clasificador más usado: 一个人, 三个苹果. Al hablar suele ir sin tono: ge.
+61|dar; para (alguien)|dar|给我 «dámelo». Como «para»: 给妈妈打电话 «llamar a mamá».
+62|trabajar; trabajo|obra + hacer|你做什么工作？ «¿en qué trabajas?».
+63|empresa; compañía|público + administrar|在公司上班 «trabajar en una empresa».
+64|perro|perro|Se cuenta con 只: 一只狗.
+65|caro|valioso|太贵了！ «¡qué caro!». Al regatear es la frase clave.
+66|país|país|Suele ir en compuestos: 中国, 外国 «extranjero».
+67|todavía; también; aún más|regresar|你还在吗？ «¿sigues ahí?». 还要 «quiero más». Se lee hái (con otro sentido, huán, es «devolver»).
+68|niño; hijo (sin especificar)|niño + sufijo|你有孩子吗？ «¿tienes hijos?».
+69|idioma chino (mandarín)|Han + lengua|Lo dicen sobre todo los extranjeros; los chinos dicen también 中文 o 普通话.
+70|caracteres chinos|Han + carácter|写汉字 «escribir caracteres».
+71|bien; bueno|mujer + niño (en el carácter)|你好 «hola». 好的 «vale». Delante de un adjetivo es «muy»: 好大.
+72|rico; sabroso|bueno + comer|Para la comida. Para bebidas: 好喝.
+73|bonito; lindo; (película) buena|bueno + mirar|Para personas, ropa y películas: 这个电影很好看.
+74|agradable de oír; bonito (sonido)|bueno + escuchar|Para canciones y voces: 好听的歌.
+75|divertido|bueno + jugar|Con erhua (wánr), típico del norte. En el sur se dice 好玩.|coloquial|norte
+76|número; día del mes|número|几号？ «¿qué día (del mes)?». 五号 «el día cinco». También número de habitación o de teléfono.
+77|beber; tomar|beber|喝水, 喝茶, 喝咖啡. Para la sopa también se usa 喝.
+78|y; con|armonía|Une sustantivos: 我和你 «tú y yo». No se usa para unir frases (no es «y» de «y luego»).
+79|muy|muy|Delante del adjetivo casi siempre, aunque no se traduzca: 我很好 «estoy bien».
+80|después; detrás|detrás|以后 «después», 后边 «atrás».
+81|volver; regresar|girar, volver|回家 «volver a casa». Como clasificador: 一回 «una vez».
+82|saber (hacer); poder; ir a (futuro)|reunir|Habilidad aprendida: 我会说汉语. Probabilidad: 明天会下雨.
+83|tren|fuego + vehículo|坐火车 «ir en tren». El tren de alta velocidad es 高铁.
+84|huevo (de gallina)|gallina + huevo|番茄炒鸡蛋 «huevo con tomate» es un plato casero muy común.
+85|cuántos (pocos); unos cuantos|cuántos|Para cantidades pequeñas: 几个？ «¿cuántos?». Con la edad de niños: 你几岁？
+86|casa; hogar; familia; (clasificador de tiendas)|casa|回家 «volver a casa». 一家饭店 «un restaurante».
+87|familiares; familia|casa + persona|我的家人 «mi familia».
+88|ver; encontrarse con|ver|明天见 «nos vemos mañana». 见朋友 «quedar con amigos».
+89|(clasificador de ropa y asuntos)|pieza|一件衣服 «una prenda», 一件事 «un asunto».
+90|jiaozi (empanadillas chinas)|jiaozi + sufijo|Comida de Año Nuevo en el norte. 包饺子 «hacer jiaozi».
+91|llamarse; llamar|gritar, llamar|你叫什么名字？ «¿cómo te llamas?».
+92|hermana mayor|hermana mayor (repetido)|Para la menor: 妹妹.
+93|este año|ahora + año|今年我二十岁.
+94|hoy|ahora + día|今天几号？ «¿qué día es hoy?».
+95|nueve|nueve|九 suena como 久 «largo tiempo»; se asocia a lo duradero.
+96|parecer; pensar (opinión)|sentir + obtener|Para opiniones: 我觉得很好 «me parece bien».
+97|abrir; encender; conducir|abrir|开门 «abrir la puerta», 开灯 «encender la luz», 开车 «manejar».
+98|manejar; conducir (un coche)|conducir + vehículo|你会开车吗？ «¿sabes manejar?».
+99|mirar; ver; leer|mirar|看书 «leer», 看电视 «ver la tele». También 看病 «ir al médico».
+100|ir al médico; atender a un paciente|ver + enfermedad|El paciente 去看病; el médico 给人看病.
+101|ver (lograr ver)|mirar + ver|Resultado: 我看见他了 «lo vi». 看 solo es «mirar».
+102|poder; estar permitido; no estar mal|poder + por|Permiso: 我可以进来吗？ Como valoración: 还可以 «no está mal».
+103|clase; lección|lección|上课 «tener clase», 第一课 «lección uno».
+104|boca; (clasificador de personas en una familia)|boca|你家有几口人？ «¿cuántos son en tu familia?».
+105|(clasificador del dinero: yuan); trozo|bloque|Al hablar se dice 块 en vez de 元: 十块钱 «diez yuanes».
+106|venir|venir|来我家吧 «ven a mi casa». También «traer»: 来一个 «póngame uno» al pedir.
+107|profesor; profesora|viejo + maestro|También sirve para dirigirse: 王老师.
+108|(partícula de acción terminada o de cambio)|terminar|吃了 «ya comí». Al final: 下雨了 «se puso a llover». Se lee le.
+109|frío|frío|今天很冷. Para bebidas frías también 冰.
+110|dentro; en|forro, interior|Tras un sustantivo: 房间里 «en la habitación».
+111|dos (con clasificador)|dos|Con clasificador o con 百/千: 两个人, 两千. Para contar sin más se usa 二.
+112|cero|cero|En números de teléfono el 1 se dice yāo y el 0 líng.
+113|seis|seis|Suena a 溜 «fluido»; por eso 666 se usa en internet como «¡qué crack!».
+114|mamá|mamá (repetido)|La segunda sílaba va neutra: māma.
+115|(partícula de pregunta de sí o no)|partícula|Al final de una afirmación la convierte en pregunta: 你好吗？
+116|comprar|comprar|买东西 «comprar cosas». Ojo: 买 (tercer tono) y 卖 (cuarto) son opuestos.
+117|vender|vender|Lo opuesto de 买. Solo cambia el tono.
+118|ocupado; estar ocupado|ocupado|你忙吗？ Muy usado como saludo de trabajo: 最近忙吗？
+119|gato|gato|Se cuenta con 只: 一只猫.
+120|no importa; no pasa nada|no hay relación|Respuesta a una disculpa. Entre amigos también 没事儿.
+121|no pasa nada; no tengo nada que hacer|no hay asunto|没事 «tranquilo». También «estar libre»: 我今天没事.
+122|no tener; no haber; no (en pasado)|no + tener|Niega 有: 我没有钱. Niega acciones pasadas: 我没有去.
+123|hermana menor|hermana menor (repetido)|Para la mayor: 姐姐.
+124|(sufijo plural de personas)|plural|Solo con personas y pronombres: 我们, 老师们. No se usa con números (三个学生, sin 们).
+125|arroz (cocido)|arroz + comida|En el restaurante: 来一碗米饭 «un tazón de arroz».
+126|pan|harina + envoltura|Llegó de Occidente: el pan no es comida tradicional china.
+127|fideos|harina + tira|Con erhua (miàntiáor), típico del norte. También 面条 y, en el menú, 面.|coloquial|norte
+128|nombre|nombre + carácter|你叫什么名字？ «¿cómo te llamas?».
+129|el año que viene|claro + año|明年见 «nos vemos el año que viene».
+130|mañana (el día siguiente)|claro + día|明天见 «hasta mañana».
+131|cuál; qué|cuál|哪国人？ «¿de qué país?». Con tono 3 es pregunta; 那 (tono 4) es «ese».
+132|cuál (de ellos)|cuál + unidad|Al hablar se pronuncia a menudo něige.
+133|dónde|dónde + interior|Más frecuente en el sur y por escrito. Como respuesta a un elogio, 哪里哪里 es «no es para tanto».
+134|dónde|dónde + erhua|La forma del norte de 哪里: 你去哪儿？|coloquial|norte
+135|cuáles|cuál + algunos|哪些人？ «¿qué personas?».
+136|ese; esa; aquello; entonces|ese|那是什么？ «¿qué es eso?». Al inicio de frase: 那我们走吧 «entonces, vámonos».
+137|allí; por allá|ese + lado|那边有人 «allá hay alguien».
+138|ese; esa (uno)|ese + unidad|Al hablar suele sonar nèige. También es muletilla para pensar: «este…».
+139|allí|ese + interior|Más del sur y de lo escrito; en el norte, 那儿.
+140|allí|ese + erhua|La forma del norte de 那里.|coloquial|norte
+141|esos; esas|ese + algunos|那些人 «esas personas».
+142|hombre; masculino|varón|男人, 男生. En los baños: 男.
+143|novio|hombre + amigo|Se abrevia en chats como 男朋友 → 男友.
+144|(partícula: ¿y…?; acción en curso)|partícula|我很好，你呢？ «Estoy bien, ¿y tú?». 他在看书呢 «está leyendo».
+145|poder (ser capaz o tener permiso)|capaz|Capacidad o posibilidad concreta: 你能来吗？ Para habilidades aprendidas se usa 会.
+146|tú|tú|El trato normal. 您 es la forma respetuosa.
+147|hola|tú + bien|Saludo neutro. Entre amigos muchas veces se saluda sin él: 嗨, 早.
+148|ustedes; vosotros|tú + plural|你们好 «hola a todos».
+149|año|año|一年 «un año». Con fechas: 二〇二六年.
+150|usted|tú + corazón|Trato de respeto para mayores, clientes o desconocidos. No tiene plural habitual.|estandar
+151|leche|vaca + leche|Para la leche de soya: 豆浆.
+152|mujer; femenino|mujer|女人, 女生. En los baños: 女.
+153|hija|mujer + hijo|Hijo es 儿子.
+154|novia|mujer + amigo|Se abrevia en chats como 女友.
+155|señora; señorita (formal)|mujer + persona culta|Trato formal: 王女士. En anuncios: 女士们，先生们.|estandar
+156|amigo; amiga|amigo + amigo|La segunda sílaba va neutra: péngyou.
+157|barato|barato|太贵了，便宜一点儿吧 «es muy caro, rebájelo un poco».
+158|bonito; lindo|bonito|Para personas, ropa y lugares. Ojo con el tono neutro: piàoliang.
+159|manzana|manzana + fruta|En Nochebuena se regalan manzanas (平安果) por el juego de palabras con 平安 «paz».
+160|siete|siete|Cuidado: 七 (qī) y 一 (yī) se confunden al oído.
+161|levantarse (de la cama)|levantarse + cama|你几点起床？ «¿a qué hora te levantas?».
+162|mil|mil|一千 «mil», 两千 «dos mil».
+163|delante; antes|delante|前边 «adelante», 以前 «antes».
+164|dinero|dinero|多少钱？ «¿cuánto cuesta?». 没钱 «no tengo plata».
+165|invitar; por favor|pedir|Al inicio: 请坐 «siéntese». También «invitar (a comer)»: 我请你 «yo invito».
+166|disculpe, ¿…?; una pregunta|por favor + preguntar|Para preguntar a un desconocido: 请问，洗手间在哪儿？
+167|ir|ir|去中国 «ir a China». Sin 到: 去 + lugar.
+168|el año pasado|ir + año|去年我在北京.
+169|calor; caliente|caliente|今天很热. Para agua caliente: 热水.
+170|persona; gente|persona|中国人 «chino». 很多人 «mucha gente».
+171|conocer (a alguien); reconocer|reconocer + saber|很高兴认识你 «encantado de conocerte». No sirve para «conocer un lugar».
+172|día (del mes, escrito)|sol, día|En fechas escritas: 五月一日. Al hablar se prefiere 号.|estandar
+173|tres|tres|三 + 个: 三个人.
+174|tienda|comercio + tienda|Palabra general; para un súper se usa 超市.
+175|arriba; subir; anterior|arriba|桌子上 «sobre la mesa». 上车 «subir al coche». 上个月 «el mes pasado».
+176|ir a trabajar; estar en el trabajo|subir + turno|我九点上班. Lo contrario: 下班.
+177|tener clase; empezar la clase|subir + clase|Lo contrario: 下课.
+178|por la mañana (antes del mediodía)|arriba + mediodía|上午九点 «las nueve de la mañana».
+179|ir a la escuela|subir + escuela|孩子去上学了.
+180|poco; pocos; faltar|poco|很少 «muy poco». 少一个 «falta uno».
+181|quién|quién|Al hablar se dice shéi; shuí es una variante.
+182|qué|qué|你说什么？ «¿qué dices?». Al hablar suena shénme o shème.
+183|enfermarse|producir + enfermedad|他生病了 «se enfermó».
+184|diez|diez|十一 «once», 二十 «veinte».
+185|momento; cuando|tiempo + espera|…的时候 «cuando…»: 我吃饭的时候. 什么时候？ «¿cuándo?».
+186|tiempo (disponible)|tiempo + intervalo|你有时间吗？ «¿tienes tiempo?».
+187|asunto; cosa (que hacer)|asunto|有事 «tener algo que hacer». 没事 «no pasa nada».
+188|ser|ser|Une dos sustantivos: 我是学生. No se usa con adjetivos (我很高兴, sin 是).
+189|celular; teléfono móvil|mano + máquina|手机号 «número de celular». En China casi todo se paga con el celular.
+190|libro|libro|一本书 «un libro». 看书 «leer».
+191|librería|libro + tienda|去书店买书.
+192|agua|agua|En restaurantes se pide 热水 o 冰水 según el gusto.
+193|fruta|agua + fruto|吃水果 «comer fruta».
+194|dormir|dormir|Suele ir en compuestos: 睡觉, 睡午觉 «dormir la siesta».
+195|dormir; irse a dormir|dormir + sueño|我要睡觉了 «me voy a dormir».
+196|decir; hablar|hablar|说汉语 «hablar chino». 他说… «él dice…».
+197|hablar; conversar|decir + palabra|别说话 «no hables». No lleva objeto: no se dice 说话汉语.
+198|cuatro|cuatro|Suena parecido a 死 «morir»: muchos edificios evitan el piso 4.
+199|año (de edad)|año de edad|你几岁？ «¿cuántos años tienes?» (a un niño).
+200|él|él|Se pronuncia igual que 她 y 它: tā.
+201|ellos|él + plural|También para grupos mixtos.
+202|ello; él / ella (animal o cosa)|ello|Para animales y cosas. Al hablar se oye igual que 他 y 她.
+203|ellos / ellas (animales o cosas)|ello + plural|Poco frecuente al hablar.
+204|ella|mujer + él|Solo se distingue de 他 por escrito.
+205|ellas|ella + plural|Si el grupo es mixto se usa 他们.
+206|demasiado; muy|muy grande|Con 了: 太好了 «¡genial!», 太贵了 «¡qué caro!».
+207|día; cielo|cielo, día|一天 «un día». 天气 «clima».
+208|clima; tiempo (meteorológico)|cielo + aire|今天天气怎么样？ «¿qué tal el clima hoy?».
+209|escuchar; oír|escuchar|听音乐 «escuchar música». 听说 «he oído que…».
+210|oír (lograr oír)|escuchar + ver|Resultado: 我听见了 «lo oí». 听 solo es «escuchar».
+211|compañero de clase|mismo + estudiar|También para dirigirse a alumnos: 同学们.
+212|fuera; exterior|fuera|外国 «extranjero», 外边 «afuera».
+213|afuera; fuera|fuera + lado|外边很冷 «afuera hace frío». La segunda sílaba suele ir neutra.
+214|jugar; divertirse; pasear|jugar|去玩儿 «ir a divertirse / de paseo». En el norte con erhua: wánr.
+215|tarde (con retraso)|tarde|太晚了 «es muy tarde». 晚了 «llegué tarde».
+216|cena|tarde + comida|吃晚饭 «cenar».
+217|noche; por la noche|tarde + arriba|晚上好 «buenas noches» (al llegar). Para despedirse: 晚安.
+218|¡aló! (al teléfono); ¡oye!|alimentar (otro sentido)|Al contestar el teléfono suena wéi, en segundo tono.
+219|preguntar|preguntar|问老师 «preguntar al profesor». Para pedir algo se usa 请 o 要, no 问.
+220|pregunta; problema|preguntar + tema|没问题 «sin problema». 有问题吗？ «¿alguna pregunta?».
+221|yo|yo|我是… «soy…».
+222|nosotros|yo + plural|Al hablar con quien escucha, también 咱们 (incluye al oyente, más del norte).
+223|cinco|cinco|五 suena como 无 «nada».
+224|almuerzo|mediodía + comida|吃午饭 «almorzar».
+225|gustar|alegre + alegre|我喜欢你 «me gustas». Para cosas: 喜欢喝茶.
+226|abajo; bajar; siguiente|abajo|桌子下 «bajo la mesa». 下车 «bajar del coche». 下个月 «el mes que viene».
+227|salir del trabajo|bajar + turno|你几点下班？ «¿a qué hora sales del trabajo?».
+228|terminar la clase|bajar + clase|下课了！ «¡se acabó la clase!».
+229|por la tarde|abajo + mediodía|下午三点 «las tres de la tarde».
+230|llover|caer + lluvia|下雨了 «empezó a llover». Para nieve: 下雪.
+231|señor; esposo|antes + nacido|王先生 «el señor Wang». 我先生 «mi esposo».|estandar
+232|ahora|presente + estar|现在几点？ «¿qué hora es?».
+233|pensar; querer; extrañar|pensar|我想去 «quiero ir». 想你 «te extraño». 想 es más suave que 要.
+234|pequeño; joven|pequeño|小王 se usa con amigos o personas más jóvenes.
+235|niño (para dirigirse a niños)|pequeño + amigo|Forma cariñosa de hablar de niños o a niños.
+236|hora (duración)|pequeño + tiempo|Duración: 两个小时 «dos horas». Para la hora del reloj se usa 点.
+237|escuela primaria|pequeño + escuela|上小学 «ir a la primaria».
+238|alumno de primaria|primaria + estudiante|Niños de 6 a 12 años.
+239|algunos; unos|algunos|Con 这/那/哪: 这些, 那些, 哪些. 一些 «algunos».
+240|escribir|escribir|写汉字 «escribir caracteres».
+241|gracias|agradecer (repetido)|Respuesta: 不客气 o, entre amigos, 没事儿.
+242|nuevo|nuevo|新年快乐 «feliz año nuevo».
+243|semana|estrella + período|Los días: 星期一 «lunes»… 星期六 «sábado». Al hablar también 周 y 礼拜.
+244|domingo (más formal)|semana + sol|Más escrito; al hablar se prefiere 星期天.|estandar
+245|domingo|semana + día|Lo normal al hablar.
+246|descansar|descansar|休息一下 «descansa un rato».
+247|aprender; estudiar|aprender|学汉语 «aprender chino».
+248|estudiante|aprender + nacido|我是学生.
+249|estudiar; aprender|aprender + practicar|Más formal o general que 学: 好好学习 «estudia bien».
+250|escuela; colegio|aprender + escuela|在学校 «en la escuela».
+251|nieve|nieve|下雪 «nevar». En Pekín nieva poco, pero hace mucho frío.
+252|querer; necesitar; ir a|querer|Más directo que 想: 我要这个 «quiero este». Al pedir comida: 要一个…
+253|también|también|Va antes del verbo: 我也是 «yo también».
+254|uno|uno|Cambia de tono: yí antes de cuarto tono, yì antes de los demás. En teléfonos: yāo.
+255|la mitad|uno + mitad|一半 «la mitad». Con horas se usa 半: 三点半.
+256|un poco|uno + punto + erhua|Tras el verbo o adjetivo: 便宜一点儿 «un poco más barato». En el sur sin erhua: 一点.|coloquial|norte
+257|un momento; un poco (suaviza la acción)|uno + abajo|Tras el verbo suaviza: 等一下 «espera un momento», 看一下 «echa un vistazo».
+258|algunos; un poco de|uno + algunos|买一些水果 «comprar algo de fruta».
+259|ropa|ropa (dos caracteres)|买衣服 «comprar ropa». La segunda sílaba va neutra.
+260|médico; doctor|medicina + nacido|Al hablar también se dice 大夫 (dàifu) en el norte.
+261|hospital|medicina + patio|去医院 «ir al hospital». En China se va al hospital también para consultas simples.
+262|silla|silla + sufijo|Se cuenta con 把: 一把椅子.
+263|tener; haber|tener|我有… «tengo…». 有人吗？ «¿hay alguien?». Se niega con 没: 没有.
+264|algunos (de ellos)|tener + partícula|有的人喜欢… «a algunos les gusta…».
+265|un poco (algo negativo)|tener + un poco|Delante de adjetivos, casi siempre con sentido negativo: 有点儿贵 «algo caro».|coloquial|norte
+266|algunos; un poco|tener + algunos|有些人 «algunas personas». También «un poco»: 有些累.
+267|lluvia|lluvia|下雨 «llover». 大雨 «lluvia fuerte».
+268|yuan (unidad de moneda)|primero, origen|Escrito en precios: 10元. Al hablar se dice 块.|estandar
+269|mes; luna|luna|一月 «enero», 三个月 «tres meses».
+270|otra vez; de nuevo (futuro)|de nuevo|再说一遍 «dilo otra vez». 再见 «adiós».
+271|adiós|otra vez + ver|Despedida neutra. Entre amigos: 拜拜 o 回头见.
+272|estar (en); en; estar haciendo|estar|在家 «en casa». 我在吃饭 «estoy comiendo».
+273|temprano; (saludo) buenos días|temprano|早！ o 早上好 «buenos días». 太早了 «es muy temprano».
+274|desayuno|temprano + comida|吃早饭 «desayunar». También 早餐.
+275|por la mañana (temprano)|temprano + arriba|早上好 «buenos días».
+276|cómo; por qué|cómo|怎么走？ «¿cómo se llega?». 你怎么了？ «¿qué te pasa?».
+277|qué tal; cómo|cómo + manera|这个怎么样？ «¿qué tal este?».
+278|buscar; encontrar; dar (el cambio)|buscar|找人 «buscar a alguien». En una tienda: 找你五块 «le doy cinco de cambio».
+279|este; esta; esto|este|这是什么？ «¿qué es esto?».
+280|aquí; por aquí|este + lado|请这边走 «por aquí, por favor».
+281|este; esta (uno)|este + unidad|Al hablar suele sonar zhèige. También muletilla para pensar.
+282|aquí|este + interior|Más del sur y de lo escrito; en el norte, 这儿.
+283|aquí|este + erhua|La forma del norte de 这里: 来这儿.|coloquial|norte
+284|estos; estas|este + algunos|这些是我的 «estos son míos».
+285|de verdad; realmente; verdadero|verdadero|真好 «qué bien». 真的吗？ «¿en serio?».
+286|estar (haciendo algo ahora)|justo + estar|我正在吃饭 «justo estoy comiendo».
+287|(clasificador de animales y de uno de un par)|uno solo|一只猫 «un gato», 一只手 «una mano». Se lee zhī.
+288|saber (un dato)|conocer + camino|我知道 «lo sé». Para habilidades se usa 会; para personas, 认识.
+289|China|centro + país|中国人 «chino (persona)».
+290|idioma chino (sobre todo escrito)|China + escritura|Muy usado al hablar también: 你会说中文吗？
+291|mediodía|centro + mediodía|中午十二点.
+292|escuela secundaria|medio + escuela|Incluye 初中 y 高中.
+293|alumno de secundaria|secundaria + estudiante|Jóvenes de 12 a 18 años.
+294|vivir (residir); alojarse|vivir|你住在哪儿？ «¿dónde vives?».
+295|mesa|mesa + sufijo|Se cuenta con 张: 一张桌子.
+296|carácter (chino); letra|carácter|写字 «escribir». 这个字怎么读？ «¿cómo se lee este carácter?».
+297|ayer|ayer + día|昨天晚上 «anoche».
+298|sentarse; ir en (transporte)|sentarse|请坐 «siéntese». 坐车 «ir en coche/bus», 坐飞机 «ir en avión».
+299|hacer|hacer|做饭 «cocinar», 做作业 «hacer los deberes».
+300|cocinar; hacer la comida|hacer + comida|谁做饭？ «¿quién cocina?».

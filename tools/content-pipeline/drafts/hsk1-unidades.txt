@@ -1,0 +1,41 @@
+# Unidades de HSK 1 (BORRADOR DE IA, T073). Una línea por unidad, en orden de estudio:
+# lugar del sello (provisional) | tema | ítems (números del temario = palabras; cNNN = chunks)
+# Regla de diseño: 8–12 ítems por unidad y 1–3 chunks coloquiales por unidad, para que la exposición se acerque a 75/25.
+胡同|Saludos|146 71 147 221 188 13 241 14 271 c199 c124
+天安门|Personas|200 204 148 222 201 205 150 124 c129 c185 c184 c102
+故宫|Nombre y país|91 182 128 289 170 131 66 57 171 c186 c005
+景山|Números del 1 al 10|254 49 173 198 223 113 160 2 95 184 c130
+北海|Contar y cantidades|112 111 6 162 85 47 60 46 c190 c189
+什刹海|Familia|3 114 58 92 31 123 48 153 68 87 c131
+鼓楼|La casa|86 263 122 104 81 52 262 295 c141 c138 c158
+南锣鼓巷|Comer y beber|21 77 50 125 16 72 192 17 c140 c112 c174
+雍和宫|Comidas del día|274 224 216 300 299 8 90 127 126 c132 c176
+国子监|Comprar|116 117 164 105 268 65 157 40 c150 c104 c151
+天坛|En la tienda|174 19 39 191 252 15 278 279 c152 c153 c154
+前门|Este, ese, cuál|136 281 138 284 141 239 132 135 c155 c175 c193
+大栅栏|Dónde|133 134 282 283 139 140 272 110 c156 c167
+王府井|Direcciones|175 226 163 80 212 213 11 280 137 c168 c149
+颐和园|Ir y venir|167 106 29 298 20 98 22 83 53 c157 c133
+圆明园|Días y años|94 130 297 207 93 129 168 149 269 76 c160 c139
+香山|La hora|33 55 56 7 232 236 185 186 c159 c171 c117
+北京大学|Partes del día|273 275 178 291 229 217 5 215 c182 c183 c196
+清华大学|La semana y dormir|243 244 245 199 172 161 195 194 c148 c143
+798艺术区|Trabajo|62 63 176 227 118 246 231 155 c166 c111 c170
+三里屯|En la escuela|250 248 107 211 103 177 228 179 c179 c126
+鸟巢|Estudiar chino|247 249 42 43 240 296 70 69 290 c144 c147
+水立方|Grande y pequeño|27 28 237 238 292 293 235 25 234 c192
+八达岭长城|Hablar y preguntar|196 197 219 220 166 165 209 210 c010 c135 c142
+十三陵|Mirar y ver|99 101 73 36 37 38 158 74 c113 c145 c198
+卢沟桥|El teléfono|34 24 189 35 218 61 97 c165 c164 c122 c121
+潘家园|Gustos|1 225 59 18 214 75 96 233 c146 c115 c136
+琉璃厂|Animales y cosas|64 119 202 203 287 190 10 9 c109 c195
+后海|La ropa|259 23 89 242 180 206 c103 c105 c106 c114
+地坛|El clima|208 109 169 267 230 251 285 c173 c116 c101
+恭王府|La salud|12 183 100 260 261 151 193 159 84 c163 c012
+陶然亭|En el hotel|51 26 32 294 286 187 c178 c177 c001 c118 c161
+玉渊潭|Disculpas|45 120 121 44 54 79 c009 c181 c003 c128 c187
+奥林匹克森林公园|Saber y poder|288 82 145 102 108 c123 c110 c011 c172 c119
+北京站|Partículas|270 67 253 41 115 144 4 30 c127 c015 c120
+中关村|Un poco, algunos|255 256 257 258 264 265 266 c188 c014 c134 c137
+国贸|Amigos|142 152 143 154 156 88 276 277 c107 c108 c162
+簋街|Quién y con quién|181 78 c125 c180 c191 c197 c194 c169

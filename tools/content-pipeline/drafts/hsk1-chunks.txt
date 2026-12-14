@@ -1,0 +1,113 @@
+# Chunks de HSK 1 (BORRADOR DE IA, T073). Una línea por chunk:
+# id | hanzi | español | literal | función | registro | región | vigencia | uso | libro | ejemplo (hanzi) | ejemplo (español) | extra
+# Si el id es de la semilla (c001–c026) y el hanzi es "=", se toman los campos de content/seed/chunks-semilla.jsonl.
+# extra: JSON opcional (nivel_excepcion, duda, revisado_en).
+# El nivel no se escribe aquí: build_hsk1.py lo calcula con el temario (nivel de la palabra más difícil).
+c001|=|||||||||对不起！——没事儿。|¡Perdón! —Tranqui, no pasa nada.|
+c003|=|||||||||对对对，我也想去。|Sí, sí, yo también quiero ir.|
+c005|=|||||||||那个……你叫什么名字？|Este… ¿cómo te llamas?|
+c010|=|||||||||明天来我家？没问题！|¿Mañana a mi casa? ¡Sin problema!|
+c012|=|||||||||你怎么了？不高兴吗？|¿Qué te pasa? ¿Estás triste?|
+c015|=|||||||||好吧，我们明天去。|Bueno, está bien: vamos mañana.|
+c009|=|||||||||不好意思，请问医院在哪儿？|Disculpe, ¿dónde está el hospital?|{"nivel_excepcion": "不好意思 es nivel 2 en el temario 2025, pero es la disculpa más frecuente en la calle; se enseña desde el principio."}
+c011|=|||||||||等一下，我来了！|¡Espera un momento, ya voy!|{"nivel_excepcion": "等 es nivel 2 en el temario 2025, pero 等一下 se oye a diario desde el primer día."}
+c014|=|||||||||走吧，我们去吃饭。|Vamos, vamos a comer.|{"nivel_excepcion": "走 es nivel 2 en el temario 2025; 走吧 es de uso diario y muy útil desde el principio."}
+c101|真的吗|¿De verdad?|verdadero + partícula de pregunta|reaccion|neutro|general|estable|Para mostrar sorpresa o pedir confirmación. Más suave que 真的假的.||真的吗？你会说汉语？|¿De verdad? ¿Hablas chino?|
+c102|是吗|¿Ah, sí?|ser + partícula de pregunta|reaccion|coloquial|general|estable|Reacción a una noticia: muestra interés, no duda. Con tono bajo suena a «ah, mira».||是吗？我不知道。|¿Ah, sí? No lo sabía.|
+c103|太好了|¡Genial! / ¡Qué bien!|demasiado bueno + 了|reaccion|neutro|general|estable|Alegría ante una buena noticia. El 了 final es obligatorio aquí.||明天不上班？太好了！|¿Mañana no trabajamos? ¡Genial!|
+c104|太贵了|¡Qué caro!|demasiado caro + 了|situacional|coloquial|general|estable|La frase clave para empezar a regatear en mercados y puestos.||一百块？太贵了！|¿Cien yuanes? ¡Qué caro!|
+c105|我的天|¡Dios mío!|mi cielo|reaccion|coloquial|general|estable|Sorpresa fuerte, buena o mala. Sin connotación religiosa.||我的天，太贵了！|¡Dios mío, qué caro!|
+c106|天哪|¡Madre mía!|cielo + partícula|reaccion|coloquial|general|estable|Como 我的天, un poco más dramático. También se escribe 天啊.||天哪，九点了！|¡Madre mía, ya son las nueve!|
+c107|不会吧|¡No puede ser!|no + poder + partícula|reaccion|coloquial|general|estable|Incredulidad ante algo inesperado, normalmente malo.||不会吧，他没来？|¡No puede ser! ¿No vino?|
+c108|不是吧|¿En serio? / ¡No me digas!|no ser + partícula|reaccion|coloquial|general|estable|Parecida a 不会吧; suena más a queja o asombro.||不是吧，他是你哥哥？|¿En serio? ¿Él es tu hermano mayor?|
+c109|真好|¡Qué bien!|verdaderamente bueno|reaccion|coloquial|general|estable|Alegría o envidia sana: 你有男朋友了？真好！||你明天不上课？真好！|¿Mañana no tienes clase? ¡Qué bien!|
+c110|还可以|No está mal|todavía + poder|reaccion|coloquial|general|estable|Valoración tibia: ni bueno ni malo. Muy útil para opinar de comida.||这个菜怎么样？还可以。|¿Qué tal este plato? No está mal.|
+c111|还好|Bien, más o menos / Menos mal|todavía + bien|reaccion|coloquial|general|estable|Respuesta modesta a 忙吗？ o 累吗？. También «menos mal»: 还好你来了.||你忙吗？还好。|¿Estás ocupado? Más o menos.|
+c112|太好吃了|¡Está buenísimo!|demasiado sabroso + 了|reaccion|coloquial|general|estable|Elogio a la comida; a quien cocinó le encanta oírlo.||妈妈做的饺子太好吃了！|¡Los jiaozi de mamá están buenísimos!|
+c113|真漂亮|¡Qué bonito! / ¡Qué guapa!|verdaderamente bonito|reaccion|neutro|general|estable|Para personas, ropa y lugares.||你的衣服真漂亮！|¡Qué bonita tu ropa!|
+c114|没什么|No es nada|no hay qué|reaccion|coloquial|general|estable|Quita importancia a algo, o responde a un agradecimiento.||谢谢你！——没什么。|¡Gracias! —No es nada.|
+c115|太好玩儿了|¡Qué divertido!|demasiado divertido + 了|reaccion|coloquial|norte|estable|Con erhua, típico del norte. En el sur: 太好玩了.||北京太好玩儿了！|¡Pekín es divertidísimo!|
+c116|好冷|¡Qué frío!|muy frío|reaccion|coloquial|general|estable|Aquí 好 significa «muy». Igual: 好热 «qué calor», 好贵 «qué caro».||今天好冷！|¡Qué frío hace hoy!|
+c117|太晚了|Ya es muy tarde|demasiado tarde + 了|situacional|neutro|general|estable|Para despedirse por la noche o rechazar un plan.||太晚了，我回家了。|Ya es muy tarde, me voy a casa.|
+c118|没事没事|Tranquilo, tranquilo|no hay asunto (repetido)|reaccion|coloquial|general|estable|Repetir suaviza y calma. Respuesta típica a una disculpa.||对不起！——没事没事。|¡Perdón! —Tranquilo, tranquilo.|
+c119|好了好了|Ya, ya (está bien)|bien + 了 (repetido)|reaccion|coloquial|general|estable|Para calmar a alguien o cortar una discusión.||好了好了，我知道了。|Ya, ya, ya entendí.|
+c120|那好吧|Bueno, vale (qué remedio)|entonces bien + partícula|acuerdo|coloquial|general|estable|Aceptar algo sin mucho entusiasmo.||你今天没时间？那好吧。|¿Hoy no tienes tiempo? Bueno, vale.|
+c121|好的|Vale / De acuerdo|bien + partícula|acuerdo|neutro|general|estable|La forma más común de decir «vale», en persona y en mensajes.||明天八点见。——好的。|Nos vemos mañana a las ocho. —Vale.|
+c122|好的好的|Vale, vale|bien (repetido)|acuerdo|coloquial|general|estable|Repetir muestra prisa o ganas de complacer. Muy común al teléfono.||好的好的，我知道了。|Vale, vale, entendido.|
+c123|可以可以|Sí, claro / Vale|poder (repetido)|acuerdo|coloquial|general|estable|Acepta una petición con amabilidad.||我坐这儿，可以吗？——可以可以。|¿Me siento aquí? —Sí, claro.|
+c124|我也是|Yo también|yo también ser|acuerdo|neutro|general|estable|Sirve para casi todo: 我也是学生, 我也是！ (también para gustos).||我喜欢喝茶。——我也是！|Me gusta el té. —¡A mí también!|
+c125|是的|Sí, así es|ser + partícula|acuerdo|neutro|general|estable|Afirmación algo formal. Entre amigos se oye más 对 o 嗯.||你是老师吗？——是的。|¿Eres profesor? —Sí.|
+c126|知道了|Entendido / Ya sé|saber + 了|acuerdo|coloquial|general|estable|Confirma que recibiste el mensaje. Dicho seco puede sonar a «ya, ya».||明天早上八点上课。——知道了。|Mañana hay clase a las ocho. —Entendido.|
+c127|都可以|Cualquiera me vale|todo poder|acuerdo|coloquial|general|estable|Cuando te dan a elegir y no te importa. Educado, a diferencia de 随便.||喝茶还是喝水？——都可以。|¿Té o agua? —Cualquiera me vale.|
+c128|对了|¡Ah, por cierto!|correcto + 了|conector|coloquial|general|estable|Para cambiar de tema cuando te acuerdas de algo.||对了，你明天有时间吗？|Por cierto, ¿mañana tienes tiempo?|
+c129|你呢|¿Y tú?|tú + partícula|particula|neutro|general|estable|Devuelve la pregunta sin repetirla.||我很好，你呢？|Estoy bien, ¿y tú?|
+c130|对吧|¿Verdad?|correcto + partícula|particula|coloquial|general|estable|Al final de una frase para pedir que te den la razón.||你是中国人，对吧？|Eres chino, ¿verdad?|
+c131|是吧|¿No? / ¿A que sí?|ser + partícula|particula|coloquial|general|estable|Como 对吧, más suave.||这个很好吃，是吧？|Esto está rico, ¿a que sí?|
+c132|吃了吗|¿Ya comiste?|comer + 了 + pregunta|situacional|coloquial|general|estable|Saludo entre conocidos, sobre todo personas mayores. No es una invitación a comer.||王老师，吃了吗？|Profesor Wang, ¿ya comió?|
+c133|来了来了|¡Ya voy, ya voy!|venir + 了 (repetido)|situacional|coloquial|general|estable|Lo que se grita cuando llaman a la puerta o te llaman desde otro cuarto.||有人吗？——来了来了！|¿Hay alguien? —¡Ya voy, ya voy!|
+c134|去吧|Anda, ve|ir + partícula|particula|coloquial|general|estable|Anima a alguien a ir, o le da permiso.||你想去？去吧！|¿Quieres ir? ¡Anda, ve!|
+c135|说吧|Dime / Suéltalo|decir + partícula|particula|coloquial|general|estable|Invita al otro a contar algo. Puede sonar impaciente.||你有什么事？说吧。|¿Qué pasa? Dime.|
+c136|想什么呢|¿En qué piensas?|pensar qué + partícula|particula|coloquial|general|estable|Cuando alguien está distraído. 呢 hace la pregunta más suave.||你想什么呢？|¿En qué estás pensando?|
+c137|好不好|¿Vale? / ¿Sí?|bueno no bueno|particula|coloquial|general|estable|Al final de una propuesta para pedir acuerdo con cariño.||我们去吃饺子，好不好？|Vamos a comer jiaozi, ¿vale?|
+c138|是不是|¿No es así?|ser no ser|particula|coloquial|general|estable|Pregunta de confirmación; puede ir al final o en medio: 你是不是累了？||你是不是病了？|¿No estarás enfermo?|
+c139|去不去|¿Vas o no?|ir no ir|particula|coloquial|general|estable|Pregunta directa entre amigos; pide un sí o un no.||明天看电影，你去不去？|Mañana vamos al cine, ¿vienes o no?|
+c140|吃吧|Come, come|comer + partícula|particula|coloquial|general|estable|Para ofrecer comida. Los anfitriones lo repiten mucho: 多吃点儿.||饭好了，吃吧！|La comida está lista, ¡a comer!|
+c141|回家吧|Vámonos a casa|volver a casa + partícula|particula|neutro|general|estable|Propone irse. Con 吧 suena a sugerencia, no a orden.||太晚了，回家吧。|Ya es tarde, vámonos a casa.|
+c142|你说呢|¿Tú qué dices? / ¿Tú qué crees?|tú decir + partícula|particula|coloquial|general|estable|Pide la opinión del otro. Con tono irónico: «¿tú qué crees?».||我们去哪儿吃饭？你说呢？|¿Dónde comemos? ¿Tú qué dices?|
+c143|我也不知道|Yo tampoco sé|yo también no saber|reaccion|coloquial|general|estable|也 va antes de 不: 我也不… «yo tampoco…».||他去哪儿了？——我也不知道。|¿A dónde fue? —Yo tampoco sé.|
+c144|我是说|O sea, lo que digo es…|yo ser decir|muletilla|coloquial|general|estable|Para aclarar o corregir lo que acabas de decir.||我是说，明天我没时间。|O sea, mañana no tengo tiempo.|
+c145|你看|Mira…|tú mirar|muletilla|coloquial|general|estable|Para introducir una explicación o un argumento, aunque no haya nada que mirar.||你看，现在太晚了。|Mira, ya es muy tarde.|
+c146|我觉得吧|Yo creo que…|yo parecer + partícula|muletilla|coloquial|general|estable|吧 tras 我觉得 hace una pausa y suaviza la opinión que viene.||我觉得吧，这个太贵了。|Yo creo que… esto es muy caro.|
+c147|怎么说呢|¿Cómo te lo digo?|cómo decir + partícula|muletilla|coloquial|general|estable|Para pensar antes de algo delicado o difícil de explicar.||怎么说呢，这个菜还可以。|¿Cómo te lo digo? Este plato no está mal.|
+c148|我想想|Déjame pensar|yo pensar (repetido)|muletilla|coloquial|general|estable|El verbo repetido hace la acción breve. También 我想一想.||你几点来？——我想想……八点吧。|¿A qué hora vienes? —Déjame pensar… a las ocho.|
+c149|那什么|Esto… / Oye…|ese qué|muletilla|coloquial|norte|estable|Muletilla del norte para empezar a hablar o cambiar de tema.||那什么，我回家了。|Oye, me voy a casa.|
+c150|多少钱|¿Cuánto cuesta?|cuánto dinero|situacional|neutro|general|estable|La pregunta básica para comprar: 这个多少钱？||这个多少钱？|¿Cuánto cuesta esto?|
+c151|便宜一点儿吧|Rebájemelo un poco|barato un poco + partícula|situacional|coloquial|norte|estable|Para regatear en mercados. En el sur, sin erhua: 便宜一点吧.||太贵了，便宜一点儿吧。|Es muy caro, rebájemelo un poco.|
+c152|我要这个|Quiero este|yo querer este|situacional|neutro|general|estable|Señalando en una tienda o en el menú.||我要这个，谢谢。|Quiero este, gracias.|
+c153|来一个|Póngame uno|venir uno|situacional|coloquial|general|estable|Al pedir comida o bebida. 来 aquí significa «traer, servir».||来一个包子，谢谢！|¡Póngame un baozi, gracias!|
+c154|不要了|Ya no quiero / No, gracias|no querer + 了|situacional|coloquial|general|estable|Rechaza algo que te ofrecen o cancela un pedido.||还要米饭吗？——不要了，谢谢。|¿Quiere más arroz? —No, gracias.|
+c155|还要什么|¿Algo más?|todavía querer qué|situacional|neutro|general|estable|Lo pregunta el vendedor o el camarero.||你还要什么？|¿Quiere algo más?|
+c156|你在哪儿|¿Dónde estás?|tú estar dónde|situacional|coloquial|norte|estable|Lo primero que se pregunta al teléfono para quedar.||喂，你在哪儿？|¿Aló? ¿Dónde estás?|
+c157|我到了|Ya llegué|yo llegar + 了|situacional|neutro|general|estable|Aviso típico por mensaje al llegar a un lugar.||我到了，你在哪儿？|Ya llegué, ¿dónde estás?|
+c158|有人吗|¿Hay alguien?|haber persona + pregunta|situacional|neutro|general|estable|Al entrar en una tienda vacía o al tocar una puerta.||你好，有人吗？|Hola, ¿hay alguien?|
+c159|几点了|¿Qué hora es?|cuántos puntos + 了|situacional|coloquial|general|estable|Forma corta de 现在几点了？. El 了 indica «a estas alturas».||几点了？我要回家了。|¿Qué hora es? Me tengo que ir a casa.|
+c160|明天见|Hasta mañana|mañana ver|cortesia|neutro|general|estable|Despedida de compañeros que se verán al día siguiente.||下课了，明天见！|Se acabó la clase, ¡hasta mañana!|
+c161|我回家了|Me voy a casa|yo volver casa + 了|situacional|neutro|general|estable|Para despedirse del trabajo o de una reunión.||太晚了，我回家了。|Ya es tarde, me voy a casa.|
+c162|我请你|Yo invito|yo invitar tú|situacional|coloquial|general|estable|En China suele pagar uno solo; los demás invitan la próxima vez.||今天我请你吃饭！|¡Hoy te invito a comer!|
+c163|多喝热水|Bebe agua caliente|mucho beber agua caliente|situacional|coloquial|general|estable|El consejo típico para cualquier malestar. En internet se usa en broma por lo poco útil que es.||你病了？多喝热水。|¿Estás enfermo? Bebe agua caliente.|
+c164|给我一个|Dame uno|dar yo uno|situacional|coloquial|general|estable|Directo; con 请 o 吧 suena más amable.||这个苹果很好，给我一个。|Esta manzana está buena, dame una.|
+c165|喂，你好|¿Aló? Hola|aló, hola|situacional|neutro|general|estable|Al contestar el teléfono. 喂 suena wéi (segundo tono) al teléfono.||喂，你好，请问你是谁？|¿Aló? Hola, ¿quién habla?|
+c166|你忙吗|¿Estás ocupado?|tú ocupado + pregunta|situacional|neutro|general|estable|Antes de pedir algo, o como saludo entre conocidos.||你忙吗？我有个问题。|¿Estás ocupado? Tengo una pregunta.|
+c167|坐这儿|Siéntate aquí|sentarse aquí|situacional|coloquial|norte|estable|Ofrece un asiento. En el sur: 坐这里.||来，坐这儿吧！|¡Ven, siéntate aquí!|
+c168|这边请|Por aquí, por favor|este lado por favor|cortesia|estandar|general|estable|Lo dicen camareros y recepcionistas al guiarte.||你好，这边请。|Hola, por aquí, por favor.|
+c169|你去哪儿|¿A dónde vas?|tú ir dónde|situacional|coloquial|norte|estable|Saludo de paso entre conocidos; no es indiscreto.||你去哪儿？——我去超市。|¿A dónde vas? —Al súper.|
+c170|我有事儿|Tengo cosas que hacer|yo tener asunto|situacional|coloquial|norte|estable|Excusa educada para irse o rechazar un plan sin dar detalles.||对不起，今天我有事儿。|Lo siento, hoy tengo cosas que hacer.|
+c171|没时间|No tengo tiempo|no haber tiempo|situacional|neutro|general|estable|Para rechazar un plan. Más suave: 我有事儿.||今天太忙了，没时间。|Hoy estoy muy ocupado, no tengo tiempo.|
+c172|没钱了|Me quedé sin plata|no haber dinero + 了|situacional|coloquial|general|estable|Queja típica a fin de mes. Ojo: 没钱 es directo, mejor entre amigos.||这个月没钱了。|Este mes me quedé sin plata.|
+c173|下雨了|¡Está lloviendo!|caer lluvia + 了|situacional|neutro|general|estable|了 indica el cambio: antes no llovía, ahora sí.||下雨了，我们回家吧。|Está lloviendo, vámonos a casa.|
+c174|吃什么|¿Qué comemos?|comer qué|situacional|coloquial|general|estable|La gran pregunta de cada día. También 中午吃什么？.||我们中午吃什么？|¿Qué comemos al mediodía?|
+c175|有没有|¿Tienen…? / ¿Hay…?|haber no haber|situacional|coloquial|general|estable|Pregunta en tiendas: 有没有热水？ Más natural que 有…吗 al hablar.||你们有没有面条儿？|¿Tienen fideos?|
+c176|还有吗|¿Quedan? / ¿Hay más?|todavía haber + pregunta|situacional|neutro|general|estable|Para pedir más de algo o preguntar si queda.||包子还有吗？|¿Quedan baozi?|
+c177|请坐|Siéntese, por favor|por favor sentarse|cortesia|estandar|general|estable|Educado; en casa ajena te lo dirán al entrar.||你好，请坐。|Hola, siéntese, por favor.|
+c178|大家好|Hola a todos|todos bien|cortesia|neutro|general|estable|Para saludar a un grupo o empezar una presentación.||大家好，我叫王小明。|Hola a todos, me llamo Wang Xiaoming.|
+c179|老师好|Buenos días, profesor|profesor bien|cortesia|neutro|general|estable|Saludo de los alumnos. Sirve con cualquier título: 王老师好.||老师好！——同学们好！|¡Buenos días, profesor! —¡Buenos días, chicos!|
+c180|谢谢你|Gracias (a ti)|agradecer tú|cortesia|neutro|general|estable|Más cálido que 谢谢 solo. Entre amigos íntimos casi no se dan las gracias.||谢谢你，你真好！|¡Gracias, eres un sol!|
+c181|没关系的|No pasa nada, de verdad|no relación + partícula|cortesia|coloquial|general|estable|El 的 final hace la respuesta más cálida y tranquilizadora.||对不起，我来晚了。——没关系的。|Perdón, llegué tarde. —No pasa nada, de verdad.|
+c182|早上好|Buenos días|mañana bien|cortesia|neutro|general|estable|Saludo matinal; entre conocidos basta 早！||早上好！今天天气很好。|¡Buenos días! Hoy hace buen tiempo.|
+c183|晚上好|Buenas noches (al saludar)|noche bien|cortesia|estandar|general|estable|Saludo formal de la noche (presentadores, hoteles). Para despedirse: 晚安.||晚上好，请坐。|Buenas noches, siéntese, por favor.|
+c184|你好吗|¿Cómo estás?|tú bien + pregunta|cortesia|estandar|general|estable|Muy de libro: los chinos rara vez lo usan como saludo; prefieren 最近怎么样？ o 吃了吗？.||你好吗？——我很好，谢谢。|¿Cómo estás? —Muy bien, gracias.|
+c185|我很好|Estoy bien|yo muy bien|cortesia|neutro|general|estable|Respuesta a 你好吗. 很 no se traduce como «muy».||我很好，你呢？|Estoy bien, ¿y tú?|
+c186|认识你很高兴|Encantado de conocerte|conocer tú muy contento|cortesia|neutro|general|estable|Al conocer a alguien. También 很高兴认识你.||我叫李明，认识你很高兴。|Me llamo Li Ming, encantado de conocerte.|
+c187|哪里哪里|No es para tanto|dónde dónde|cortesia|coloquial|general|en-declive|Respuesta modesta a un elogio. Hoy los jóvenes dicen más 谢谢 o 还好啦.||你汉语真好！——哪里哪里。|¡Qué bien hablas chino! —No es para tanto.|
+c188|要不要|¿Quieres…?|querer no querer|particula|coloquial|general|estable|Ofrecer algo: 要不要喝茶？ Más natural que 你要…吗？.||要不要喝点儿水？|¿Quieres un poco de agua?|
+c189|不知道|Ni idea / No sé|no saber|reaccion|coloquial|general|estable|Respuesta corta. Con 我 delante es más completa: 我不知道.||他去哪儿了？——不知道。|¿A dónde fue? —Ni idea.|
+c190|多大了|¿Cuántos años tienes?|cuánto grande + 了|situacional|coloquial|general|estable|Pregunta normal en China, incluso a desconocidos. A niños: 几岁了？; a mayores: 多大年纪？.||你孩子多大了？|¿Cuántos años tiene tu hijo?|{"duda": "多大年纪 (en el uso) es de nivel superior: solo se menciona."}
+c191|开车去|Ir en coche|manejar ir|situacional|neutro|general|estable|El medio va antes del verbo: 坐飞机去, 开车去.||我们开车去吧。|Vamos en coche.|
+c192|你看你|¡Mira lo que hiciste! / ¡Ay, tú!|tú mirar tú|reaccion|coloquial|general|estable|Regaño cariñoso cuando alguien hace algo torpe.||你看你，还没起床！|¡Mírate, todavía no te has levantado!|
+c193|还有呢|¿Y qué más?|todavía haber + partícula|particula|coloquial|general|estable|Anima a seguir contando o pide la lista completa.||我想买苹果。——还有呢？|Quiero comprar manzanas. —¿Y qué más?|
+c194|不要这个|Este no|no querer este|situacional|coloquial|general|estable|Señalando para descartar en tiendas o restaurantes.||不要这个，要那个。|Este no, ese.|
+c195|好好好|Vale, vale, vale|bien (tres veces)|acuerdo|coloquial|general|estable|Acepta con prisa o para que el otro deje de insistir.||好好好，我知道了。|Vale, vale, ya entendí.|
+c196|在吗|¿Estás?|estar + pregunta|situacional|internet|general|estable|Primer mensaje típico en WeChat antes de pedir algo. Muchos prefieren que vayas directo al grano.||在吗？明天有时间吗？|¿Estás? ¿Mañana tienes tiempo?|{"revisado_en": "2026-12"}
+c197|好的呢|¡Vale! (tono amable)|bien + partícula + partícula|acuerdo|internet|general|estable|Estilo de chat y atención al cliente: suena dulce y servicial. En persona es raro.||好的呢，明天见！|¡Vale! ¡Hasta mañana!|{"revisado_en": "2026-12"}
+c198|爱了爱了|¡Me encanta!|amar + 了 (repetido)|reaccion|internet|general|de-moda|Comentario en redes ante algo que gusta mucho (comida, fotos, mascotas).||这只猫太漂亮了，爱了爱了！|¡Qué gato tan bonito, me encanta!|{"revisado_en": "2026-12"}
+c199|拜拜|¡Chao!|(del inglés bye-bye)|cortesia|coloquial|general|estable|Despedida informal muy común, también en mensajes (88).||拜拜，明天见！|¡Chao, hasta mañana!|{"nivel_excepcion": "拜拜 no está en el temario, pero es la despedida informal más usada; se enseña junto a 再见.", "duda": "Pronunciación: el generador da bàibài; en la calle se oye sobre todo báibái o bāibāi. Confirmar cuál se graba."}

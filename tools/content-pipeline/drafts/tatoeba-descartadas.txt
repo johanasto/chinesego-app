@@ -1,0 +1,17 @@
+# Frases de Tatoeba descartadas a mano (T073). id de la frase en chino | palabra | motivo
+4147188|超市|frase incompleta
+5574363|到|到 como complemento, no «llegar»
+352613|对不起|frase hecha poco útil
+5552337|分|分 = separar, no «minuto»
+881543|家|la traducción añade «anoche» y le falta una tilde
+464863|看见|tiempo verbal mal traducido
+453741|口|人口 = población, no el clasificador 口
+382996|请问|poco natural (se dice 几点)
+332889|日|日元 = yen y la traducción da otra cifra
+6116848|时间|poco natural
+1186926|外|tema duro para principiantes
+707679|玩|玩笑 = broma, no «jugar»
+420444|晚|晚 = «noche» (clasificador), no «tarde»
+389971|小学|tema duro para principiantes
+819823|有些|poco natural
+3752902|天|sin puntuación y traducción libre

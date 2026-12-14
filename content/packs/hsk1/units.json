@@ -1,0 +1,752 @@
+[
+ {
+  "id": "hsk1-u01",
+  "nivel": 1,
+  "orden": 1,
+  "items": [
+   "w146",
+   "w071",
+   "w147",
+   "w221",
+   "w188",
+   "w013",
+   "w241",
+   "w014",
+   "w271",
+   "c199",
+   "c124"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "胡同"
+ },
+ {
+  "id": "hsk1-u02",
+  "nivel": 1,
+  "orden": 2,
+  "items": [
+   "w200",
+   "w204",
+   "w148",
+   "w222",
+   "w201",
+   "w205",
+   "w150",
+   "w124",
+   "c129",
+   "c185",
+   "c184",
+   "c102"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "天安门"
+ },
+ {
+  "id": "hsk1-u03",
+  "nivel": 1,
+  "orden": 3,
+  "items": [
+   "w091",
+   "w182",
+   "w128",
+   "w289",
+   "w170",
+   "w131",
+   "w066",
+   "w057",
+   "w171",
+   "c186",
+   "c005"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "故宫"
+ },
+ {
+  "id": "hsk1-u04",
+  "nivel": 1,
+  "orden": 4,
+  "items": [
+   "w254",
+   "w049",
+   "w173",
+   "w198",
+   "w223",
+   "w113",
+   "w160",
+   "w002",
+   "w095",
+   "w184",
+   "c130"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "景山"
+ },
+ {
+  "id": "hsk1-u05",
+  "nivel": 1,
+  "orden": 5,
+  "items": [
+   "w112",
+   "w111",
+   "w006",
+   "w162",
+   "w085",
+   "w047",
+   "w060",
+   "w046",
+   "c190",
+   "c189"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "北海"
+ },
+ {
+  "id": "hsk1-u06",
+  "nivel": 1,
+  "orden": 6,
+  "items": [
+   "w003",
+   "w114",
+   "w058",
+   "w092",
+   "w031",
+   "w123",
+   "w048",
+   "w153",
+   "w068",
+   "w087",
+   "c131"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "什刹海"
+ },
+ {
+  "id": "hsk1-u07",
+  "nivel": 1,
+  "orden": 7,
+  "items": [
+   "w086",
+   "w263",
+   "w122",
+   "w104",
+   "w081",
+   "w052",
+   "w262",
+   "w295",
+   "c141",
+   "c138",
+   "c158"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "鼓楼"
+ },
+ {
+  "id": "hsk1-u08",
+  "nivel": 1,
+  "orden": 8,
+  "items": [
+   "w021",
+   "w077",
+   "w050",
+   "w125",
+   "w016",
+   "w072",
+   "w192",
+   "w017",
+   "c140",
+   "c112",
+   "c174"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "南锣鼓巷"
+ },
+ {
+  "id": "hsk1-u09",
+  "nivel": 1,
+  "orden": 9,
+  "items": [
+   "w274",
+   "w224",
+   "w216",
+   "w300",
+   "w299",
+   "w008",
+   "w090",
+   "w127",
+   "w126",
+   "c132",
+   "c176"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "雍和宫"
+ },
+ {
+  "id": "hsk1-u10",
+  "nivel": 1,
+  "orden": 10,
+  "items": [
+   "w116",
+   "w117",
+   "w164",
+   "w105",
+   "w268",
+   "w065",
+   "w157",
+   "w040",
+   "c150",
+   "c104",
+   "c151"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "国子监"
+ },
+ {
+  "id": "hsk1-u11",
+  "nivel": 1,
+  "orden": 11,
+  "items": [
+   "w174",
+   "w019",
+   "w039",
+   "w191",
+   "w252",
+   "w015",
+   "w278",
+   "w279",
+   "c152",
+   "c153",
+   "c154"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "天坛"
+ },
+ {
+  "id": "hsk1-u12",
+  "nivel": 1,
+  "orden": 12,
+  "items": [
+   "w136",
+   "w281",
+   "w138",
+   "w284",
+   "w141",
+   "w239",
+   "w132",
+   "w135",
+   "c155",
+   "c175",
+   "c193"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "前门"
+ },
+ {
+  "id": "hsk1-u13",
+  "nivel": 1,
+  "orden": 13,
+  "items": [
+   "w133",
+   "w134",
+   "w282",
+   "w283",
+   "w139",
+   "w140",
+   "w272",
+   "w110",
+   "c156",
+   "c167"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "大栅栏"
+ },
+ {
+  "id": "hsk1-u14",
+  "nivel": 1,
+  "orden": 14,
+  "items": [
+   "w175",
+   "w226",
+   "w163",
+   "w080",
+   "w212",
+   "w213",
+   "w011",
+   "w280",
+   "w137",
+   "c168",
+   "c149"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "王府井"
+ },
+ {
+  "id": "hsk1-u15",
+  "nivel": 1,
+  "orden": 15,
+  "items": [
+   "w167",
+   "w106",
+   "w029",
+   "w298",
+   "w020",
+   "w098",
+   "w022",
+   "w083",
+   "w053",
+   "c157",
+   "c133"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "颐和园"
+ },
+ {
+  "id": "hsk1-u16",
+  "nivel": 1,
+  "orden": 16,
+  "items": [
+   "w094",
+   "w130",
+   "w297",
+   "w207",
+   "w093",
+   "w129",
+   "w168",
+   "w149",
+   "w269",
+   "w076",
+   "c160",
+   "c139"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "圆明园"
+ },
+ {
+  "id": "hsk1-u17",
+  "nivel": 1,
+  "orden": 17,
+  "items": [
+   "w033",
+   "w055",
+   "w056",
+   "w007",
+   "w232",
+   "w236",
+   "w185",
+   "w186",
+   "c159",
+   "c171",
+   "c117"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "香山"
+ },
+ {
+  "id": "hsk1-u18",
+  "nivel": 1,
+  "orden": 18,
+  "items": [
+   "w273",
+   "w275",
+   "w178",
+   "w291",
+   "w229",
+   "w217",
+   "w005",
+   "w215",
+   "c182",
+   "c183",
+   "c196"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "北京大学"
+ },
+ {
+  "id": "hsk1-u19",
+  "nivel": 1,
+  "orden": 19,
+  "items": [
+   "w243",
+   "w244",
+   "w245",
+   "w199",
+   "w172",
+   "w161",
+   "w195",
+   "w194",
+   "c148",
+   "c143"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "清华大学"
+ },
+ {
+  "id": "hsk1-u20",
+  "nivel": 1,
+  "orden": 20,
+  "items": [
+   "w062",
+   "w063",
+   "w176",
+   "w227",
+   "w118",
+   "w246",
+   "w231",
+   "w155",
+   "c166",
+   "c111",
+   "c170"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "798艺术区"
+ },
+ {
+  "id": "hsk1-u21",
+  "nivel": 1,
+  "orden": 21,
+  "items": [
+   "w250",
+   "w248",
+   "w107",
+   "w211",
+   "w103",
+   "w177",
+   "w228",
+   "w179",
+   "c179",
+   "c126"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "三里屯"
+ },
+ {
+  "id": "hsk1-u22",
+  "nivel": 1,
+  "orden": 22,
+  "items": [
+   "w247",
+   "w249",
+   "w042",
+   "w043",
+   "w240",
+   "w296",
+   "w070",
+   "w069",
+   "w290",
+   "c144",
+   "c147"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "鸟巢"
+ },
+ {
+  "id": "hsk1-u23",
+  "nivel": 1,
+  "orden": 23,
+  "items": [
+   "w027",
+   "w028",
+   "w237",
+   "w238",
+   "w292",
+   "w293",
+   "w235",
+   "w025",
+   "w234",
+   "c192"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "水立方"
+ },
+ {
+  "id": "hsk1-u24",
+  "nivel": 1,
+  "orden": 24,
+  "items": [
+   "w196",
+   "w197",
+   "w219",
+   "w220",
+   "w166",
+   "w165",
+   "w209",
+   "w210",
+   "c010",
+   "c135",
+   "c142"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "八达岭长城"
+ },
+ {
+  "id": "hsk1-u25",
+  "nivel": 1,
+  "orden": 25,
+  "items": [
+   "w099",
+   "w101",
+   "w073",
+   "w036",
+   "w037",
+   "w038",
+   "w158",
+   "w074",
+   "c113",
+   "c145",
+   "c198"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "十三陵"
+ },
+ {
+  "id": "hsk1-u26",
+  "nivel": 1,
+  "orden": 26,
+  "items": [
+   "w034",
+   "w024",
+   "w189",
+   "w035",
+   "w218",
+   "w061",
+   "w097",
+   "c165",
+   "c164",
+   "c122",
+   "c121"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "卢沟桥"
+ },
+ {
+  "id": "hsk1-u27",
+  "nivel": 1,
+  "orden": 27,
+  "items": [
+   "w001",
+   "w225",
+   "w059",
+   "w018",
+   "w214",
+   "w075",
+   "w096",
+   "w233",
+   "c146",
+   "c115",
+   "c136"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "潘家园"
+ },
+ {
+  "id": "hsk1-u28",
+  "nivel": 1,
+  "orden": 28,
+  "items": [
+   "w064",
+   "w119",
+   "w202",
+   "w203",
+   "w287",
+   "w190",
+   "w010",
+   "w009",
+   "c109",
+   "c195"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "琉璃厂"
+ },
+ {
+  "id": "hsk1-u29",
+  "nivel": 1,
+  "orden": 29,
+  "items": [
+   "w259",
+   "w023",
+   "w089",
+   "w242",
+   "w180",
+   "w206",
+   "c103",
+   "c105",
+   "c106",
+   "c114"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "后海"
+ },
+ {
+  "id": "hsk1-u30",
+  "nivel": 1,
+  "orden": 30,
+  "items": [
+   "w208",
+   "w109",
+   "w169",
+   "w267",
+   "w230",
+   "w251",
+   "w285",
+   "c173",
+   "c116",
+   "c101"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "地坛"
+ },
+ {
+  "id": "hsk1-u31",
+  "nivel": 1,
+  "orden": 31,
+  "items": [
+   "w012",
+   "w183",
+   "w100",
+   "w260",
+   "w261",
+   "w151",
+   "w193",
+   "w159",
+   "w084",
+   "c163",
+   "c012"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "恭王府"
+ },
+ {
+  "id": "hsk1-u32",
+  "nivel": 1,
+  "orden": 32,
+  "items": [
+   "w051",
+   "w026",
+   "w032",
+   "w294",
+   "w286",
+   "w187",
+   "c178",
+   "c177",
+   "c001",
+   "c118",
+   "c161"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "陶然亭"
+ },
+ {
+  "id": "hsk1-u33",
+  "nivel": 1,
+  "orden": 33,
+  "items": [
+   "w045",
+   "w120",
+   "w121",
+   "w044",
+   "w054",
+   "w079",
+   "c009",
+   "c181",
+   "c003",
+   "c128",
+   "c187"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "玉渊潭"
+ },
+ {
+  "id": "hsk1-u34",
+  "nivel": 1,
+  "orden": 34,
+  "items": [
+   "w288",
+   "w082",
+   "w145",
+   "w102",
+   "w108",
+   "c123",
+   "c110",
+   "c011",
+   "c172",
+   "c119"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "奥林匹克森林公园"
+ },
+ {
+  "id": "hsk1-u35",
+  "nivel": 1,
+  "orden": 35,
+  "items": [
+   "w270",
+   "w067",
+   "w253",
+   "w041",
+   "w115",
+   "w144",
+   "w004",
+   "w030",
+   "c127",
+   "c015",
+   "c120"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "北京站"
+ },
+ {
+  "id": "hsk1-u36",
+  "nivel": 1,
+  "orden": 36,
+  "items": [
+   "w255",
+   "w256",
+   "w257",
+   "w258",
+   "w264",
+   "w265",
+   "w266",
+   "c188",
+   "c014",
+   "c134",
+   "c137"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "中关村"
+ },
+ {
+  "id": "hsk1-u37",
+  "nivel": 1,
+  "orden": 37,
+  "items": [
+   "w142",
+   "w152",
+   "w143",
+   "w154",
+   "w156",
+   "w088",
+   "w276",
+   "w277",
+   "c107",
+   "c108",
+   "c162"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "国贸"
+ },
+ {
+  "id": "hsk1-u38",
+  "nivel": 1,
+  "orden": 38,
+  "items": [
+   "w181",
+   "w078",
+   "c125",
+   "c180",
+   "c191",
+   "c197",
+   "c194",
+   "c169"
+  ],
+  "sello_ciudad": "beijing",
+  "sello_lugar": "簋街"
+ }
+]
