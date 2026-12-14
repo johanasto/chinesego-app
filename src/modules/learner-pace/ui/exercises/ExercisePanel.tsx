@@ -6,14 +6,17 @@ import { View } from 'react-native';
 
 import { AppText, Button, Card, spacing } from '../../../design-system';
 import type { Rating } from '../../../review';
-import type { AudioPlayerPort } from '../../../speech';
+import type { AudioPlayerPort, RecorderPort } from '../../../speech';
 import type { SessionExercise } from '../../application/studyService';
 import { Choices, ItemHanzi, ItemNotices, ListenButton } from './parts';
 import { RatingButtons } from './RatingButtons';
+import { SayIt } from './SayIt';
 
 type Props = {
   exercise: SessionExercise;
   audio: AudioPlayerPort;
+  /** Para grabarse en "significado → decirlo" (US5). */
+  recorder: RecorderPort;
   onAnswer: (rating: Rating) => void;
   busy?: boolean;
   /** Abre la ficha del ítem (solo cuando ya se ve la respuesta). */
@@ -27,7 +30,7 @@ const INSTRUCTIONS: Record<SessionExercise['type'], string> = {
   complete_chunk: 'Completa la frase',
 };
 
-export function ExercisePanel({ exercise, audio, onAnswer, busy, onOpenItem }: Props) {
+export function ExercisePanel({ exercise, audio, recorder, onAnswer, busy, onOpenItem }: Props) {
   const [chosen, setChosen] = useState<string | null>(null);
   const [revealed, setRevealed] = useState(false);
   const { item, showPinyin, audioRate } = exercise;
@@ -90,10 +93,15 @@ export function ExercisePanel({ exercise, audio, onAnswer, busy, onOpenItem }: P
         ) : null}
 
         {exercise.type === 'meaning_to_speech' ? (
-          <View style={{ gap: spacing.md }}>
-            <AppText variant="display">{item.es}</AppText>
-            {revealed ? reveal : <Button label="Ya lo dije: ver respuesta" onPress={() => setRevealed(true)} />}
-          </View>
+          <SayIt
+            meaning={item.es}
+            recorder={recorder}
+            audio={audio}
+            keepRecordings={exercise.keepRecordings}
+            revealed={revealed}
+            onReveal={() => setRevealed(true)}
+            reveal={reveal}
+          />
         ) : null}
 
         {exercise.type === 'hanzi_to_reading' ? (

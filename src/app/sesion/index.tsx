@@ -18,7 +18,7 @@ const ERRORS: Record<string, string> = {
 
 export default function SessionScreen() {
   const router = useRouter();
-  const { auth, study, audio, clock } = useServices();
+  const { auth, study, audio, recorder, clock } = useServices();
   const [loaded, setLoaded] = useState<Loaded | null>(null);
   const [problem, setProblem] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
@@ -106,6 +106,7 @@ export default function SessionScreen() {
           key={`${loaded.session.id}:${loaded.session.cursor}`}
           exercise={loaded.exercise}
           audio={audio}
+          recorder={recorder}
           onAnswer={answer}
           busy={busy}
           onOpenItem={(itemId) => router.push({ pathname: '/item/[id]', params: { id: itemId } })}

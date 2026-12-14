@@ -12,7 +12,12 @@ import type { StudyEvents } from './events';
 import { buildExerciseView, type ExerciseView } from './exerciseView';
 
 /** Ejercicio listo para pantalla: la vista + si se muestra el pinyin + la velocidad del audio. */
-export type SessionExercise = ExerciseView & { readonly showPinyin: boolean; readonly audioRate: number };
+export type SessionExercise = ExerciseView & {
+  readonly showPinyin: boolean;
+  readonly audioRate: number;
+  /** RF-07a.1: por defecto las grabaciones se borran al terminar la actividad. */
+  readonly keepRecordings: boolean;
+};
 
 export type StudyDeps = {
   readonly clock: ClockPort;
@@ -112,7 +117,7 @@ export const createStudyService = (deps: StudyDeps): StudyService => {
         cards.get(session.learnerId, item.id),
       ]);
       const showPinyin = pinyinVisibility(prefs.pinyinMode, card?.successCount ?? 0);
-      return { ...buildExerciseView(activity, item, sameLevel, `${session.id}:${index}`), showPinyin, audioRate: prefs.audioRate };
+      return { ...buildExerciseView(activity, item, sameLevel, `${session.id}:${index}`), showPinyin, audioRate: prefs.audioRate, keepRecordings: prefs.keepRecordings };
     },
 
     answer: async ({ learnerId, sessionId, index, rating, elapsedMs }) => {

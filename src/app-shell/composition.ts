@@ -28,8 +28,9 @@ import { migrate } from '../modules/platform/adapters/sqlite/migrations';
 import { systemClock } from '../modules/platform/adapters/systemClock';
 import type { AuthPort, ClockPort, EntitlementsPort, IdPort, ReminderPort, SqlDatabase, SyncPort } from '../modules/platform';
 import { createSqliteReviewCardRepository } from '../modules/review/adapters/sqliteReviewCardRepository';
-import type { AudioPlayerPort } from '../modules/speech';
+import type { AudioPlayerPort, RecorderPort } from '../modules/speech';
 import { createExpoAudioPlayer } from '../modules/speech/adapters/expoAudioPlayer';
+import { createExpoRecorder } from '../modules/speech/adapters/expoRecorder';
 import { asLearnerId, createEventBus, type EventBus, type LearnerId } from '../shared';
 
 export type AppServices = {
@@ -41,6 +42,7 @@ export type AppServices = {
   readonly entitlements: EntitlementsPort;
   readonly content: ContentRepository;
   readonly audio: AudioPlayerPort;
+  readonly recorder: RecorderPort;
   readonly events: EventBus<StudyEvents>;
   readonly study: StudyService;
   readonly items: ItemQuery;
@@ -49,7 +51,7 @@ export type AppServices = {
   readonly onboarding: OnboardingService;
 };
 
-export type Infrastructure = Pick<AppServices, 'clock' | 'ids' | 'db' | 'content' | 'audio' | 'reminders'>;
+export type Infrastructure = Pick<AppServices, 'clock' | 'ids' | 'db' | 'content' | 'audio' | 'recorder' | 'reminders'>;
 
 /** Arma los servicios a partir de la infraestructura (real o de prueba). */
 export const composeServices = (infra: Infrastructure): AppServices => {
@@ -110,7 +112,15 @@ export const createProductionServices = async (): Promise<AppServices> => {
   await migrate(db);
   // Aún no hay archivos de audio empaquetados: el reproductor responde "missing_audio".
   const audio = createExpoAudioPlayer(() => null);
-  return composeServices({ db, clock: systemClock, ids: randomIds, content: loadBundledContent(), audio, reminders: createReminders(systemClock) });
+  return composeServices({
+    db,
+    clock: systemClock,
+    ids: randomIds,
+    content: loadBundledContent(),
+    audio,
+    recorder: createExpoRecorder(),
+    reminders: createReminders(systemClock),
+  });
 };
 
 // El estudiante local se crea la primera vez (data-model.md §2, Learner).
