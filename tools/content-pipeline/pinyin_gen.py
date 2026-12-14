@@ -29,7 +29,8 @@ CJK = re.compile(r"[㐀-鿿]")
 NUMERALS = set("零一二三四五六七八九十百千万两")
 # 一 conserva el tono 1 en ordinales y fechas: 第一, 一月, 十一, 一号…
 YI_KEEPS_TONE1_AFTER = NUMERALS | {"第"}
-YI_KEEPS_TONE1_BEFORE = NUMERALS | set("月号日楼层年级")
+# …pero 一百, 一千, 一万 cambian (yìbǎi, yìqiān, yíwàn): ahí 一 es una cantidad, no un dígito suelto.
+YI_KEEPS_TONE1_BEFORE = (NUMERALS - set("百千万")) | set("月号日楼层年级")
 # 儿 silábico (no es erhua): 儿子, 女儿…
 SYLLABIC_ER_WORDS = ("儿子", "儿童", "女儿", "婴儿", "幼儿", "孤儿", "健儿", "胎儿", "儿女", "儿科")
 

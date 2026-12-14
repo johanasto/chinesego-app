@@ -1,6 +1,7 @@
 {
   "_nota": "Lecturas corregidas a mano (tonos numéricos, 5 = neutro, una lectura por carácter). 'diccionario' afecta a ambas lecturas; 'habla' solo al pinyin hablado. Cada entrada debe revisarla un humano: estado revisado-ia.",
   "diccionario": {
+    "谁": "shei2",
     "谢谢": "xie4 xie5",
     "妈妈": "ma1 ma5",
     "爸爸": "ba4 ba5",
@@ -29,6 +30,7 @@
     "加个": "jia1 ge5"
   },
   "habla": {
+    "喂": "wei2",
     "那个": "nei4 ge5",
     "这个": "zhei4 ge5",
     "哪个": "nei3 ge5",
