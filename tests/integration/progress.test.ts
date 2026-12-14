@@ -2,6 +2,7 @@
 // desarrollo. Simula varios días y comprueba constancia, progreso informativo y el sello.
 import { composeServices, loadBundledContent, type AppServices } from '../../src/app-shell/composition';
 import { DEFAULT_SETTINGS } from '../../src/modules/learner-pace';
+import { createFakeBackup } from '../../src/modules/platform/adapters/backup/fakeBackup';
 import { createFakeReminders } from '../../src/modules/platform/adapters/reminders/fakeReminders';
 import { createFixedClock, type FixedClock } from '../../src/modules/platform/adapters/fixedClock';
 import { createSequentialIds } from '../../src/modules/platform/adapters/sequentialIds';
@@ -19,6 +20,8 @@ jest.mock('expo-audio', () => ({}));
 jest.mock('expo-file-system', () => ({}));
 jest.mock('expo-haptics', () => ({ ImpactFeedbackStyle: {} }));
 jest.mock('expo-notifications', () => ({ setNotificationHandler: jest.fn() }));
+jest.mock('expo-sharing', () => ({}));
+jest.mock('expo-document-picker', () => ({}));
 
 // Lunes 14 de diciembre de 2026, 19:00.
 const DAY_MS = 86_400_000;
@@ -38,6 +41,8 @@ const world = async (): Promise<World> => {
     audio: createFakeAudioPlayer().player,
     recorder: createFakeRecorder().recorder,
     feedback: createFakeFeedback().feedback,
+    backupFiles: createFakeBackup().port,
+    contentVersion: 'prueba',
     reminders: createFakeReminders(clock).reminders,
   });
   return { services, clock, db, learner: await services.auth.currentLearner() };

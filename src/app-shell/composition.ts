@@ -1,5 +1,6 @@
 // Raíz de composición (ADR 0006): el único lugar que conoce los adaptadores concretos.
 // Las pantallas reciben los servicios por contexto; las pruebas pasan dobles.
+import appConfig from '../../app.json';
 import devPack from '../../content/packs/dev/pack.json';
 import type { ContentRepository } from '../modules/curriculum';
 import { loadJsonContentRepository, type ContentPackData } from '../modules/curriculum/adapters/jsonContentRepository';
@@ -28,7 +29,19 @@ import { randomIds } from '../modules/platform/adapters/randomIds';
 import { openExpoSqliteDatabase } from '../modules/platform/adapters/sqlite/expoSqliteDatabase';
 import { migrate } from '../modules/platform/adapters/sqlite/migrations';
 import { systemClock } from '../modules/platform/adapters/systemClock';
-import type { AuthPort, ClockPort, EntitlementsPort, IdPort, ReminderPort, SqlDatabase, SyncPort } from '../modules/platform';
+import { createBackupFiles } from '../modules/platform/adapters/backup/backup';
+import {
+  createBackupService,
+  type BackupPort,
+  type BackupService,
+  type AuthPort,
+  type ClockPort,
+  type EntitlementsPort,
+  type IdPort,
+  type ReminderPort,
+  type SqlDatabase,
+  type SyncPort,
+} from '../modules/platform';
 import { createProgressService, trackProgress, type ProgressService } from '../modules/progress';
 import { createSqliteProgressRepository } from '../modules/progress/adapters/sqliteProgressRepository';
 import { createSqliteReviewCardRepository } from '../modules/review/adapters/sqliteReviewCardRepository';
@@ -58,10 +71,17 @@ export type AppServices = {
   readonly reminders: ReminderPort;
   readonly onboarding: OnboardingService;
   readonly settings: SettingsService;
+  /** Exportar e importar todo el progreso (US8). */
+  readonly backup: BackupService;
   readonly progress: ProgressService;
 };
 
-export type Infrastructure = Pick<AppServices, 'clock' | 'ids' | 'db' | 'content' | 'audio' | 'recorder' | 'feedback' | 'reminders'>;
+export type Infrastructure = Pick<AppServices, 'clock' | 'ids' | 'db' | 'content' | 'audio' | 'recorder' | 'feedback' | 'reminders'> & {
+  /** Archivos de respaldo: hoja de compartir o descarga (US8). */
+  readonly backupFiles: BackupPort;
+  /** Versión del contenido incluido, para el archivo de respaldo. */
+  readonly contentVersion: string;
+};
 
 /** Arma los servicios a partir de la infraestructura (real o de prueba). */
 export const composeServices = (infra: Infrastructure): AppServices => {
@@ -103,8 +123,16 @@ export const composeServices = (infra: Infrastructure): AppServices => {
   const progressRepository = createSqliteProgressRepository(infra.db);
   trackProgress(events, { progress: progressRepository, content: infra.content });
   const progress = createProgressService({ clock: infra.clock, content: infra.content, progress: progressRepository, settings });
+  const backup = createBackupService({
+    db: infra.db,
+    clock: infra.clock,
+    port: infra.backupFiles,
+    appVersion: appConfig.expo.version,
+    contentVersion: infra.contentVersion,
+  });
   return {
     ...infra,
+    backup,
     auth: createLocalAuth(currentLearner),
     sync: noSync,
     entitlements: everythingIncluded,
@@ -122,6 +150,9 @@ export const composeServices = (infra: Infrastructure): AppServices => {
  * Contenido de la v0.1 en desarrollo: el paquete generado desde la semilla (sin audio).
  * Se sustituirá por el paquete real de HSK 1 cuando exista (Fase 4).
  */
+/** Versión del paquete de contenido incluido en la app. */
+export const BUNDLED_CONTENT_VERSION: string = devPack.version;
+
 export const loadBundledContent = (): ContentRepository => {
   const result = loadJsonContentRepository(devPack as ContentPackData);
   if (!result.ok) throw new Error(`El contenido incluido no es válido: ${JSON.stringify(result.error)}`);
@@ -151,6 +182,8 @@ export const createProductionServices = async (): Promise<AppServices> => {
     recorder,
     feedback,
     reminders: createReminders(systemClock),
+    backupFiles: createBackupFiles(),
+    contentVersion: BUNDLED_CONTENT_VERSION,
   });
 };
 
