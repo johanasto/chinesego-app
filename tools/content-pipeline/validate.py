@@ -61,7 +61,8 @@ def seed_schema() -> dict:
 
 
 VOWEL_GROUP = re.compile(r"[aeiouüvāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]+", re.IGNORECASE)
-SYLLABIC_ER = re.compile(r"(?:^|[\s'’-])[eēéěè]r(?=$|[\s'’,.!?-])", re.IGNORECASE)
+# 儿 silábico: «er» al inicio de una palabra o tras apóstrofo, sin vocal detrás (ér, érzi, nǚ’ér); el erhua va pegado (shìr).
+SYLLABIC_ER = re.compile(r"(?:^|[\s'’-])[eēéěè]r(?![aeiouüāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ])", re.IGNORECASE)
 NASAL_ONLY = re.compile(r"^(?:ng|hm|hng|m|n)$", re.IGNORECASE)
 
 
@@ -106,7 +107,9 @@ def semantic_checks(items: list[dict], report: Report) -> None:
         for key in ("pinyin", "pinyin_habla"):
             if key in item and "hanzi" in item:
                 check_pinyin_matches_hanzi(f"{where}.{key}", item["hanzi"], item[key], report)
-        if "pinyin" in item and CJK.search(item.get("hanzi", "")) and not (TONE_MARKS & set(item["pinyin"])):
+        neutral_particle = len(CJK.findall(item.get("hanzi", ""))) == 1  # 吗 ma, 们 men: solo tono neutro
+        if "pinyin" in item and CJK.search(item.get("hanzi", "")) and not neutral_particle \
+                and not (TONE_MARKS & set(item["pinyin"])):
             report.add(where, "el pinyin no tiene ninguna marca de tono")
 
 

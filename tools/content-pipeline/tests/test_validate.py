@@ -136,6 +136,10 @@ def test_duplicate_ids_are_reported(tmp_path):
         ("小", "xiǎo", True),
         ("你好", "nǐ", False),
         ("666", "liù liù liù", True),
+        ("儿子", "érzi", True),
+        ("女儿", "nǚ’ér", True),
+        ("这儿", "zhèr", True),
+        ("你去哪儿？", "Nǐ qù nǎr?", True),
     ],
 )
 def test_syllable_count(hanzi, pinyin, ok):
@@ -185,3 +189,12 @@ def test_draft_stage_does_not_look_for_audio_files(tmp_path):
 def test_cli_draft_flag(tmp_path, capsys):
     assert validate.main(["--pack", str(draft_pack(tmp_path)), "--sin-audio"]) == 0
     assert validate.main(["--pack", str(tmp_path)]) == 1
+
+
+# --- Partículas de tono neutro: un solo carácter sin marca es válido; dos, no ---
+@pytest.mark.parametrize("hanzi, pinyin, ok", [("吗", "ma", True), ("们", "men", True), ("你们", "nimen", False)])
+def test_neutral_particles_may_have_no_tone_mark(tmp_path, hanzi, pinyin, ok):
+    items = [make_item(i) for i in range(1, 9)]
+    items[0].update(hanzi=hanzi, pinyin=pinyin, pinyin_habla=pinyin)
+    report = validate.validate_pack(write_pack(tmp_path, items, [make_unit([i["id"] for i in items])]))
+    assert report.ok is ok, report.errors
