@@ -79,6 +79,14 @@ export const MIGRATIONS: readonly Migration[] = [
       );
     `,
   },
+  {
+    version: 2,
+    name: 'sesión: última actividad (retomar tras medianoche) e índice de respuestas por sesión',
+    sql: `
+      ALTER TABLE study_session ADD COLUMN updated_at INTEGER;
+      CREATE INDEX review_log_session ON review_log (session_id);
+    `,
+  },
 ];
 
 export type MigrationError = { kind: 'migration_failed'; version: number; cause: string } | { kind: 'newer_database'; version: number };
