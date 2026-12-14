@@ -13,6 +13,7 @@ module.exports = defineConfig([
       'coverage/*',
       'node_modules/*',
       '.expo/*',
+      '**/.venv/**',
       '.specify/*',
       'playwright-report/*',
       'test-results/*',
