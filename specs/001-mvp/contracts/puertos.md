@@ -88,8 +88,9 @@ interface BackupPort {
   exportTo(fileName: string, contents: string): Promise<Result<void, BackupError>>   // el texto lo arma la aplicación
   pickAndRead(): Promise<Result<string, BackupError>>   // > 20 MB → too_large sin leer; el contenido se valida después, fuera del adaptador
 }
-interface PersistencePort { requestPersistent(): Promise<boolean> }   // web: storage.persist()
-interface UpdatePort { status(): Promise<UpdateState>; applyAndRestart(): Promise<void>; onStatusChange(cb): Unsubscribe }
+interface PersistencePort { requestPersistent(): Promise<boolean> }   // web: storage.persist(); Android: true
+interface InstallPort { hint(): 'installed' | 'prompt' | 'ios' | 'browser_menu'; prompt(): Promise<boolean>; onChange(cb): Unsubscribe }   // sugerir instalar la web (RNF-01)
+interface UpdatePort { status(): UpdateStatus; check(): Promise<void>; applyAndRestart(): Promise<void>; onStatusChange(cb): Unsubscribe }   // status es síncrono: se lee sin red (RF-17c)
 
 // v0.1: implementaciones vacías, listas para v0.4 (principio IV)
 interface AuthPort { currentLearner(): Promise<LearnerId> }       // local: el único estudiante

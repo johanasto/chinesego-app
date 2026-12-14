@@ -180,10 +180,10 @@ nada (quickstart §2.8).
 **Prueba independiente:** publicar N+1 y verlo llegar al teléfono y a la web
 (quickstart §2.9).
 
-- [ ] T069 [US9] `eas.json` con el perfil `preview` (`buildType: apk`, `channel`), `runtimeVersion: { policy: "fingerprint" }` en `app.json`, y guía de instalación del APK y de respaldo de la clave en `docs/guia-instalar-apk.md` (ADR 0004, RNF-08)
-- [ ] T070 [US9] `UpdatePort` con expo-updates (Android) y el service worker (web), con estado `up_to_date | downloading | pending_restart` (data-model.md §7), en `src/modules/updates/`
-- [ ] T071 [US9] Service worker con Workbox `generateSW` sobre `dist/` (precarga del audio de HSK 1, fuentes y la app) y aviso "Nueva versión lista, reiniciar", en `workbox-config.js` y `src/modules/updates/ui/UpdateBanner.tsx` (RF-17a, RF-17c, RNF-02)
-- [ ] T072 [US9] Solicitar `navigator.storage.persist()` y sugerir instalar la web (también en el iPhone) en `src/modules/platform/adapters/persistence.web.ts` (RNF-07, RNF-01)
+- [x] T069 [US9] `eas.json` con el perfil `preview` (`buildType: apk`, `channel`), `runtimeVersion: { policy: "fingerprint" }` en `app.json`, y guía de instalación del APK y de respaldo de la clave en `docs/guia-instalar-apk.md` (ADR 0004, RNF-08)
+- [x] T070 [US9] `UpdatePort` con expo-updates (Android) y el service worker (web), con estado `up_to_date | downloading | pending_restart` (data-model.md §7), en `src/modules/updates/`
+- [x] T071 [US9] Service worker con Workbox `generateSW` sobre `dist/` (precarga del audio de HSK 1, fuentes y la app) y aviso "Nueva versión lista, reiniciar", en `workbox-config.js` y `src/modules/updates/ui/UpdateBanner.tsx` (RF-17a, RF-17c, RNF-02)
+- [x] T072 [US9] Solicitar `navigator.storage.persist()` y sugerir instalar la web (también en el iPhone) en `src/modules/platform/adapters/persistence.web.ts` (RNF-07, RNF-01)
 
 ---
 
