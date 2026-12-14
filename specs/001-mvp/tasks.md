@@ -142,8 +142,8 @@ sello se ven bien (quickstart §2.6).
 
 - [x] T053 [P] [US6] Pruebas de semanas constantes: domingo 23:59:59 → lunes 00:00, día que cuenta (1 repaso o 2 minutos; 0 repasos y 1:59), N = 1/5/7, reloj atrasado (Learner.lastKnownNow), en `src/modules/progress/domain/weeks.test.ts` (RF-15)
 - [x] T054 [P] [US6] Pruebas de transiciones de sellos (`upcoming → in_progress → stamped` al 80 %: 79 % no, 80 % sí; primer sello a medio estampar solo en lo visual), en `src/modules/progress/domain/seals.test.ts` (RF-14)
-- [ ] T055 [US6] `StudyDay`, `WeekSummary` y `SealState` (data-model.md §5: StudyDay.reviews, StudyDay.minutes, StudyDay.spokenSeconds, SealState.status, SealState.progress) y `ProgressRepository` en SQLite, en `src/modules/progress/`
-- [ ] T056 [US6] `progress` se suscribe a `AnswerRecorded` para actualizar días y sellos, en `src/modules/progress/application/onAnswerRecorded.ts`
+- [x] T055 [US6] `StudyDay`, `WeekSummary` y `SealState` (data-model.md §5: StudyDay.reviews, StudyDay.minutes, StudyDay.spokenSeconds, SealState.status, SealState.progress) y `ProgressRepository` en SQLite, en `src/modules/progress/`
+- [x] T056 [US6] `progress` se suscribe a `AnswerRecorded` para actualizar días y sellos, en `src/modules/progress/application/onAnswerRecorded.ts`
 - [ ] T057 [US6] Pantalla Progreso `app/progreso.tsx`: ítems por nivel, minutos hablados, frases de calle, mapa de calor y lista de sellos de 北京; sin XP y sin mensajes de pérdida (RF-10, RF-15)
 - [ ] T058 [US6] Animación de estampado del sello (escala 1,2 → 1 con Reanimated; sin animación si "reducir movimiento" está activo) en `src/modules/design-system/components/Seal.tsx`
 

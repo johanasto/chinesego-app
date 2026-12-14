@@ -1,12 +1,15 @@
 // Sellos de unidad (RF-14, data-model §5 SealState). Un sello cuadrado de 北京 se estampa
 // cuando el 80 % de los ítems de su unidad se recuerdan en un repaso posterior al aprendizaje.
-import type { Instant, ItemId, UnitId } from '../../../shared';
+import type { Instant, ItemId, LocalDate, UnitId } from '../../../shared';
 
-/** Estado de un ítem para los sellos: cuándo se aprendió y si se recordó después. */
-export type ItemProgress = { readonly itemId: ItemId; readonly learnedAt: Instant; readonly recalled: boolean };
+/** Estado de un ítem para los sellos: qué día se aprendió y si se recordó en un día posterior. */
+export type ItemProgress = { readonly itemId: ItemId; readonly learnedOn: LocalDate; readonly recalled: boolean };
 
-/** Una respuesta, vista desde los sellos. `remembered`: cualquier calificación salvo "otra vez". */
-export type AnswerFact = { readonly itemId: ItemId; readonly remembered: boolean; readonly at: Instant };
+/**
+ * Una respuesta, vista desde los sellos. `remembered`: cualquier calificación salvo "otra vez".
+ * `date`: día de estudio de la sesión.
+ */
+export type AnswerFact = { readonly itemId: ItemId; readonly remembered: boolean; readonly date: LocalDate };
 
 export type SealStatus = 'upcoming' | 'in_progress' | 'stamped';
 export type Seal = {
@@ -17,10 +20,14 @@ export type Seal = {
   readonly stampedAt: Instant | null;
 };
 
-/** La primera respuesta es el aprendizaje; cada respuesta posterior dice si se recuerda ahora. */
+/**
+ * La primera respuesta es el aprendizaje. Solo cuenta como "recordado" un repaso de un día
+ * posterior: practicarlo en la misma sesión (p. ej. decirlo en voz alta) aún no prueba memoria.
+ * Cada repaso posterior dice si se recuerda ahora.
+ */
 export const applyAnswer = (prev: ItemProgress | null, answer: AnswerFact): ItemProgress => {
-  if (!prev) return { itemId: answer.itemId, learnedAt: answer.at, recalled: false };
-  if (answer.at <= prev.learnedAt) return prev;
+  if (!prev) return { itemId: answer.itemId, learnedOn: answer.date, recalled: false };
+  if (answer.date <= prev.learnedOn) return prev;
   return { ...prev, recalled: answer.remembered };
 };
 

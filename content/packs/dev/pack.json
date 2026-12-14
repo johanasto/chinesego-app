@@ -19,7 +19,8 @@
    "funcion": "reaccion",
    "uso": "Responder a una disculpa o tranquilizar. En el sur: 没事.",
    "libro": "没关系",
-   "estado": "borrador-ia"
+   "estado": "borrador-ia",
+   "unidad": "hsk1-u01"
   },
   {
    "tipo": "chunk",
@@ -39,7 +40,8 @@
    "funcion": "acuerdo",
    "uso": "Aceptar una propuesta. 行吧 suena resignado.",
    "libro": "可以",
-   "estado": "borrador-ia"
+   "estado": "borrador-ia",
+   "unidad": "hsk1-u01"
   },
   {
    "tipo": "chunk",
@@ -59,7 +61,8 @@
    "funcion": "muletilla",
    "uso": "Mostrar que sigues la conversación. Se dice rápido y bajando el tono.",
    "libro": "对",
-   "estado": "borrador-ia"
+   "estado": "borrador-ia",
+   "unidad": "hsk1-u01"
   },
   {
    "tipo": "chunk",
@@ -79,7 +82,8 @@
    "funcion": "reaccion",
    "uso": "Sorpresa ante una noticia. Entre amigos.",
    "libro": "真的吗",
-   "estado": "borrador-ia"
+   "estado": "borrador-ia",
+   "unidad": "hsk1-u01"
   },
   {
    "tipo": "chunk",
@@ -99,7 +103,8 @@
    "funcion": "muletilla",
    "uso": "Al hablar se pronuncia nèige y se alarga mientras piensas. También 这个 (zhèige).",
    "libro": "",
-   "estado": "borrador-ia"
+   "estado": "borrador-ia",
+   "unidad": "hsk1-u01"
   },
   {
    "tipo": "chunk",
@@ -179,7 +184,8 @@
    "funcion": "cortesia",
    "uso": "Disculpa leve: pasar entre la gente, llamar a alguien, rechazar algo. Para una culpa seria: 对不起.",
    "libro": "对不起",
-   "estado": "borrador-ia"
+   "estado": "borrador-ia",
+   "unidad": "hsk1-u01"
   },
   {
    "tipo": "chunk",
@@ -199,7 +205,8 @@
    "funcion": "acuerdo",
    "uso": "Aceptar un pedido con buena disposición.",
    "libro": "可以",
-   "estado": "borrador-ia"
+   "estado": "borrador-ia",
+   "unidad": "hsk1-u01"
   },
   {
    "tipo": "chunk",
@@ -219,7 +226,8 @@
    "funcion": "situacional",
    "uso": "一 se pronuncia yí antes de un cuarto tono; al hablar rápido, 下 queda casi neutro. En el norte también: 等会儿.",
    "libro": "请等一下",
-   "estado": "borrador-ia"
+   "estado": "borrador-ia",
+   "unidad": "hsk1-u01"
   },
   {
    "tipo": "chunk",
@@ -239,7 +247,8 @@
    "funcion": "reaccion",
    "uso": "Preguntar con interés cuando notas que algo anda mal.",
    "libro": "发生什么事了",
-   "estado": "borrador-ia"
+   "estado": "borrador-ia",
+   "unidad": "hsk1-u01"
   },
   {
    "tipo": "chunk",
@@ -279,7 +288,8 @@
    "funcion": "particula",
    "uso": "吧 convierte la orden en una sugerencia amable.",
    "libro": "我们走",
-   "estado": "borrador-ia"
+   "estado": "borrador-ia",
+   "unidad": "hsk1-u01"
   },
   {
    "tipo": "chunk",
@@ -299,7 +309,8 @@
    "funcion": "particula",
    "uso": "Aceptar sin muchas ganas. Compáralo con 好的, que es un sí normal y dispuesto.",
    "libro": "好的",
-   "estado": "borrador-ia"
+   "estado": "borrador-ia",
+   "unidad": "hsk1-u01"
   },
   {
    "tipo": "chunk",
@@ -544,5 +555,26 @@
    "estado": "borrador-ia"
   }
  ],
- "units": []
+ "units": [
+  {
+   "id": "hsk1-u01",
+   "nivel": 1,
+   "orden": 1,
+   "items": [
+    "c001",
+    "c002",
+    "c003",
+    "c004",
+    "c005",
+    "c009",
+    "c010",
+    "c011",
+    "c012",
+    "c014",
+    "c015"
+   ],
+   "sello_ciudad": "beijing",
+   "sello_lugar": "胡同"
+  }
+ ]
 }

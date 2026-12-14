@@ -43,10 +43,13 @@ interface SettingsRepository { get(id: LearnerId): Promise<Settings>; save(id: L
 // T032: en vez de getForDate, la última sesión usada. Así se retoma tras medianoche una
 // sesión sin terminar (ventana de 3 h) sin buscar por fecha.
 interface SessionRepository { get(id: SessionId): Promise<StudySession | null>; latest(id: LearnerId): Promise<StudySession | null>; save(s: StudySession): Promise<void> }
+// T055: una respuesta cambia día, ítem y sellos a la vez: se guardan juntos (RNF-11).
 interface ProgressRepository {
-  recordActivity(id: LearnerId, d: LocalDate, delta: StudyDayDelta): Promise<void>
+  record(id: LearnerId, change: { date: LocalDate; delta: StudyDayDelta; item: ItemProgress; seals: SealState[] }): Promise<void>
+  latestDay(id: LearnerId): Promise<LocalDate | null>       // reloj atrasado: fecha más reciente conocida
   listDays(id: LearnerId, from: LocalDate, to: LocalDate): Promise<StudyDay[]>
-  getSeals(id: LearnerId): Promise<SealState[]>; saveSeal(s: SealState): Promise<void>
+  itemProgress(id: LearnerId): Promise<Map<ItemId, ItemProgress>>  // ItemProgress = { itemId, learnedOn, recalled }
+  getSeals(id: LearnerId): Promise<SealState[]>
 }
 
 // speech

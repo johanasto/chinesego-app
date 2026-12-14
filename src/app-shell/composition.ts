@@ -27,6 +27,8 @@ import { openExpoSqliteDatabase } from '../modules/platform/adapters/sqlite/expo
 import { migrate } from '../modules/platform/adapters/sqlite/migrations';
 import { systemClock } from '../modules/platform/adapters/systemClock';
 import type { AuthPort, ClockPort, EntitlementsPort, IdPort, ReminderPort, SqlDatabase, SyncPort } from '../modules/platform';
+import { createProgressService, trackProgress, type ProgressService } from '../modules/progress';
+import { createSqliteProgressRepository } from '../modules/progress/adapters/sqliteProgressRepository';
 import { createSqliteReviewCardRepository } from '../modules/review/adapters/sqliteReviewCardRepository';
 import type { AudioPlayerPort, RecorderPort } from '../modules/speech';
 import { createExpoAudioPlayer } from '../modules/speech/adapters/expoAudioPlayer';
@@ -49,6 +51,7 @@ export type AppServices = {
   readonly pace: PaceService;
   readonly reminders: ReminderPort;
   readonly onboarding: OnboardingService;
+  readonly progress: ProgressService;
 };
 
 export type Infrastructure = Pick<AppServices, 'clock' | 'ids' | 'db' | 'content' | 'audio' | 'recorder' | 'reminders'>;
@@ -83,6 +86,9 @@ export const composeServices = (infra: Infrastructure): AppServices => {
     study,
   });
   skipReminderOnCompletion(events, infra.reminders);
+  const progressRepository = createSqliteProgressRepository(infra.db);
+  trackProgress(events, { progress: progressRepository, content: infra.content });
+  const progress = createProgressService({ clock: infra.clock, content: infra.content, progress: progressRepository, settings });
   return {
     ...infra,
     auth: createLocalAuth(currentLearner),
@@ -93,6 +99,7 @@ export const composeServices = (infra: Infrastructure): AppServices => {
     items,
     pace,
     onboarding,
+    progress,
   };
 };
 

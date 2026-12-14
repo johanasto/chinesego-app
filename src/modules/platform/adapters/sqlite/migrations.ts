@@ -94,6 +94,19 @@ export const MIGRATIONS: readonly Migration[] = [
       ALTER TABLE learner ADD COLUMN onboarded_at INTEGER;
     `,
   },
+  {
+    version: 4,
+    name: 'progreso por ítem para los sellos (US6): aprendido y recordado después',
+    sql: `
+      CREATE TABLE item_progress (
+        learner_id TEXT NOT NULL,
+        item_id TEXT NOT NULL,
+        learned_on TEXT NOT NULL,
+        recalled INTEGER NOT NULL CHECK (recalled IN (0, 1)),
+        PRIMARY KEY (learner_id, item_id)
+      );
+    `,
+  },
 ];
 
 export type MigrationError = { kind: 'migration_failed'; version: number; cause: string } | { kind: 'newer_database'; version: number };
