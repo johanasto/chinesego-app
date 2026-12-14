@@ -11,6 +11,12 @@ import type { SessionRepository, SettingsRepository } from '../ports/repositorie
 import type { StudyEvents } from './events';
 import { buildExerciseView, type ExerciseView } from './exerciseView';
 
+/** Ejercicio listo para pantalla: la vista + si se muestra el pinyin + la velocidad del audio. */
+export type SessionExercise = ExerciseView & { readonly showPinyin: boolean; readonly audioRate: number };
+
+/** Con "desvanecido", el pinyin se oculta tras 3 aciertos con el ítem (RF-11). */
+export const FADE_AFTER_SUCCESSES = 3;
+
 export type StudyDeps = {
   readonly clock: ClockPort;
   readonly ids: IdPort;
@@ -26,7 +32,7 @@ export type AnswerError = 'session_not_found' | 'stale_activity' | 'session_comp
 export type StudyService = {
   /** La sesión de hoy: la retoma si existe; si no, la compone (RF-06, RF-06.2). */
   today(learnerId: LearnerId): Promise<StudySession>;
-  exercise(session: StudySession, index: number): Promise<ExerciseView | null>;
+  exercise(session: StudySession, index: number): Promise<SessionExercise | null>;
   answer(input: {
     learnerId: LearnerId;
     sessionId: SessionId;
@@ -98,8 +104,15 @@ export const createStudyService = (deps: StudyDeps): StudyService => {
       if (!activity) return null;
       const item = await content.getItem(activity.itemId);
       if (!item) return null;
-      const sameLevel = await content.listItems(item.level);
-      return buildExerciseView(activity, item, sameLevel, `${session.id}:${index}`);
+      const [sameLevel, prefs, card] = await Promise.all([
+        content.listItems(item.level),
+        settings.get(session.learnerId),
+        cards.get(session.learnerId, item.id),
+      ]);
+      const showPinyin =
+        prefs.pinyinMode === 'siempre' ||
+        (prefs.pinyinMode === 'desvanecido' && (card?.successCount ?? 0) < FADE_AFTER_SUCCESSES);
+      return { ...buildExerciseView(activity, item, sameLevel, `${session.id}:${index}`), showPinyin, audioRate: prefs.audioRate };
     },
 
     answer: async ({ learnerId, sessionId, index, rating, elapsedMs }) => {

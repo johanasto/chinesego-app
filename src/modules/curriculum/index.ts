@@ -13,4 +13,5 @@ export {
   type ReviewStatus,
   type Unit,
 } from './domain/item';
+export { toneOf, toSyllables, type ItemSyllable, type Tone } from './domain/syllables';
 export type { ContentLoadError, ContentLoadResult, ContentRepository } from './ports/contentRepository';

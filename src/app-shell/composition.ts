@@ -1,12 +1,23 @@
 // Raíz de composición (ADR 0006): el único lugar que conoce los adaptadores concretos.
 // Las pantallas reciben los servicios por contexto; las pruebas pasan dobles.
+import devPack from '../../content/packs/dev/pack.json';
+import type { ContentRepository } from '../modules/curriculum';
+import { loadJsonContentRepository, type ContentPackData } from '../modules/curriculum/adapters/jsonContentRepository';
+import { createStudyService, type StudyEvents, type StudyService } from '../modules/learner-pace';
+import {
+  createSqliteSessionRepository,
+  createSqliteSettingsRepository,
+} from '../modules/learner-pace/adapters/sqliteLearnerPaceRepositories';
 import { createLocalAuth, everythingIncluded, noSync } from '../modules/platform/adapters/localAccount';
 import { randomIds } from '../modules/platform/adapters/randomIds';
 import { openExpoSqliteDatabase } from '../modules/platform/adapters/sqlite/expoSqliteDatabase';
 import { migrate } from '../modules/platform/adapters/sqlite/migrations';
 import { systemClock } from '../modules/platform/adapters/systemClock';
 import type { AuthPort, ClockPort, EntitlementsPort, IdPort, SqlDatabase, SyncPort } from '../modules/platform';
-import { asLearnerId, type LearnerId } from '../shared';
+import { createSqliteReviewCardRepository } from '../modules/review/adapters/sqliteReviewCardRepository';
+import type { AudioPlayerPort } from '../modules/speech';
+import { createExpoAudioPlayer } from '../modules/speech/adapters/expoAudioPlayer';
+import { asLearnerId, createEventBus, type EventBus, type LearnerId } from '../shared';
 
 export type AppServices = {
   readonly clock: ClockPort;
@@ -15,9 +26,13 @@ export type AppServices = {
   readonly auth: AuthPort;
   readonly sync: SyncPort;
   readonly entitlements: EntitlementsPort;
+  readonly content: ContentRepository;
+  readonly audio: AudioPlayerPort;
+  readonly events: EventBus<StudyEvents>;
+  readonly study: StudyService;
 };
 
-export type Infrastructure = Pick<AppServices, 'clock' | 'ids' | 'db'>;
+export type Infrastructure = Pick<AppServices, 'clock' | 'ids' | 'db' | 'content' | 'audio'>;
 
 /** Arma los servicios a partir de la infraestructura (real o de prueba). */
 export const composeServices = (infra: Infrastructure): AppServices => {
@@ -30,14 +45,36 @@ export const composeServices = (infra: Infrastructure): AppServices => {
     });
     return learner;
   };
-  return { ...infra, auth: createLocalAuth(currentLearner), sync: noSync, entitlements: everythingIncluded };
+  const events = createEventBus<StudyEvents>();
+  const study = createStudyService({
+    clock: infra.clock,
+    ids: infra.ids,
+    content: infra.content,
+    cards: createSqliteReviewCardRepository(infra.db),
+    sessions: createSqliteSessionRepository(infra.db),
+    settings: createSqliteSettingsRepository(infra.db),
+    events,
+  });
+  return { ...infra, auth: createLocalAuth(currentLearner), sync: noSync, entitlements: everythingIncluded, events, study };
+};
+
+/**
+ * Contenido de la v0.1 en desarrollo: el paquete generado desde la semilla (sin audio).
+ * Se sustituirá por el paquete real de HSK 1 cuando exista (Fase 4).
+ */
+export const loadBundledContent = (): ContentRepository => {
+  const result = loadJsonContentRepository(devPack as ContentPackData);
+  if (!result.ok) throw new Error(`El contenido incluido no es válido: ${JSON.stringify(result.error)}`);
+  return result.value;
 };
 
 /** Infraestructura real del teléfono o la web: abre SQLite y aplica migraciones. */
 export const createProductionServices = async (): Promise<AppServices> => {
   const db = await openExpoSqliteDatabase();
   await migrate(db);
-  return composeServices({ db, clock: systemClock, ids: randomIds });
+  // Aún no hay archivos de audio empaquetados: el reproductor responde "missing_audio".
+  const audio = createExpoAudioPlayer(() => null);
+  return composeServices({ db, clock: systemClock, ids: randomIds, content: loadBundledContent(), audio });
 };
 
 // El estudiante local se crea la primera vez (data-model.md §2, Learner).

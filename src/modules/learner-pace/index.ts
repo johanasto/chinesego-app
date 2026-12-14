@@ -1,9 +1,17 @@
 // API pública del módulo "learner-pace": ritmo, ajustes y sesión diaria.
 export type { StudyEvents } from './application/events';
 export type { ChoiceOption, ExerciseView } from './application/exerciseView';
-export { createStudyService, type AnswerError, type StudyDeps, type StudyService } from './application/studyService';
+export {
+  createStudyService,
+  FADE_AFTER_SUCCESSES,
+  type AnswerError,
+  type SessionExercise,
+  type StudyDeps,
+  type StudyService,
+} from './application/studyService';
 export type { Activity, ActivityKind, ExerciseType } from './domain/composeSession';
 export { PACES, type Pace, type PaceName } from './domain/pace';
 export { currentActivity, type StudySession } from './domain/session';
 export { DEFAULT_SETTINGS, parseSettings, type PinyinMode, type Settings } from './domain/settings';
 export type { SessionRepository, SettingsRepository } from './ports/repositories';
+export { ExercisePanel, RATING_LABELS, RatingButtons } from './ui/exercises';

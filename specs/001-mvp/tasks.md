@@ -69,20 +69,20 @@ anotada en la bitácora.
 (quickstart §2.1–2.2).
 
 ### Pruebas primero
-- [ ] T025 [P] [US1] Pruebas de `Scheduler` (envoltorio de ts-fsrs): retención 0,79/0,80/0,95/0,96 (valores límite), `due` nunca en el pasado y propiedades con fast-check, en `src/modules/review/domain/scheduler.test.ts`
-- [ ] T026 [P] [US1] Tabla de decisión de la composición de la sesión: 50/20/30 ± 10 %, escuchar + hablar ≈ 65 %, tope +20 % que recorta primero los nuevos, jerga suspendida excluida, en `src/modules/learner-pace/domain/composeSession.test.ts` (RF-06, RF-06.1)
-- [ ] T027 [P] [US1] Transiciones de StudySession (`planned → in_progress → completed`, retomar en `cursor`) y caso límite de medianoche (`studyDate` = día de inicio), en `src/modules/learner-pace/domain/session.test.ts`
-- [ ] T028 [P] [US1] Prueba de contrato de `ReviewCardRepository`: `saveAnswer` atómico (un fallo simulado no deja la tarjeta sin su registro), con la implementación en memoria y la de SQLite, en `tests/contract/reviewCardRepository.contract.ts` (RNF-11)
+- [x] T025 [P] [US1] Pruebas de `Scheduler` (envoltorio de ts-fsrs): retención 0,79/0,80/0,95/0,96 (valores límite), `due` nunca en el pasado y propiedades con fast-check, en `src/modules/review/domain/scheduler.test.ts`
+- [x] T026 [P] [US1] Tabla de decisión de la composición de la sesión: 50/20/30 ± 10 %, escuchar + hablar ≈ 65 %, tope +20 % que recorta primero los nuevos, jerga suspendida excluida, en `src/modules/learner-pace/domain/composeSession.test.ts` (RF-06, RF-06.1)
+- [x] T027 [P] [US1] Transiciones de StudySession (`planned → in_progress → completed`, retomar en `cursor`) y caso límite de medianoche (`studyDate` = día de inicio), en `src/modules/learner-pace/domain/session.test.ts`
+- [x] T028 [P] [US1] Prueba de contrato de `ReviewCardRepository`: `saveAnswer` atómico (un fallo simulado no deja la tarjeta sin su registro), con la implementación en memoria y la de SQLite, en `tests/contract/reviewCardRepository.contract.test.ts` (RNF-11)
 
 ### Implementación
-- [ ] T029 [US1] Entidades `ReviewCard` y `ReviewLog` (data-model.md §3: ReviewCard.state, ReviewCard.due, ReviewCard.reps, ReviewCard.lapses, ReviewCard.suspended, ReviewLog.rating, ReviewLog.exerciseType) y `Scheduler` sobre ts-fsrs, en `src/modules/review/domain/`
-- [ ] T030 [US1] `ReviewCardRepository` en SQLite con transacción, en `src/modules/review/adapters/sqliteReviewCardRepository.ts`
-- [ ] T031 [US1] `composeSession` y entidades `StudySession` y `Activity` (data-model.md §4: StudySession.studyDate, StudySession.cursor, StudySession.status, Activity.kind), en `src/modules/learner-pace/domain/`
-- [ ] T032 [US1] Casos de uso `StartOrResumeSession`, `AnswerActivity` (guarda en el momento y emite `AnswerRecorded`) y `FinishSession`, en `src/modules/learner-pace/application/`, con prueba de integración sobre SQLite en memoria en `tests/integration/session.test.ts`
-- [ ] T033 [P] [US1] `AudioPlayerPort` con expo-audio y doble de prueba, con prueba de contrato, en `src/modules/speech/adapters/` (ADR 0003)
-- [ ] T034 [US1] Componentes de los 4 ejercicios (audio → significado, significado → decirlo sin grabación todavía, hanzi → lectura, completar el chunk) y los 4 botones de autoevaluación con texto, en `src/modules/learner-pace/ui/exercises/`
-- [ ] T035 [US1] Pantallas Hoy (`app/index.tsx`), Sesión (`app/sesion/index.tsx`, con "guardar y salir") y Fin de sesión (`app/sesion/fin.tsx`) según contracts/pantallas.md
-- [ ] T036 [US1] Prueba de sistema web: sesión completa sin red y cierre a mitad con retomar, en `tests/e2e/us1-session.spec.ts`
+- [x] T029 [US1] Entidades `ReviewCard` y `ReviewLog` (data-model.md §3: ReviewCard.state, ReviewCard.due, ReviewCard.reps, ReviewCard.lapses, ReviewCard.suspended, ReviewLog.rating, ReviewLog.exerciseType) y `Scheduler` sobre ts-fsrs, en `src/modules/review/domain/`
+- [x] T030 [US1] `ReviewCardRepository` en SQLite con transacción, en `src/modules/review/adapters/sqliteReviewCardRepository.ts`
+- [x] T031 [US1] `composeSession` y entidades `StudySession` y `Activity` (data-model.md §4: StudySession.studyDate, StudySession.cursor, StudySession.status, Activity.kind), en `src/modules/learner-pace/domain/`
+- [x] T032 [US1] Casos de uso `StartOrResumeSession`, `AnswerActivity` (guarda en el momento y emite `AnswerRecorded`) y `FinishSession`, en `src/modules/learner-pace/application/`, con prueba de integración sobre SQLite en memoria en `tests/integration/studySession.test.ts` (hecho como un `StudyService`: `today` empieza o retoma, `answer` guarda y emite, la sesión termina sola con la última respuesta y emite `SessionCompleted`)
+- [x] T033 [P] [US1] `AudioPlayerPort` con expo-audio y doble de prueba, con prueba de contrato, en `src/modules/speech/adapters/` (ADR 0003)
+- [x] T034 [US1] Componentes de los 4 ejercicios (audio → significado, significado → decirlo sin grabación todavía, hanzi → lectura, completar el chunk) y los 4 botones de autoevaluación con texto, en `src/modules/learner-pace/ui/exercises/`
+- [x] T035 [US1] Pantallas Hoy (`src/app/index.tsx`), Sesión (`src/app/sesion/index.tsx`, con "guardar y salir") y Fin de sesión (`src/app/sesion/fin.tsx`) según contracts/pantallas.md
+- [x] T036 [US1] Prueba de sistema web: sesión completa sin red y cierre a mitad con retomar, en `tests/e2e/us1-session.spec.ts`
 
 **Punto de control:** la US1 funciona sola con el contenido de la semilla.
 

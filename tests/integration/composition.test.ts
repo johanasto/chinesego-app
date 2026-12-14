@@ -1,4 +1,5 @@
-import { composeServices } from '../../src/app-shell/composition';
+import { composeServices, loadBundledContent, type Infrastructure } from '../../src/app-shell/composition';
+import { createFakeAudioPlayer } from '../../src/modules/speech/adapters/fakeAudioPlayer';
 import { createFixedClock } from '../../src/modules/platform/adapters/fixedClock';
 import { createSequentialIds } from '../../src/modules/platform/adapters/sequentialIds';
 import { migrate } from '../../src/modules/platform/adapters/sqlite/migrations';
@@ -6,12 +7,25 @@ import { createSqlJsDatabase } from '../support/sqlJsDatabase';
 
 jest.mock('expo-sqlite', () => ({}));
 jest.mock('expo-crypto', () => ({ randomUUID: () => 'x' }));
+jest.mock('expo-audio', () => ({}));
+
+const infra = async (): Promise<Infrastructure> => {
+  const db = await createSqlJsDatabase();
+  await migrate(db);
+  return {
+    db,
+    clock: createFixedClock(1_000),
+    ids: createSequentialIds('learner'),
+    content: loadBundledContent(),
+    audio: createFakeAudioPlayer().player,
+  };
+};
 
 describe('raíz de composición', () => {
   it('crea el estudiante local una sola vez y siempre devuelve el mismo', async () => {
-    const db = await createSqlJsDatabase();
-    await migrate(db);
-    const services = composeServices({ db, clock: createFixedClock(1_000), ids: createSequentialIds('learner') });
+    const base = await infra();
+    const { db } = base;
+    const services = composeServices(base);
 
     const first = await services.auth.currentLearner();
     const second = await services.auth.currentLearner();
@@ -22,13 +36,20 @@ describe('raíz de composición', () => {
   });
 
   it('dos peticiones simultáneas en la primera apertura crean un solo estudiante', async () => {
-    const db = await createSqlJsDatabase();
-    await migrate(db);
-    const services = composeServices({ db, clock: createFixedClock(1_000), ids: createSequentialIds('learner') });
+    const base = await infra();
+    const { db } = base;
+    const services = composeServices(base);
 
     const [a, b] = await Promise.all([services.auth.currentLearner(), services.auth.currentLearner()]);
 
     expect(a).toBe(b);
     expect((await db.all('SELECT id FROM learner;')).length).toBe(1);
+  });
+
+  it('el contenido incluido carga y la sesión de hoy se compone de punta a punta', async () => {
+    const services = composeServices(await infra());
+    const learner = await services.auth.currentLearner();
+    const session = await services.study.today(learner);
+    expect(session.activities.length).toBeGreaterThan(0);
   });
 });

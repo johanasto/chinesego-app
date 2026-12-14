@@ -13,10 +13,13 @@ interface IdPort { newId(): string }
 
 // review
 interface ReviewCardRepository {
-  getDue(learnerId: LearnerId, until: Instant): Promise<ReviewCard[]>
+  getDue(learnerId: LearnerId, until: Instant): Promise<ReviewCard[]>   // la más atrasada primero
   get(learnerId: LearnerId, itemId: ItemId): Promise<ReviewCard | null>
+  listSeenItemIds(learnerId: LearnerId): Promise<Set<ItemId>>          // para elegir nuevos (T032)
+  listRecentNotDue(learnerId: LearnerId, after: Instant, limit: number): Promise<ReviewCard[]> // práctica oral
   saveAnswer(card: ReviewCard, log: ReviewLog): Promise<Result<void, StorageError>> // atómico (RNF-11)
   setSuspended(learnerId: LearnerId, itemIds: ItemId[], suspended: boolean): Promise<void>
+  listAnswers(sessionId: SessionId): Promise<ReviewLog[]>              // avance real de la sesión
 }
 
 // curriculum (solo lectura). Elegir los ítems nuevos de un estudiante combina contenido y
@@ -36,8 +39,10 @@ interface SqlDatabase {
 
 // learner-pace / progress
 interface LearnerRepository { get(): Promise<Learner | null>; save(l: Learner): Promise<void> }
-interface SettingsRepository { get(id: LearnerId): Promise<Settings>; save(s: Settings): Promise<void> }
-interface SessionRepository { getForDate(id: LearnerId, d: LocalDate): Promise<StudySession | null>; save(s: StudySession): Promise<void> }
+interface SettingsRepository { get(id: LearnerId): Promise<Settings>; save(id: LearnerId, s: Settings): Promise<void> }
+// T032: en vez de getForDate, la última sesión usada. Así se retoma tras medianoche una
+// sesión sin terminar (ventana de 3 h) sin buscar por fecha.
+interface SessionRepository { get(id: SessionId): Promise<StudySession | null>; latest(id: LearnerId): Promise<StudySession | null>; save(s: StudySession): Promise<void> }
 interface ProgressRepository {
   recordActivity(id: LearnerId, d: LocalDate, delta: StudyDayDelta): Promise<void>
   listDays(id: LearnerId, from: LocalDate, to: LocalDate): Promise<StudyDay[]>
@@ -45,7 +50,7 @@ interface ProgressRepository {
 }
 
 // speech
-interface AudioPlayerPort {
+interface AudioPlayerPort {                            // AudioError: missing_audio | playback_failed
   play(ref: AudioRef, opts: { rate: number }): Promise<Result<void, AudioError>>
   stop(): void
   isPlaying(): boolean

@@ -7,10 +7,10 @@ Une cada requisito con su tarea de implementación, su prueba y su nivel de prue
 
 | Requisito | Implementa | Prueba | Nivel / técnica | Estado |
 |---|---|---|---|---|
-| RF-05 FSRS, una tarjeta por ítem | T029, T030 | T025, T028 | Componente / valores límite, propiedades | ⬜ |
-| RF-06 Composición 50/20/30 | T031 | T026 | Componente / tabla de decisión | ⬜ |
-| RF-06.1 Tope +20 % | T031 | T026 | Componente / valores límite | ⬜ |
-| RF-06.2 Pausar y retomar | T032, T035 | T027, T036 | Componente + sistema / transición de estados | ⬜ |
+| RF-05 FSRS, una tarjeta por ítem | T029, T030 | T025, T028 | Componente / valores límite, propiedades | ✅ |
+| RF-06 Composición 50/20/30 | T031 | T026 | Componente / tabla de decisión | ✅ |
+| RF-06.1 Tope +20 % | T031 | T026 | Componente / valores límite | ✅ |
+| RF-06.2 Pausar y retomar | T032, T035 | T027, T036 | Componente + sistema / transición de estados | ✅ |
 | RF-03 Ficha completa | T039, T040 | T041 | Componente | ⬜ |
 | RF-03 Modos de pinyin | T038 | T037 | Componente / particiones + límites | ⬜ |
 | RF-03.1 Todo HSK 1, 75/25 en 7 días | T073, T076 | T021, T077 | Integración / simulación | ⬜ |
@@ -43,7 +43,7 @@ Une cada requisito con su tarea de implementación, su prueba y su nivel de prue
 | RNF-08 Clave en 2 lugares + guía | T069, T082 | T084 | Aceptación / lista de comprobación | ⬜ |
 | RNF-09 Silencio al grabar; < 300 ms; < 200 KB | T060 | T059 | Componente / tabla de decisión | ⬜ |
 | RNF-10 Contraste y no solo color | T015 | T016 ✅ (54 pares), T018 ✅, T079 | Componente + sistema (axe) | 🟨 componente ✅, falta sistema |
-| RNF-11 Guardado atómico | T030, T032 | T028, T036 | Contrato + sistema | ⬜ |
+| RNF-11 Guardado atómico | T030, T032 | T028, T036 | Contrato + sistema | ✅ |
 | RNF-12 Importación no confiable | T065 | T064 | Componente / fuzzing | ⬜ |
 | RNF-13 48 dp, lector, letra al 200 % | T018 | T018 ✅, T079 | Componente + sistema | 🟨 componente ✅, falta sistema |
 | RNF-14 Trazabilidad | T078 | Revisión de esta matriz | Estática | ⬜ |
