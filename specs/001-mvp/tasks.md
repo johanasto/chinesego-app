@@ -190,7 +190,7 @@ nada (quickstart §2.8).
 ## Fase 12: Contenido completo de HSK 1 (en paralelo desde la Fase 2)
 
 - [x] T073 Generar el borrador de HSK 1: 300 palabras y ≈ 100 chunks, con traducción, nota, ejemplo de Tatoeba y unidades de 8–12 ítems, en `content/packs/hsk1/items.json` y `units.json` (RF-03.1)
-- [ ] T074 Revisión por un segundo modelo, marcado como `revisado-ia` y validación al 100 % (SC-007), con un informe en `content/packs/hsk1/REVISION.md`
+- [x] T074 Revisión por un segundo modelo, marcado como `revisado-ia` y validación al 100 % (SC-007), con un informe en `content/packs/hsk1/REVISION.md`
 - [ ] T075 Escucha de muestra: generar 20 ítems con MeloTTS y con Kokoro; el usuario elige la voz (requiere el OK del usuario para instalar Docker o WSL2 si se elige MeloTTS); anotar la elección en `docs/bitacora.md`
 - [ ] T076 Sintetizar todo el audio (≈ 800 archivos, Opus o AAC de 32–48 kbps, voz elegida) en `content/packs/hsk1/audio/` y `LICENSES.md`
 - [x] T077 Comprobar la proporción estándar/coloquial de 75/25 en 7 días simulados (± 10 %) en `tests/integration/exposure-ratio.test.ts` (RF-03.1)
