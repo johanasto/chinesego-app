@@ -142,3 +142,46 @@ def test_syllable_count(hanzi, pinyin, ok):
     report = validate.Report()
     validate.check_pinyin_matches_hanzi("x", hanzi, pinyin, report)
     assert report.ok is ok, report.errors
+
+
+# --- Etapa "borrador sin audio" (T073: el audio llega en T076) ---
+def without_audio(item: dict) -> dict:
+    item = copy.deepcopy(item)
+    item.pop("audio")
+    for example in item["ejemplos"]:
+        example.pop("audio")
+    return item
+
+
+def draft_pack(tmp_path, count: int = 8, **overrides) -> pathlib.Path:
+    items = [without_audio(make_item(i, **overrides)) for i in range(1, count + 1)]
+    return write_pack(tmp_path, items, [make_unit([i["id"] for i in items])])
+
+
+def test_draft_without_audio_is_valid_in_draft_stage(tmp_path):
+    report = validate.validate_pack(draft_pack(tmp_path), audio=False)
+    assert report.ok, report.errors
+
+
+def test_draft_without_audio_fails_the_full_stage(tmp_path):
+    report = validate.validate_pack(draft_pack(tmp_path))
+    assert any("'audio' is a required property" in e for e in report.errors)
+    assert any("ejemplos.0" in e and "audio" in e for e in report.errors)
+
+
+@pytest.mark.parametrize("change, fragment", [({"es": ""}, "es"), ({"estado": "verificado-nativo"}, "verificado-nativo")])
+def test_draft_stage_keeps_every_other_rule(tmp_path, change, fragment):
+    report = validate.validate_pack(draft_pack(tmp_path, **change), audio=False)
+    assert any(fragment in e for e in report.errors), report.errors
+
+
+def test_draft_stage_does_not_look_for_audio_files(tmp_path):
+    items = [make_item(i) for i in range(1, 9)]
+    pack = write_pack(tmp_path, items, [make_unit([i["id"] for i in items])])
+    (pack / "audio" / "w0001.opus").unlink()
+    assert validate.validate_pack(pack, audio=False).ok
+
+
+def test_cli_draft_flag(tmp_path, capsys):
+    assert validate.main(["--pack", str(draft_pack(tmp_path)), "--sin-audio"]) == 0
+    assert validate.main(["--pack", str(tmp_path)]) == 1

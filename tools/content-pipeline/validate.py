@@ -3,9 +3,11 @@
 Uso:
     python validate.py                     # valida la semilla (etapa "semilla")
     python validate.py --pack content/packs/hsk1   # valida un paquete completo
+    python validate.py --pack content/packs/hsk1 --sin-audio   # borrador antes de sintetizar (T073–T075)
 
-Dos etapas:
+Tres etapas:
 - semilla: ítems incompletos a propósito (sin audio, fuente ni licencia; README del esquema).
+- borrador sin audio: un paquete completo salvo el audio, que llega en T076. Todas las demás reglas valen.
 - paquete: ítems completos + unidades + archivos de audio presentes.
 """
 from __future__ import annotations
@@ -108,6 +110,15 @@ def semantic_checks(items: list[dict], report: Report) -> None:
             report.add(where, "el pinyin no tiene ninguna marca de tono")
 
 
+def without_audio_schema() -> dict:
+    """El esquema del ítem sin exigir audio, ni en el ítem ni en sus ejemplos."""
+    schema = copy.deepcopy(load_schema("item"))
+    schema["required"] = [key for key in schema["required"] if key != "audio"]
+    example = schema["$defs"]["ejemplo"]
+    example["required"] = [key for key in example["required"] if key != "audio"]
+    return schema
+
+
 def validate_items(items: list[dict], schema: dict, report: Report) -> None:
     validator = Draft202012Validator(schema)
     for item in items:
@@ -152,13 +163,14 @@ def validate_units(units: list[dict], items: list[dict], report: Report) -> None
             report.add(item["id"], f"dice unidad {item.get('unidad')} pero está en {placed[item['id']]}")
 
 
-def validate_pack(pack_dir: pathlib.Path) -> Report:
+def validate_pack(pack_dir: pathlib.Path, audio: bool = True) -> Report:
+    """audio=False es la etapa "borrador sin audio": no exige el audio ni busca sus archivos."""
     report = Report()
     items = json.loads((pack_dir / "items.json").read_text(encoding="utf-8"))
     units = json.loads((pack_dir / "units.json").read_text(encoding="utf-8"))
-    validate_items(items, load_schema("item"), report)
+    validate_items(items, load_schema("item") if audio else without_audio_schema(), report)
     validate_units(units, items, report)
-    for item in items:
+    for item in items if audio else []:
         audios = [item.get("audio")] + [e.get("audio") for e in item.get("ejemplos", [])]
         for audio in filter(None, audios):
             if not (pack_dir / audio["archivo"]).is_file():
@@ -172,8 +184,9 @@ def main(argv: list[str] | None = None) -> int:
     sys.stdout.reconfigure(encoding="utf-8")  # la consola de Windows no es UTF-8 por defecto
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--pack", type=pathlib.Path, help="carpeta de un paquete completo")
+    parser.add_argument("--sin-audio", action="store_true", help="etapa de borrador: el audio aún no existe")
     args = parser.parse_args(argv)
-    report = validate_pack(args.pack) if args.pack else validate_seed()
+    report = validate_pack(args.pack, audio=not args.sin_audio) if args.pack else validate_seed()
     for error in report.errors:
         print(f"ERROR {error}")
     target = args.pack or SEED.name
