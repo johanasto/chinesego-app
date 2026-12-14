@@ -4,13 +4,14 @@ import { useEffect, useState } from 'react';
 import { ScrollView, View } from 'react-native';
 
 import { useServices } from '../../app-shell/Providers';
-import { AppText, Button, Card, spacing } from '../../modules/design-system';
+import { AppText, Button, Card, Seal, spacing } from '../../modules/design-system';
+import type { SealView } from '../../modules/progress';
 
-type Summary = { total: number; reviews: number; fresh: number; spoken: number; tomorrow: number };
+type Summary = { total: number; reviews: number; fresh: number; spoken: number; tomorrow: number; stamped: readonly SealView[] };
 
 export default function SessionEndScreen() {
   const router = useRouter();
-  const { auth, study } = useServices();
+  const { auth, study, progress } = useServices();
   const [summary, setSummary] = useState<Summary | null>(null);
 
   useEffect(() => {
@@ -24,9 +25,11 @@ export default function SessionEndScreen() {
         fresh: count('new'),
         spoken: count('production'),
         tomorrow: await study.dueTomorrow(learner),
+        // US6: sellos estampados en esta sesión (nada si se ocultan, RF-19).
+        stamped: session.startedAt === null ? [] : await progress.stampedSince(learner, session.startedAt),
       });
     })();
-  }, [auth, study]);
+  }, [auth, study, progress]);
 
   return (
     <ScrollView contentContainerStyle={{ flexGrow: 1, justifyContent: 'center', padding: spacing.xl, gap: spacing.lg }}>
@@ -46,6 +49,16 @@ export default function SessionEndScreen() {
       ) : (
         <AppText color="textSecondary">Guardando…</AppText>
       )}
+      {summary?.stamped.map(({ unit }) => (
+        <Card key={unit.id}>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.lg }}>
+            <Seal place={unit.sealPlace} status="stamped" visual={1} animate />
+            <AppText variant="bodyLarge" accessibilityRole="alert" style={{ flex: 1 }}>
+              ¡Unidad {unit.order} dominada! Sello de {unit.sealPlace} estampado.
+            </AppText>
+          </View>
+        </Card>
+      ))}
       <Button label="Volver a Hoy" onPress={() => router.replace('/')} />
     </ScrollView>
   );

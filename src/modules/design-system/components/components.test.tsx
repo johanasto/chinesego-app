@@ -7,12 +7,13 @@ import { AppText, MAX_FONT_SCALE } from './AppText';
 import { Button } from './Button';
 import { HanziWithPinyin } from './HanziWithPinyin';
 import { ProgressBar } from './ProgressBar';
+import { Seal } from './Seal';
 import { Tag } from './Tag';
 import { TextField } from './TextField';
 
-const inTheme = (ui: ReactElement, preference: 'claro' | 'oscuro' = 'claro') =>
+const inTheme = (ui: ReactElement, preference: 'claro' | 'oscuro' = 'claro', reduceMotion = false) =>
   render(
-    <ThemeProvider preference={preference} reduceMotion={false}>
+    <ThemeProvider preference={preference} reduceMotion={reduceMotion}>
       {ui}
     </ThemeProvider>,
   );
@@ -112,5 +113,44 @@ describe('TextField', () => {
   it('sin error no muestra aviso', async () => {
     await inTheme(<TextField label="Hora" value="14:00" onChangeText={jest.fn()} />);
     expect(screen.queryByText(/⚠/)).toBeNull();
+  });
+});
+
+describe('Seal (RF-14, T058)', () => {
+  const scaleOf = () => (flatStyle(screen.getByTestId('seal').props.style).transform as Record<string, unknown>[])[0]?.scale;
+
+  it.each([
+    ['stamped', 1, 'Sello de 胡同: estampado'],
+    ['in_progress', 0.5, 'Sello de 胡同: en curso, 50 %'],
+    ['upcoming', 0, 'Sello de 胡同: por venir'],
+  ] as const)('%s se anuncia con texto, no solo con color', async (status, visual, label) => {
+    await inTheme(<Seal place="胡同" status={status} visual={visual} />);
+    expect(screen.getByLabelText(label)).toBeTruthy();
+  });
+
+  it('en curso: la franja inferior se llena según el avance; estampado no la necesita', async () => {
+    const view = await inTheme(<Seal place="胡同" status="in_progress" visual={0.25} />);
+    expect(flatStyle(screen.getByTestId('seal-fill').props.style)).toMatchObject({ width: '25%' });
+    await view.rerender(
+      <ThemeProvider preference="claro" reduceMotion={false}>
+        <Seal place="胡同" status="stamped" visual={1} />
+      </ThemeProvider>,
+    );
+    expect(screen.queryByTestId('seal-fill')).toBeNull();
+  });
+
+  it('al estamparse empieza grande (1,2) y baja a 1', async () => {
+    await inTheme(<Seal place="胡同" status="stamped" visual={1} animate />);
+    expect(scaleOf()).toBe(1.2);
+  });
+
+  it('con "reducir movimiento" no cambia de tamaño: solo un fundido', async () => {
+    await inTheme(<Seal place="胡同" status="stamped" visual={1} animate />, 'claro', true);
+    expect(scaleOf()).toBe(1);
+  });
+
+  it('la inclinación se limita a ±4°', async () => {
+    await inTheme(<Seal place="胡同" status="upcoming" visual={0} tilt={30} />);
+    expect((flatStyle(screen.getByTestId('seal').props.style).transform as Record<string, unknown>[])[1]).toEqual({ rotate: '4deg' });
   });
 });
