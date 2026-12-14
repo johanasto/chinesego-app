@@ -185,10 +185,15 @@ pero se estampa por la regla real.
   "appVersion": "<semver>",
   "contentVersion": "<semver>",
   "learner": {…}, "settings": {…},
-  "cards": [...], "logs": [...], "days": [...], "seals": [...], "sessions": [...]
+  "cards": [...], "logs": [...], "days": [...], "seals": [...], "sessions": [...],
+  "itemProgress": [...]
 }
 ```
 Reglas:
+- Las filas usan los nombres de columna de SQLite, sin `learner_id`: al importar se asignan
+  al estudiante del dispositivo. Ni un campo de más ni de menos; claves sin repetir.
+- `itemProgress` (tabla `item_progress`, migración 4) se añadió en la Fase 10: sin ella los
+  sellos no se reproducen al 100 % (SC-004).
 - Tamaño máximo de 20 MB.
 - Con `formatVersion` mayor que el soportado → se rechaza.
 - Con `formatVersion` menor → se migra.

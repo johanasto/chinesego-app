@@ -167,11 +167,11 @@ sello se ven bien (quickstart §2.6).
 **Prueba independiente:** exportar, borrar, importar; un archivo malo se rechaza sin tocar
 nada (quickstart §2.8).
 
-- [ ] T064 [P] [US8] Pruebas de `validateBackup` y migración: formato válido, versión anterior (se convierte), versión más nueva (se rechaza), > 20 MB (20 MB justos pasa), JSON roto, campos de más o tipos incorrectos, y fuzzing con fast-check; en `src/modules/platform/domain/backup.test.ts` (RF-12, RNF-12)
-- [ ] T065 [US8] `BackupFile` (data-model.md §6) con `exportBackup` e `importBackup` (validar todo primero y escribir en una sola transacción), en `src/modules/platform/application/backup.ts`
-- [ ] T066 [US8] `BackupPort`: en Android, File + Sharing y DocumentPicker; en web, Blob y descarga, y DocumentPicker con `file.text()`; en `src/modules/platform/adapters/backup/` y `backup.web.ts` (research R5)
-- [ ] T067 [US8] Aviso de respaldo cada 7 días (Learner.lastBackupAt) en Hoy y sección de respaldo en Ajustes (RF-20)
-- [ ] T068 [US8] Prueba de integración: exportar → instalación limpia → importar reproduce el 100 % (SC-004), en `tests/integration/backup-roundtrip.test.ts`
+- [x] T064 [P] [US8] Pruebas de `validateBackup` y migración: formato válido, versión anterior (se convierte), versión más nueva (se rechaza), > 20 MB (20 MB justos pasa), JSON roto, campos de más o tipos incorrectos, y fuzzing con fast-check; en `src/modules/platform/domain/backup.test.ts` (RF-12, RNF-12)
+- [x] T065 [US8] `BackupFile` (data-model.md §6) con `exportBackup` e `importBackup` (validar todo primero y escribir en una sola transacción), en `src/modules/platform/application/backup.ts`
+- [x] T066 [US8] `BackupPort`: en Android, File + Sharing y DocumentPicker; en web, Blob y descarga, y DocumentPicker con `file.text()`; en `src/modules/platform/adapters/backup/` y `backup.web.ts` (research R5)
+- [x] T067 [US8] Aviso de respaldo cada 7 días (Learner.lastBackupAt) en Hoy y sección de respaldo en Ajustes (RF-20)
+- [x] T068 [US8] Prueba de integración: exportar → instalación limpia → importar reproduce el 100 % (SC-004), en `tests/integration/backup-roundtrip.test.ts`
 
 ---
 

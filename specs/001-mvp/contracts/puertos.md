@@ -85,8 +85,8 @@ interface ReminderPort {
   isSupported(): boolean                              // en web puede ser false → recordatorio dentro de la app
 }
 interface BackupPort {
-  exportTo(file: BackupFile): Promise<Result<void, BackupError>>
-  pickAndRead(): Promise<Result<unknown, BackupError>>   // el contenido se valida después, fuera del adaptador
+  exportTo(fileName: string, contents: string): Promise<Result<void, BackupError>>   // el texto lo arma la aplicación
+  pickAndRead(): Promise<Result<string, BackupError>>   // > 20 MB → too_large sin leer; el contenido se valida después, fuera del adaptador
 }
 interface PersistencePort { requestPersistent(): Promise<boolean> }   // web: storage.persist()
 interface UpdatePort { status(): Promise<UpdateState>; applyAndRestart(): Promise<void>; onStatusChange(cb): Unsubscribe }
@@ -100,5 +100,5 @@ interface EntitlementsPort { has(feature: string): boolean }      // local: siem
 Errores tipados (sin excepciones para lo esperable):
 - `StorageError = 'quota_exceeded' | 'io_error'`
 - `AudioError = 'missing_file' | 'decode_error'`
-- `BackupError = 'cancelled' | 'too_large' | 'unreadable' | 'invalid_schema' | 'newer_format'`
+- `BackupError = 'cancelled' | 'too_large' | 'unreadable' | 'invalid_schema' | 'newer_format' | 'write_failed'` (`write_failed`: no se pudo crear el archivo o la escritura en SQLite se deshizo)
 - `ReminderError = 'permission_denied' | 'unsupported'`
