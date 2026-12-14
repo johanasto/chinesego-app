@@ -1,5 +1,5 @@
 {
-  "descargado": "2026-12-13T22:20:36+00:00",
+  "descargado": "2026-12-14T21:12:26+00:00",
   "fuentes": {
     "hsk-vocab": {
       "url": "https://raw.githubusercontent.com/ofou/hsk/main/%E8%AF%8D%E6%B1%87.csv",
@@ -20,8 +20,8 @@
     "cedict": {
       "url": "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz",
       "archivo": "cedict.txt.gz",
-      "bytes": 3990911,
-      "sha256": "a33399e4e1055e69b71a60f5ae73790ef05917230c5406e7e3edf232cf4a66cb",
+      "bytes": 3991285,
+      "sha256": "1734cbc5052cd735adc3bc454df5461e4edac29c3de0e2d9817c34be649f4d61",
       "licencia": "CC BY-SA 4.0",
       "atribucion": "CC-CEDICT, MDBG"
     },
