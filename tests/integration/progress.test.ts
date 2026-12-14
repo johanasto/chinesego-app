@@ -3,6 +3,8 @@
 import { composeServices, loadBundledContent, type AppServices } from '../../src/app-shell/composition';
 import { DEFAULT_SETTINGS } from '../../src/modules/learner-pace';
 import { createFakeBackup } from '../../src/modules/platform/adapters/backup/fakeBackup';
+import { createInstall } from '../../src/modules/platform/adapters/persistence';
+import { createFakeUpdates } from '../../src/modules/updates/adapters/fakeUpdates';
 import { createFakeReminders } from '../../src/modules/platform/adapters/reminders/fakeReminders';
 import { createFixedClock, type FixedClock } from '../../src/modules/platform/adapters/fixedClock';
 import { createSequentialIds } from '../../src/modules/platform/adapters/sequentialIds';
@@ -22,6 +24,7 @@ jest.mock('expo-haptics', () => ({ ImpactFeedbackStyle: {} }));
 jest.mock('expo-notifications', () => ({ setNotificationHandler: jest.fn() }));
 jest.mock('expo-sharing', () => ({}));
 jest.mock('expo-document-picker', () => ({}));
+jest.mock('expo-updates', () => ({}));
 
 // Lunes 14 de diciembre de 2026, 19:00.
 const DAY_MS = 86_400_000;
@@ -43,6 +46,8 @@ const world = async (): Promise<World> => {
     feedback: createFakeFeedback().feedback,
     backupFiles: createFakeBackup().port,
     contentVersion: 'prueba',
+    updates: createFakeUpdates().updates,
+    install: createInstall(),
     reminders: createFakeReminders(clock).reminders,
   });
   return { services, clock, db, learner: await services.auth.currentLearner() };

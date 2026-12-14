@@ -3,6 +3,8 @@ import { createFakeAudioPlayer } from '../../src/modules/speech/adapters/fakeAud
 import { createFakeRecorder } from '../../src/modules/speech/adapters/fakeRecorder';
 import { createFakeFeedback } from '../../src/modules/design-system/feedback/fakeFeedback';
 import { createFakeBackup } from '../../src/modules/platform/adapters/backup/fakeBackup';
+import { createInstall } from '../../src/modules/platform/adapters/persistence';
+import { createFakeUpdates } from '../../src/modules/updates/adapters/fakeUpdates';
 import { createFakeReminders } from '../../src/modules/platform/adapters/reminders/fakeReminders';
 import { createFixedClock } from '../../src/modules/platform/adapters/fixedClock';
 import { createSequentialIds } from '../../src/modules/platform/adapters/sequentialIds';
@@ -17,6 +19,7 @@ jest.mock('expo-haptics', () => ({ ImpactFeedbackStyle: {} }));
 jest.mock('expo-notifications', () => ({ setNotificationHandler: jest.fn() }));
 jest.mock('expo-sharing', () => ({}));
 jest.mock('expo-document-picker', () => ({}));
+jest.mock('expo-updates', () => ({}));
 
 const infra = async (): Promise<Infrastructure> => {
   const db = await createSqlJsDatabase();
@@ -33,6 +36,8 @@ const infra = async (): Promise<Infrastructure> => {
     feedback: createFakeFeedback().feedback,
     backupFiles: createFakeBackup().port,
     contentVersion: 'prueba',
+    updates: createFakeUpdates().updates,
+    install: createInstall(),
   };
 };
 

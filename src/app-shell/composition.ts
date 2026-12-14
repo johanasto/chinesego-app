@@ -30,6 +30,7 @@ import { openExpoSqliteDatabase } from '../modules/platform/adapters/sqlite/expo
 import { migrate } from '../modules/platform/adapters/sqlite/migrations';
 import { systemClock } from '../modules/platform/adapters/systemClock';
 import { createBackupFiles } from '../modules/platform/adapters/backup/backup';
+import { createInstall, createPersistence } from '../modules/platform/adapters/persistence';
 import {
   createBackupService,
   type BackupPort,
@@ -38,6 +39,7 @@ import {
   type ClockPort,
   type EntitlementsPort,
   type IdPort,
+  type InstallPort,
   type ReminderPort,
   type SqlDatabase,
   type SyncPort,
@@ -48,6 +50,8 @@ import { createSqliteReviewCardRepository } from '../modules/review/adapters/sql
 import { createFeedback, type FeedbackPort } from '../modules/design-system';
 import { createExpoHaptics, createExpoSounds } from '../modules/design-system/feedback/expoFeedbackOutputs';
 import type { AudioPlayerPort, RecorderPort } from '../modules/speech';
+import type { UpdatePort } from '../modules/updates';
+import { createUpdates } from '../modules/updates/adapters/updates';
 import { createExpoAudioPlayer } from '../modules/speech/adapters/expoAudioPlayer';
 import { createExpoRecorder } from '../modules/speech/adapters/expoRecorder';
 import { asLearnerId, createEventBus, type EventBus, type LearnerId } from '../shared';
@@ -71,12 +75,16 @@ export type AppServices = {
   readonly reminders: ReminderPort;
   readonly onboarding: OnboardingService;
   readonly settings: SettingsService;
+  /** La app se actualiza sola (US9). */
+  readonly updates: UpdatePort;
+  /** Sugerir instalar la web (RNF-01). */
+  readonly install: InstallPort;
   /** Exportar e importar todo el progreso (US8). */
   readonly backup: BackupService;
   readonly progress: ProgressService;
 };
 
-export type Infrastructure = Pick<AppServices, 'clock' | 'ids' | 'db' | 'content' | 'audio' | 'recorder' | 'feedback' | 'reminders'> & {
+export type Infrastructure = Pick<AppServices, 'clock' | 'ids' | 'db' | 'content' | 'audio' | 'recorder' | 'feedback' | 'reminders' | 'updates' | 'install'> & {
   /** Archivos de respaldo: hoja de compartir o descarga (US8). */
   readonly backupFiles: BackupPort;
   /** Versión del contenido incluido, para el archivo de respaldo. */
@@ -127,7 +135,7 @@ export const composeServices = (infra: Infrastructure): AppServices => {
     db: infra.db,
     clock: infra.clock,
     port: infra.backupFiles,
-    appVersion: appConfig.expo.version,
+    appVersion: APP_VERSION,
     contentVersion: infra.contentVersion,
   });
   return {
@@ -150,6 +158,9 @@ export const composeServices = (infra: Infrastructure): AppServices => {
  * Contenido de la v0.1 en desarrollo: el paquete generado desde la semilla (sin audio).
  * Se sustituirá por el paquete real de HSK 1 cuando exista (Fase 4).
  */
+/** Versión de la app (app.json). */
+export const APP_VERSION: string = appConfig.expo.version;
+
 /** Versión del paquete de contenido incluido en la app. */
 export const BUNDLED_CONTENT_VERSION: string = devPack.version;
 
@@ -163,6 +174,8 @@ export const loadBundledContent = (): ContentRepository => {
 export const createProductionServices = async (): Promise<AppServices> => {
   const db = await openExpoSqliteDatabase();
   await migrate(db);
+  // RNF-07: en la web, que el navegador no borre los datos por falta de espacio.
+  void createPersistence().requestPersistent();
   // Aún no hay archivos de audio empaquetados: el reproductor responde "missing_audio".
   const audio = createExpoAudioPlayer(() => null);
   const recorder = createExpoRecorder();
@@ -183,6 +196,8 @@ export const createProductionServices = async (): Promise<AppServices> => {
     feedback,
     reminders: createReminders(systemClock),
     backupFiles: createBackupFiles(),
+    updates: createUpdates(),
+    install: createInstall(),
     contentVersion: BUNDLED_CONTENT_VERSION,
   });
 };

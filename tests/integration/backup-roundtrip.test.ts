@@ -5,6 +5,8 @@ import { createFakeFeedback } from '../../src/modules/design-system/feedback/fak
 import { BACKUP_FORMAT, type BackupFile } from '../../src/modules/platform';
 import { createFakeBackup } from '../../src/modules/platform/adapters/backup/fakeBackup';
 import { createFixedClock, type FixedClock } from '../../src/modules/platform/adapters/fixedClock';
+import { createInstall } from '../../src/modules/platform/adapters/persistence';
+import { createFakeUpdates } from '../../src/modules/updates/adapters/fakeUpdates';
 import { createFakeReminders } from '../../src/modules/platform/adapters/reminders/fakeReminders';
 import { createSequentialIds } from '../../src/modules/platform/adapters/sequentialIds';
 import { migrate } from '../../src/modules/platform/adapters/sqlite/migrations';
@@ -21,6 +23,7 @@ jest.mock('expo-haptics', () => ({ ImpactFeedbackStyle: {} }));
 jest.mock('expo-notifications', () => ({ setNotificationHandler: jest.fn() }));
 jest.mock('expo-sharing', () => ({}));
 jest.mock('expo-document-picker', () => ({}));
+jest.mock('expo-updates', () => ({}));
 
 const DAY_MS = 86_400_000;
 const START = new Date(2026, 11, 14, 19, 0).getTime(); // lunes
@@ -48,6 +51,8 @@ const device = async (idPrefix: string, now = START): Promise<Device> => {
     feedback: createFakeFeedback().feedback,
     backupFiles: files.port,
     contentVersion: 'prueba',
+    updates: createFakeUpdates().updates,
+    install: createInstall(),
     reminders: createFakeReminders(clock).reminders,
   });
   return { services, clock, files, db, learner: await services.auth.currentLearner() };

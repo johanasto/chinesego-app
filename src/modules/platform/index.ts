@@ -12,3 +12,4 @@ export {
 } from './domain/backup';
 export type { BackupPort } from './ports/backup';
 export { createBackupService, type BackupService, type BackupStatus } from './application/backup';
+export type { InstallHint, InstallPort, PersistencePort } from './ports/persistence';
