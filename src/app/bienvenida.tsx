@@ -1,7 +1,7 @@
 // Bienvenida (US4, contracts/pantallas.md): ¿de cero? → prueba de 30 (opcional) →
 // plan "después de ___, en ___" + hora → ritmo. Textos sin culpa ni presión.
-import { useRouter } from 'expo-router';
-import { useEffect, useState } from 'react';
+import { useFocusEffect, useRouter } from 'expo-router';
+import { useCallback, useEffect, useState } from 'react';
 import { ScrollView, View } from 'react-native';
 
 import { useServices } from '../app-shell/Providers';
@@ -57,6 +57,19 @@ export default function WelcomeScreen() {
 
   const goHome = () => router.replace('/');
 
+  // Al volver de "Recuperar un respaldo": si ya se importó, la bienvenida sobra.
+  useFocusEffect(
+    useCallback(() => {
+      let active = true;
+      (async () => {
+        if (step.kind === 'zero' && !(await onboarding.needsWelcome(await auth.currentLearner())) && active) router.replace('/');
+      })();
+      return () => {
+        active = false;
+      };
+    }, [step.kind, onboarding, auth, router]),
+  );
+
   const finish = async () => {
     setBusy(true);
     const decision = await onboarding.finish(await auth.currentLearner(), { startedFromZero, plan, pace: chosenPace });
@@ -94,6 +107,8 @@ export default function WelcomeScreen() {
               setStep({ kind: 'placement-intro' });
             }}
           />
+          <AppText color="textSecondary">¿Vienes de otro teléfono o reinstalaste la app?</AppText>
+          <Button label="Recuperar un respaldo" variant="secondary" onPress={() => router.push('/ajustes')} />
         </View>
       ) : null}
 
