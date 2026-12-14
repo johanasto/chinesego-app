@@ -5,11 +5,13 @@ import { ThemeProvider } from '../theme/ThemeProvider';
 import { colors, minTouchTarget } from '../tokens';
 import { AppText, MAX_FONT_SCALE } from './AppText';
 import { Button } from './Button';
+import { ChoiceGroup } from './ChoiceGroup';
 import { HanziWithPinyin } from './HanziWithPinyin';
 import { ProgressBar } from './ProgressBar';
 import { Seal } from './Seal';
 import { Tag } from './Tag';
 import { TextField } from './TextField';
+import { Toggle } from './Toggle';
 
 const inTheme = (ui: ReactElement, preference: 'claro' | 'oscuro' = 'claro', reduceMotion = false) =>
   render(
@@ -152,5 +154,38 @@ describe('Seal (RF-14, T058)', () => {
   it('la inclinación se limita a ±4°', async () => {
     await inTheme(<Seal place="胡同" status="upcoming" visual={0} tilt={30} />);
     expect((flatStyle(screen.getByTestId('seal').props.style).transform as Record<string, unknown>[])[1]).toEqual({ rotate: '4deg' });
+  });
+});
+
+describe('ChoiceGroup', () => {
+  const options = [
+    { value: 'claro', label: 'Claro' },
+    { value: 'oscuro', label: 'Oscuro' },
+  ] as const;
+
+  it('es un grupo de radios: la elegida se anuncia y se marca con texto', async () => {
+    const onChange = jest.fn();
+    await inTheme(<ChoiceGroup label="Tema" options={options} value="claro" onChange={onChange} />);
+    expect(screen.getByLabelText('Tema').props.accessibilityRole).toBe('radiogroup');
+    const chosen = screen.getByRole('radio', { name: 'Claro, elegido' });
+    expect(chosen.props.accessibilityState).toMatchObject({ checked: true });
+    expect(screen.getByText('✓ Claro')).toBeTruthy();
+    const other = screen.getByRole('radio', { name: 'Oscuro' });
+    expect(flatStyle(other.props.style)).toMatchObject({ minHeight: minTouchTarget, minWidth: minTouchTarget });
+    fireEvent.press(other);
+    expect(onChange).toHaveBeenCalledWith('oscuro');
+  });
+});
+
+describe('Toggle', () => {
+  it('es un interruptor con su estado en texto y cambia al tocar toda la fila', async () => {
+    const onChange = jest.fn();
+    await inTheme(<Toggle label="Sonidos" hint="Pincel, madera y acorde" value onChange={onChange} />);
+    const toggle = screen.getByRole('switch', { name: 'Sonidos' });
+    expect(toggle.props.accessibilityState).toMatchObject({ checked: true });
+    expect(screen.getByText('Sí')).toBeTruthy();
+    expect(flatStyle(toggle.props.style)).toMatchObject({ minHeight: minTouchTarget });
+    fireEvent.press(toggle);
+    expect(onChange).toHaveBeenCalledWith(false);
   });
 });

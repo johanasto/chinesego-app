@@ -1,5 +1,5 @@
 // Tema y "reducir movimiento" para toda la interfaz (RF-16, RF-11).
-// La preferencia se guardará en Settings con la US7; aquí solo se aplica.
+// La preferencia vive en Settings (US7); app-shell/Preferences la lee y la pasa aquí.
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { AccessibilityInfo, useColorScheme } from 'react-native';
 

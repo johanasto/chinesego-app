@@ -1,16 +1,18 @@
 import { Stack } from 'expo-router';
 
+import { PreferencesProvider } from '../app-shell/Preferences';
 import { ServicesProvider } from '../app-shell/Providers';
-import { ThemeProvider, useTheme } from '../modules/design-system';
+import { useTheme } from '../modules/design-system';
 
-// Navegación raíz: tema (RF-16) y servicios (raíz de composición, ADR 0006).
+// Navegación raíz: servicios (raíz de composición, ADR 0006) y, dentro, los ajustes del
+// estudiante, que aplican el tema y "reducir movimiento" al instante (RF-16, RF-11).
 export default function RootLayout() {
   return (
-    <ThemeProvider>
-      <ServicesProvider>
+    <ServicesProvider>
+      <PreferencesProvider>
         <ThemedStack />
-      </ServicesProvider>
-    </ThemeProvider>
+      </PreferencesProvider>
+    </ServicesProvider>
   );
 }
 

@@ -74,7 +74,7 @@ export default function TodayScreen() {
         Versión de prueba: contenido de la semilla, sin audio todavía.
       </AppText>
       <Button label="Mi progreso" variant="secondary" onPress={() => router.push('/progreso')} />
-      <Button label="Cambiar ritmo" variant="secondary" onPress={() => router.push('/ajustes')} />
+      <Button label="Ajustes" variant="secondary" onPress={() => router.push('/ajustes')} />
       <Button label="Prueba técnica (T003)" variant="secondary" onPress={() => router.push('/spike')} />
     </ScrollView>
   );
