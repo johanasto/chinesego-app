@@ -28,6 +28,7 @@ npm-debug.*
 /ios
 /android
 credentials.json
+credentials/
 test-results/
 playwright-report/
 coverage/
