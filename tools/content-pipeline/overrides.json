@@ -27,7 +27,14 @@
     "已经": "yi3 jing1",
     "一会儿": "yi2 hui4 er5",
     "师傅": "shi1 fu5",
-    "加个": "jia1 ge5"
+    "加个": "jia1 ge5",
+    "一只": "yi1 zhi1",
+    "两只": "liang3 zhi1",
+    "三只": "san1 zhi1",
+    "几只": "ji3 zhi1",
+    "这只": "zhe4 zhi1",
+    "那只": "na4 zhi1",
+    "有只": "you3 zhi1"
   },
   "habla": {
     "喂": "wei2",
@@ -35,6 +42,10 @@
     "这个": "zhei4 ge5",
     "哪个": "nei3 ge5",
     "一下": "yi2 xia5",
-    "就是嘛": "jiu4 shi5 ma5"
+    "就是嘛": "jiu4 shi5 ma5",
+    "好不好": "hao3 bu5 hao3",
+    "是不是": "shi4 bu5 shi4",
+    "去不去": "qu4 bu5 qu4",
+    "要不要": "yao4 bu5 yao4"
   }
 }
