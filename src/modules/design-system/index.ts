@@ -5,6 +5,7 @@ export { Card } from './components/Card';
 export { HanziWithPinyin, type Syllable } from './components/HanziWithPinyin';
 export { ProgressBar } from './components/ProgressBar';
 export { Tag } from './components/Tag';
+export { TextField } from './components/TextField';
 export { resolveTheme, type ThemePreference } from './theme/resolveTheme';
 export { ThemeProvider, useTheme, type Theme } from './theme/ThemeProvider';
 export * from './tokens';

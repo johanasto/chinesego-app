@@ -87,6 +87,13 @@ export const MIGRATIONS: readonly Migration[] = [
       CREATE INDEX review_log_session ON review_log (session_id);
     `,
   },
+  {
+    version: 3,
+    name: 'estudiante: fecha en que terminó la bienvenida (US4)',
+    sql: `
+      ALTER TABLE learner ADD COLUMN onboarded_at INTEGER;
+    `,
+  },
 ];
 
 export type MigrationError = { kind: 'migration_failed'; version: number; cause: string } | { kind: 'newer_database'; version: number };

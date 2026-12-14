@@ -38,7 +38,7 @@ interface SqlDatabase {
 }
 
 // learner-pace / progress
-interface LearnerRepository { get(): Promise<Learner | null>; save(l: Learner): Promise<void> }
+interface LearnerRepository { get(id: LearnerId): Promise<Learner | null>; save(l: Learner): Promise<void> }
 interface SettingsRepository { get(id: LearnerId): Promise<Settings>; save(id: LearnerId, s: Settings): Promise<void> }
 // T032: en vez de getForDate, la última sesión usada. Así se retoma tras medianoche una
 // sesión sin terminar (ventana de 3 h) sin buscar por fecha.
@@ -70,7 +70,9 @@ interface FeedbackPort {                              // consulta AudioPlayerPor
 
 // platform
 interface ReminderPort {
-  schedule(time: 'HH:MM', text: ReminderText): Promise<Result<void, ReminderError>>
+  // T047: programa avisos de fecha para los próximos 14 días (id con la fecha) en vez de
+  // `trigger DAILY`, para poder saltar solo el de hoy aunque la app se haya reiniciado.
+  schedule(time: 'HH:MM', text: ReminderText, opts?: { fromTomorrow?: boolean }): Promise<Result<void, ReminderError>>
   skipToday(): Promise<void>                          // RF-18.1
   cancel(): Promise<void>
   isSupported(): boolean                              // en web puede ser false → recordatorio dentro de la app

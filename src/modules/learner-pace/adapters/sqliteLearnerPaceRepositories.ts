@@ -3,7 +3,9 @@ import { asInstant, asLearnerId, asSessionId, type LocalDate } from '../../../sh
 import type { Activity } from '../domain/composeSession';
 import type { SessionStatus, StudySession } from '../domain/session';
 import { parseSettings } from '../domain/settings';
-import type { SessionRepository, SettingsRepository } from '../ports/repositories';
+import type { Learner } from '../domain/learner';
+import type { StudyPlan } from '../domain/onboarding';
+import type { LearnerRepository, SessionRepository, SettingsRepository } from '../ports/repositories';
 
 type SessionRow = {
   id: string;
@@ -68,6 +70,54 @@ export const createSqliteSettingsRepository = (db: SqlDatabase): SettingsReposit
     await db.run(
       'INSERT INTO settings (learner_id, json) VALUES (?, ?) ON CONFLICT (learner_id) DO UPDATE SET json = excluded.json;',
       [learnerId, JSON.stringify(parseSettings(settings))],
+    );
+  },
+});
+
+type LearnerRow = {
+  id: string;
+  created_at: number;
+  started_from_zero: number;
+  plan_json: string | null;
+  last_backup_at: number | null;
+  last_known_now: number;
+  onboarded_at: number | null;
+};
+
+const parsePlan = (json: string | null): StudyPlan | null => {
+  if (!json) return null;
+  try {
+    const raw = JSON.parse(json) as Partial<StudyPlan>;
+    return typeof raw.cue === 'string' && typeof raw.place === 'string' && typeof raw.time === 'string'
+      ? { cue: raw.cue, place: raw.place, time: raw.time }
+      : null;
+  } catch {
+    return null;
+  }
+};
+
+export const createSqliteLearnerRepository = (db: SqlDatabase): LearnerRepository => ({
+  get: async (id) => {
+    const r = await db.first<LearnerRow>('SELECT * FROM learner WHERE id = ?;', [id]);
+    if (!r) return null;
+    return {
+      id: asLearnerId(r.id),
+      createdAt: asInstant(r.created_at),
+      startedFromZero: r.started_from_zero === 1,
+      plan: parsePlan(r.plan_json),
+      lastBackupAt: r.last_backup_at === null ? null : asInstant(r.last_backup_at),
+      lastKnownNow: asInstant(r.last_known_now),
+      onboardedAt: r.onboarded_at === null ? null : asInstant(r.onboarded_at),
+    } satisfies Learner;
+  },
+  save: async (l) => {
+    await db.run(
+      `INSERT INTO learner (id, created_at, started_from_zero, plan_json, last_backup_at, last_known_now, onboarded_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?)
+       ON CONFLICT (id) DO UPDATE SET started_from_zero = excluded.started_from_zero, plan_json = excluded.plan_json,
+         last_backup_at = excluded.last_backup_at, last_known_now = excluded.last_known_now,
+         onboarded_at = excluded.onboarded_at;`,
+      [l.id, l.createdAt, l.startedFromZero ? 1 : 0, l.plan ? JSON.stringify(l.plan) : null, l.lastBackupAt, l.lastKnownNow, l.onboardedAt],
     );
   },
 });

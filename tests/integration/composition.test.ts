@@ -1,5 +1,6 @@
 import { composeServices, loadBundledContent, type Infrastructure } from '../../src/app-shell/composition';
 import { createFakeAudioPlayer } from '../../src/modules/speech/adapters/fakeAudioPlayer';
+import { createFakeReminders } from '../../src/modules/platform/adapters/reminders/fakeReminders';
 import { createFixedClock } from '../../src/modules/platform/adapters/fixedClock';
 import { createSequentialIds } from '../../src/modules/platform/adapters/sequentialIds';
 import { migrate } from '../../src/modules/platform/adapters/sqlite/migrations';
@@ -8,13 +9,16 @@ import { createSqlJsDatabase } from '../support/sqlJsDatabase';
 jest.mock('expo-sqlite', () => ({}));
 jest.mock('expo-crypto', () => ({ randomUUID: () => 'x' }));
 jest.mock('expo-audio', () => ({}));
+jest.mock('expo-notifications', () => ({ setNotificationHandler: jest.fn() }));
 
 const infra = async (): Promise<Infrastructure> => {
   const db = await createSqlJsDatabase();
   await migrate(db);
+  const clock = createFixedClock(1_000);
   return {
     db,
-    clock: createFixedClock(1_000),
+    clock,
+    reminders: createFakeReminders(clock).reminders,
     ids: createSequentialIds('learner'),
     content: loadBundledContent(),
     audio: createFakeAudioPlayer().player,

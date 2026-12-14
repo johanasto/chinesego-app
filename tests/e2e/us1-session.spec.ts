@@ -2,6 +2,8 @@
 import { AxeBuilder } from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 
+import { skipWelcome } from './support';
+
 const seriousViolations = async (page: Page) =>
   (await new AxeBuilder({ page }).analyze()).violations.filter((v) => v.impact === 'serious' || v.impact === 'critical');
 
@@ -22,14 +24,14 @@ const answerOne = async (page: Page) => {
     await page.getByRole('radiogroup').getByRole('button').first().click();
     await page.getByRole('button', { name: 'Continuar' }).click();
   }
+  // 10 s: con todas las pruebas en paralelo, el último paso (ir a "fin") a veces tarda más de 5 s.
   await expect
-    .poll(async () => (page.url().endsWith('/sesion/fin') ? Infinity : (await progress(page)).current))
+    .poll(async () => (page.url().endsWith('/sesion/fin') ? Infinity : (await progress(page)).current), { timeout: 10_000 })
     .toBeGreaterThan(before);
 };
 
 test('sesión completa sin conexión, con guardar y salir a mitad y retomar', async ({ page, context }) => {
-  await page.goto('/');
-  await expect(page.getByRole('button', { name: 'Empezar sesión' })).toBeVisible();
+  await skipWelcome(page);
 
   // A partir de aquí, sin red (RNF-05): el núcleo del estudio no la necesita.
   await context.setOffline(true);

@@ -3,8 +3,10 @@
 import { AxeBuilder } from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
+import { skipWelcome } from './support';
+
 test('cambiar a Relajado recalcula la fecha y la sesión de hoy', async ({ page }) => {
-  await page.goto('/');
+  await skipWelcome(page);
   await expect(page.getByText('0 repasos · 10 nuevos · 4 para decir en voz alta')).toBeVisible();
 
   await page.getByRole('button', { name: 'Cambiar ritmo' }).click();

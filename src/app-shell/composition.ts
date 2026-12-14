@@ -5,23 +5,28 @@ import type { ContentRepository } from '../modules/curriculum';
 import { loadJsonContentRepository, type ContentPackData } from '../modules/curriculum/adapters/jsonContentRepository';
 import {
   createItemQuery,
+  createOnboardingService,
   createPaceService,
   createStudyService,
+  skipReminderOnCompletion,
   type ItemQuery,
+  type OnboardingService,
   type PaceService,
   type StudyEvents,
   type StudyService,
 } from '../modules/learner-pace';
 import {
+  createSqliteLearnerRepository,
   createSqliteSessionRepository,
   createSqliteSettingsRepository,
 } from '../modules/learner-pace/adapters/sqliteLearnerPaceRepositories';
 import { createLocalAuth, everythingIncluded, noSync } from '../modules/platform/adapters/localAccount';
+import { createReminders } from '../modules/platform/adapters/reminders/reminders';
 import { randomIds } from '../modules/platform/adapters/randomIds';
 import { openExpoSqliteDatabase } from '../modules/platform/adapters/sqlite/expoSqliteDatabase';
 import { migrate } from '../modules/platform/adapters/sqlite/migrations';
 import { systemClock } from '../modules/platform/adapters/systemClock';
-import type { AuthPort, ClockPort, EntitlementsPort, IdPort, SqlDatabase, SyncPort } from '../modules/platform';
+import type { AuthPort, ClockPort, EntitlementsPort, IdPort, ReminderPort, SqlDatabase, SyncPort } from '../modules/platform';
 import { createSqliteReviewCardRepository } from '../modules/review/adapters/sqliteReviewCardRepository';
 import type { AudioPlayerPort } from '../modules/speech';
 import { createExpoAudioPlayer } from '../modules/speech/adapters/expoAudioPlayer';
@@ -40,9 +45,11 @@ export type AppServices = {
   readonly study: StudyService;
   readonly items: ItemQuery;
   readonly pace: PaceService;
+  readonly reminders: ReminderPort;
+  readonly onboarding: OnboardingService;
 };
 
-export type Infrastructure = Pick<AppServices, 'clock' | 'ids' | 'db' | 'content' | 'audio'>;
+export type Infrastructure = Pick<AppServices, 'clock' | 'ids' | 'db' | 'content' | 'audio' | 'reminders'>;
 
 /** Arma los servicios a partir de la infraestructura (real o de prueba). */
 export const composeServices = (infra: Infrastructure): AppServices => {
@@ -58,18 +65,33 @@ export const composeServices = (infra: Infrastructure): AppServices => {
   const events = createEventBus<StudyEvents>();
   const cards = createSqliteReviewCardRepository(infra.db);
   const settings = createSqliteSettingsRepository(infra.db);
-  const study = createStudyService({
+  const sessions = createSqliteSessionRepository(infra.db);
+  const study = createStudyService({ clock: infra.clock, ids: infra.ids, content: infra.content, cards, sessions, settings, events });
+  const items = createItemQuery({ content: infra.content, cards, settings });
+  const pace = createPaceService({ clock: infra.clock, content: infra.content, cards, settings, study });
+  const onboarding = createOnboardingService({
     clock: infra.clock,
     ids: infra.ids,
     content: infra.content,
     cards,
-    sessions: createSqliteSessionRepository(infra.db),
+    learners: createSqliteLearnerRepository(infra.db),
+    sessions,
     settings,
-    events,
+    reminders: infra.reminders,
+    study,
   });
-  const items = createItemQuery({ content: infra.content, cards, settings });
-  const pace = createPaceService({ clock: infra.clock, content: infra.content, cards, settings, study });
-  return { ...infra, auth: createLocalAuth(currentLearner), sync: noSync, entitlements: everythingIncluded, events, study, items, pace };
+  skipReminderOnCompletion(events, infra.reminders);
+  return {
+    ...infra,
+    auth: createLocalAuth(currentLearner),
+    sync: noSync,
+    entitlements: everythingIncluded,
+    events,
+    study,
+    items,
+    pace,
+    onboarding,
+  };
 };
 
 /**
@@ -88,7 +110,7 @@ export const createProductionServices = async (): Promise<AppServices> => {
   await migrate(db);
   // Aún no hay archivos de audio empaquetados: el reproductor responde "missing_audio".
   const audio = createExpoAudioPlayer(() => null);
-  return composeServices({ db, clock: systemClock, ids: randomIds, content: loadBundledContent(), audio });
+  return composeServices({ db, clock: systemClock, ids: randomIds, content: loadBundledContent(), audio, reminders: createReminders(systemClock) });
 };
 
 // El estudiante local se crea la primera vez (data-model.md §2, Learner).

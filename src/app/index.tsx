@@ -1,13 +1,16 @@
 // Pantalla "Hoy" (contracts/pantallas.md, US1): estado del día y botón para empezar o continuar.
 import { useFocusEffect, useRouter } from 'expo-router';
-import { useCallback, useState } from 'react';
+import { useCallback, useRef, useState } from 'react';
 import { ScrollView, View } from 'react-native';
 
 import { useServices } from '../app-shell/Providers';
 import { AppText, Button, Card, ProgressBar, spacing } from '../modules/design-system';
-import type { StudySession } from '../modules/learner-pace';
+import type { StudyPlan, StudySession } from '../modules/learner-pace';
 
-type State = { kind: 'loading' } | { kind: 'error'; message: string } | { kind: 'ready'; session: StudySession; tomorrow: number };
+type State =
+  | { kind: 'loading' }
+  | { kind: 'error'; message: string }
+  | { kind: 'ready'; session: StudySession; tomorrow: number; plan: StudyPlan | null };
 
 const minutes = (session: StudySession) => {
   const seconds = session.activities.reduce((t, a) => t + (a.kind === 'review' ? 20 : a.kind === 'new' ? 60 : 45), 0);
@@ -16,7 +19,8 @@ const minutes = (session: StudySession) => {
 
 export default function TodayScreen() {
   const router = useRouter();
-  const { auth, study } = useServices();
+  const { auth, study, onboarding } = useServices();
+  const reminderRefreshed = useRef(false);
   const [state, setState] = useState<State>({ kind: 'loading' });
 
   useFocusEffect(
@@ -25,9 +29,18 @@ export default function TodayScreen() {
       (async () => {
         try {
           const learner = await auth.currentLearner();
+          if (await onboarding.needsWelcome(learner)) {
+            if (active) router.replace('/bienvenida');
+            return;
+          }
+          if (!reminderRefreshed.current) {
+            reminderRefreshed.current = true;
+            await onboarding.refreshReminder(learner); // renueva los avisos de los próximos días
+          }
           const session = await study.today(learner);
           const tomorrow = session.status === 'completed' ? await study.dueTomorrow(learner) : 0;
-          if (active) setState({ kind: 'ready', session, tomorrow });
+          const plan = await onboarding.studyPlan(learner);
+          if (active) setState({ kind: 'ready', session, tomorrow, plan });
         } catch (error) {
           if (active) setState({ kind: 'error', message: String(error) });
         }
@@ -35,7 +48,7 @@ export default function TodayScreen() {
       return () => {
         active = false;
       };
-    }, [auth, study]),
+    }, [auth, study, onboarding, router]),
   );
 
   return (
@@ -50,6 +63,11 @@ export default function TodayScreen() {
         <AppText accessibilityRole="alert">No se pudo preparar la sesión. Tu progreso no se ha tocado. Detalle: {state.message}</AppText>
       ) : null}
 
+      {state.kind === 'ready' && state.plan && state.session.status !== 'completed' ? (
+        <AppText color="textSecondary">
+          Tu plan: después de {state.plan.cue}, en {state.plan.place}, a las {state.plan.time}.
+        </AppText>
+      ) : null}
       {state.kind === 'ready' ? <TodayCard session={state.session} tomorrow={state.tomorrow} onStart={() => router.push('/sesion')} /> : null}
 
       <AppText color="textSecondary" variant="caption">

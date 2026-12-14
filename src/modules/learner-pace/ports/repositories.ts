@@ -1,4 +1,5 @@
 import type { LearnerId, SessionId } from '../../../shared';
+import type { Learner } from '../domain/learner';
 import type { StudySession } from '../domain/session';
 import type { Settings } from '../domain/settings';
 
@@ -14,4 +15,9 @@ export interface SettingsRepository {
   /** Siempre devuelve ajustes válidos: lo que falte o esté dañado vuelve al valor por defecto. */
   get(learnerId: LearnerId): Promise<Settings>;
   save(learnerId: LearnerId, settings: Settings): Promise<void>;
+}
+
+export interface LearnerRepository {
+  get(id: LearnerId): Promise<Learner | null>;
+  save(learner: Learner): Promise<void>;
 }

@@ -8,7 +8,7 @@ describe('migraciones', () => {
   it('una base vacía llega a la última versión con todas las tablas del modelo', async () => {
     const db = await createSqlJsDatabase();
     const result = await migrate(db);
-    expect(result).toEqual({ from: 0, to: 2 });
+    expect(result).toEqual({ from: 0, to: 3 });
     expect(await tableNames(db)).toEqual([
       'learner',
       'review_card',
@@ -23,16 +23,16 @@ describe('migraciones', () => {
   it('es idempotente: aplicar dos veces no cambia nada', async () => {
     const db = await createSqlJsDatabase();
     await migrate(db);
-    expect(await migrate(db)).toEqual({ from: 2, to: 2 });
+    expect(await migrate(db)).toEqual({ from: 3, to: 3 });
   });
 
   it('una migración que falla se deshace entera y no sube la versión', async () => {
     const db = await createSqlJsDatabase();
     await migrate(db);
-    const broken = [...MIGRATIONS, { version: 3, name: 'rota', sql: 'CREATE TABLE extra (id TEXT); INSERT INTO no_existe VALUES (1);' }];
+    const broken = [...MIGRATIONS, { version: 4, name: 'rota', sql: 'CREATE TABLE extra (id TEXT); INSERT INTO no_existe VALUES (1);' }];
     await expect(migrate(db, broken)).rejects.toThrow();
     expect(await tableNames(db)).not.toContain('extra');
-    expect((await db.first<{ user_version: number }>('PRAGMA user_version;'))?.user_version).toBe(2);
+    expect((await db.first<{ user_version: number }>('PRAGMA user_version;'))?.user_version).toBe(3);
   });
 
   it('rechaza una base de datos más nueva que la app', async () => {

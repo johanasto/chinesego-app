@@ -2,6 +2,8 @@
 import { AxeBuilder } from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 
+import { skipWelcome } from './support';
+
 const serious = async (page: Page) =>
   (await new AxeBuilder({ page }).analyze()).violations.filter((v) => v.impact === 'serious' || v.impact === 'critical');
 
@@ -23,7 +25,7 @@ test('ficha de un ítem neutro: sin etiqueta coloquial y con su estado', async (
 });
 
 test('desde la sesión se abre la ficha y se vuelve al mismo punto', async ({ page }) => {
-  await page.goto('/');
+  await skipWelcome(page);
   await page.getByRole('button', { name: 'Empezar sesión' }).click();
   await page.getByRole('radiogroup').getByRole('button').first().click();
   await page.getByRole('button', { name: 'Ver ficha completa' }).click();

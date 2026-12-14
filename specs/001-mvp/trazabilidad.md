@@ -17,9 +17,9 @@ Une cada requisito con su tarea de implementación, su prueba y su nivel de prue
 | RF-03.2 Aviso `revisado-ia` | T039, T074 | T021, T041 | Estática (validador) + componente | 🟨 componente ✅, falta T074 |
 | RF-03.3 Fuente, licencia y créditos | T062 | T021, T079 | Estática + sistema | ⬜ |
 | RF-02 Ritmo y fecha estimada | T043, T044 | T042, pace.test (integración), us3-pace.spec | Componente / particiones + valores límite + sistema | ✅ |
-| RF-01 ¿Empiezas de cero? + prueba de 30 | T046, T048 | T045 | Componente / límites 0 y 30 | ⬜ |
-| RF-18 Plan si-entonces + recordatorio | T047, T048 | T045 | Componente / tabla de decisión | ⬜ |
-| RF-18.1 Sin recordatorio si ya estudió | T049 | T045 | Componente / tabla de decisión | ⬜ |
+| RF-01 ¿Empiezas de cero? + prueba de 30 | T046, T048 | T045, onboarding.test, us4-welcome.spec | Componente / límites 0 y 30 + integración + sistema | ✅ |
+| RF-18 Plan si-entonces + recordatorio | T047, T048 | T045, reminders.contract, us4-welcome.spec | Componente / tabla de decisión + contrato + sistema | 🟨 falta ver el aviso real en Android |
+| RF-18.1 Sin recordatorio si ya estudió | T049 | T045, onboarding.test | Componente / tabla de decisión + integración | ✅ |
 | RF-07a Grabarse y comparar | T051, T052 | T050 | Componente / transición de estados | ⬜ |
 | RF-07a.1 Descartar la grabación | T052 | T050 | Componente | ⬜ |
 | RF-07a.2 Sin micrófono → autoevaluación | T052 | T050 | Componente | ⬜ |

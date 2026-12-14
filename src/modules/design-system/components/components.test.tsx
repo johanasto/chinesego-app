@@ -8,6 +8,7 @@ import { Button } from './Button';
 import { HanziWithPinyin } from './HanziWithPinyin';
 import { ProgressBar } from './ProgressBar';
 import { Tag } from './Tag';
+import { TextField } from './TextField';
 
 const inTheme = (ui: ReactElement, preference: 'claro' | 'oscuro' = 'claro') =>
   render(
@@ -93,5 +94,23 @@ describe('HanziWithPinyin', () => {
     await inTheme(<HanziWithPinyin syllables={nihao} showPinyin={false} />);
     expect(screen.queryByText('nǐ')).toBeNull();
     expect(screen.getByLabelText('你好')).toBeTruthy();
+  });
+});
+
+describe('TextField', () => {
+  it('tiene etiqueta leída, mide al menos 48 dp y avisa del error con texto', async () => {
+    const onChange = jest.fn();
+    await inTheme(<TextField label="Después de…" value="" onChangeText={onChange} error="Escribe un momento del día." />, 'oscuro');
+    const input = screen.getByLabelText('Después de…');
+    expect(flatStyle(input.props.style)).toMatchObject({ minHeight: minTouchTarget });
+    expect(input.props.maxFontSizeMultiplier).toBe(MAX_FONT_SCALE);
+    expect(screen.getByText('⚠ Escribe un momento del día.')).toBeTruthy();
+    await fireEvent.changeText(input, 'almorzar');
+    expect(onChange).toHaveBeenCalledWith('almorzar');
+  });
+
+  it('sin error no muestra aviso', async () => {
+    await inTheme(<TextField label="Hora" value="14:00" onChangeText={jest.fn()} />);
+    expect(screen.queryByText(/⚠/)).toBeNull();
   });
 });

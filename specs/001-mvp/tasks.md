@@ -116,11 +116,11 @@ anotada en la bitácora.
 **Prueba independiente:** instalación limpia → bienvenida en 3 pasos → plan y recordatorio
 (quickstart §2.5).
 
-- [ ] T045 [P] [US4] Pruebas de la prueba de nivel de 30 ítems (los aciertos se marcan como vistos; 0 y 30 aciertos) y del recordatorio (tabla de decisión: permiso, plataforma, sesión ya completa → RF-18.1), en `src/modules/learner-pace/domain/onboarding.test.ts`
-- [ ] T046 [US4] Entidad `Learner` (data-model.md §2: Learner.startedFromZero, Learner.plan, Learner.lastKnownNow) con `LearnerRepository` en SQLite, en `src/modules/learner-pace/`
-- [ ] T047 [US4] `ReminderPort`: en Android, expo-notifications con canal creado antes del permiso, `trigger DAILY` y `skipToday`; en web, `isSupported() = false` y aviso dentro de la app; en `src/modules/platform/adapters/reminders/` y `reminders.web.ts` (research R4)
-- [ ] T048 [US4] Pantalla de bienvenida `app/bienvenida.tsx`: ¿de cero? → prueba de 30 (opcional) → plan "después de ___, en ___" + hora → ritmo; textos sin culpa
-- [ ] T049 [US4] Al completar una sesión, cancelar el recordatorio de hoy (escucha el evento `SessionCompleted`) en `src/modules/learner-pace/application/skipReminderOnCompletion.ts` (RF-18.1)
+- [x] T045 [P] [US4] Pruebas de la prueba de nivel de 30 ítems (los aciertos se marcan como vistos; 0 y 30 aciertos) y del recordatorio (tabla de decisión: permiso, plataforma, sesión ya completa → RF-18.1), en `src/modules/learner-pace/domain/onboarding.test.ts`
+- [x] T046 [US4] Entidad `Learner` (data-model.md §2: Learner.startedFromZero, Learner.plan, Learner.lastKnownNow) con `LearnerRepository` en SQLite, en `src/modules/learner-pace/`
+- [x] T047 [US4] `ReminderPort`: en Android, expo-notifications con canal creado antes del permiso, `trigger DAILY` y `skipToday`; en web, `isSupported() = false` y aviso dentro de la app; en `src/modules/platform/adapters/reminders/` y `reminders.web.ts` (research R4)
+- [x] T048 [US4] Pantalla de bienvenida `src/app/bienvenida.tsx` (pasos en `learner-pace/ui/welcome/`; prueba de sistema en `tests/e2e/us4-welcome.spec.ts`): ¿de cero? → prueba de 30 (opcional) → plan "después de ___, en ___" + hora → ritmo; textos sin culpa
+- [x] T049 [US4] Al completar una sesión, cancelar el recordatorio de hoy (escucha el evento `SessionCompleted`) en `src/modules/learner-pace/application/skipReminderOnCompletion.ts` (RF-18.1)
 
 ---
 

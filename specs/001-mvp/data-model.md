@@ -79,6 +79,7 @@ Tipos base:
 | plan | `{ cue: string, place: string, time: "HH:MM" }` \| null | RF-18 |
 | lastBackupAt | Instant \| null | RF-20 |
 | lastKnownNow | Instant | Protección ante un reloj atrasado (caso límite) |
+| onboardedAt | Instant \| null | Fin de la bienvenida; null = mostrarla (migración 3, T046) |
 
 ### Settings
 | Campo | Tipo | Por defecto | Validación |
