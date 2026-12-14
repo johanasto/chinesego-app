@@ -172,3 +172,29 @@ def test_interleave_spreads_colloquial_items_and_keeps_order():
 
 def test_interleave_without_colloquial_items_changes_nothing():
     assert b.interleave(["a", "b"], lambda i: False) == ["a", "b"]
+
+
+# --- Revisión T074 ---
+@pytest.mark.parametrize("raw, clean", [("你好吗?", "你好吗？"), ("我能问几个问题吗 ?", "我能问几个问题吗？"),
+                                         ("我没有钱,也没有朋友。", "我没有钱，也没有朋友。"), ("太多了!", "太多了！"),
+                                         ("我想学汉语.", "我想学汉语。")])
+def test_chinese_punctuation_is_full_width(raw, clean):
+    assert b.normalize_chinese(raw) == clean
+
+
+def test_parse_tatoeba_fixes():
+    text = "# id | español\n382996|¿Qué calle es esta?\n"
+    assert b.parse_tatoeba_fixes(text) == {382996: "¿Qué calle es esta?"}
+
+
+def test_parse_state_only_accepts_review_states():
+    assert b.parse_state("revisado-ia\n") == "revisado-ia"
+    with pytest.raises(ValueError):
+        b.parse_state("verificado-nativo")
+
+
+def test_glossary_reads_optional_doubt():
+    glossary = b.parse_glossary("1|amar|amor|uso\n2|ocho|ocho|uso|coloquial|norte|¿Seguro?\n")
+    assert "duda" not in glossary[1]
+    assert glossary[2] == {"es": "ocho", "literal": "ocho", "uso": "uso", "registro": "coloquial", "region": "norte",
+                           "duda": "¿Seguro?"}

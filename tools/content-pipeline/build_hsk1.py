@@ -39,7 +39,7 @@ LATIN_OR_DIGIT = re.compile(r"[A-Za-z0-9０-９Ａ-Ｚａ-ｚ]")
 MAX_EXAMPLE_CHARS = 14
 EASY_LEVEL = 2  # un ejemplo de nivel > 2 lleva una duda para el revisor
 
-PROPER_NOUNS = {"北京": "Běijīng", "王": "Wáng", "李明": "Lǐ Míng", "王小明": "Wáng Xiǎomíng"}
+PROPER_NOUNS = {"北京": "Běijīng", "王": "Wáng", "李明": "Lǐ Míng", "王小明": "Wáng Xiǎomíng", "小雨": "Xiǎoyǔ"}
 PUNCTUATION = {"，": ",", "、": ",", "：": ",", "；": ",", "。": ".", "！": "!", "？": "?", "……": "…", "——": "-",
                ",": ",", ".": ".", "!": "!", "?": "?", "…": "…"}
 SENTENCE_END = {".", "!", "?"}
@@ -414,11 +414,35 @@ def parse_glossary(text: str) -> dict[int, dict]:
         registro = fields[4] if len(fields) > 4 and fields[4] else "neutro"
         region = fields[5] if len(fields) > 5 and fields[5] else "general"
         glossary[number] = {"es": es, "literal": literal, "uso": uso, "registro": registro, "region": region}
+        if len(fields) > 6 and fields[6]:
+            glossary[number]["duda"] = fields[6]  # duda para el revisor nativo (no se muestra en la app)
     return glossary
 
 
 def parse_own_examples(text: str) -> dict[int, tuple[str, str]]:
     return {int(n): (hanzi, es) for n, hanzi, es in (line.split("|") for line in _lines(text))}
+
+
+FULL_WIDTH = {"?": "？", "!": "！", ",": "，", ".": "。"}
+STATES = {"borrador-ia", "revisado-ia"}  # verificado-nativo nunca lo pone el pipeline (CLAUDE.md)
+
+
+def normalize_chinese(text: str) -> str:
+    """Puntuación china de ancho completo y sin espacios sueltos (algunas frases de Tatoeba traen ? o ,)."""
+    text = re.sub(r"\s+(?=[?!,.？！，。])", "", text.strip())
+    return "".join(FULL_WIDTH.get(c, c) for c in text)
+
+
+def parse_tatoeba_fixes(text: str) -> dict[int, str]:
+    """Traducciones de Tatoeba adaptadas en la revisión (drafts/tatoeba-ajustes.txt): id | español."""
+    return {int(n): es for n, es in (line.split("|", 1) for line in _lines(text))}
+
+
+def parse_state(text: str) -> str:
+    state = text.strip()
+    if state not in STATES:
+        raise ValueError(f"estado no permitido para el pipeline: {state!r}")
+    return state
 
 
 def parse_rejected(text: str) -> set[int]:
@@ -471,8 +495,10 @@ def add_doubt(item: dict, text: str) -> None:
 
 def build(words: list[HskWord], lexicon: Lexicon, glossary: dict[int, dict], chunks: list[tuple[dict, tuple[str, str]]],
           own_examples: dict[int, tuple[str, str]], units: list[UnitDraft], pairs: list[Pair], trad_only: set[str],
-          overrides: dict | None = None) -> tuple[list[dict], list[dict], Report]:
+          overrides: dict | None = None, tatoeba_fixes: dict[int, str] | None = None,
+          state: str = "borrador-ia") -> tuple[list[dict], list[dict], Report]:
     overrides = overrides if overrides is not None else pg.load_overrides()
+    tatoeba_fixes = tatoeba_fixes or {}
     report = Report()
     by_id: dict[str, dict] = {}
     used: set[int] = set()
@@ -491,7 +517,9 @@ def build(words: list[HskWord], lexicon: Lexicon, glossary: dict[int, dict], chu
         item = {"id": item_id, "tipo": "palabra", "hanzi": word.word, "pinyin": pinyin, "pinyin_habla": spoken,
                 "es": entry["es"], "literal": entry["literal"], "nivel": 1, "registro": entry["registro"],
                 "region": entry["region"], "vigencia": "estable", "uso": entry["uso"], "libro": "",
-                "estado": "borrador-ia", "fuente": WORD_SOURCE, "licencia": DRAFT_LICENSE}
+                "estado": state, "fuente": WORD_SOURCE, "licencia": DRAFT_LICENSE}
+        if entry.get("duda"):
+            item["duda"] = entry["duda"]
         # un ejemplo propio manda: cubre las palabras sin frase en Tatoeba y las que tenían una frase mala
         pair = None if word.number in own_examples else pick_example(word.word, pairs, lexicon, trad_only, used)
         if word.number in own_examples:
@@ -499,7 +527,12 @@ def build(words: list[HskWord], lexicon: Lexicon, glossary: dict[int, dict], chu
             report.stats["ejemplos propios"] += 1
         elif pair:
             used.add(pair.cmn_id)
-            example = make_example(pair.cmn, pair.spa, f"Tatoeba #{pair.cmn_id} (es #{pair.spa_id})", TATOEBA_LICENSE, lexicon)
+            source = f"Tatoeba #{pair.cmn_id} (es #{pair.spa_id})"
+            spanish = pair.spa
+            if pair.cmn_id in tatoeba_fixes:  # traducción adaptada en la revisión (CC BY lo permite con atribución)
+                spanish, source = tatoeba_fixes[pair.cmn_id], f"{source}, traducción adaptada"
+                report.stats["traducciones de Tatoeba adaptadas"] += 1
+            example = make_example(normalize_chinese(pair.cmn), spanish, source, TATOEBA_LICENSE, lexicon)
             report.stats["ejemplos de Tatoeba"] += 1
         else:
             report.errors.append(f"{item_id} {word.word}: sin ejemplo")
@@ -518,7 +551,7 @@ def build(words: list[HskWord], lexicon: Lexicon, glossary: dict[int, dict], chu
         if "pinyin" not in item:
             item["pinyin"], item["pinyin_habla"] = sentence_pinyin(item["hanzi"], lexicon, sentence=False, overrides=overrides)
         item.setdefault("libro", "")
-        item["estado"] = "borrador-ia"
+        item["estado"] = state
         item["licencia"] = DRAFT_LICENSE
         item["ejemplos"] = [make_example(example_hanzi, example_es, DRAFT_SOURCE, DRAFT_LICENSE, lexicon)]
         report.stats["ejemplos propios"] += 1
@@ -572,11 +605,13 @@ def licenses_md(items: list[dict]) -> str:
               "- **Temario HSK 2025**: lista de palabras, pinyin y niveles de ofou/hsk (licencia MIT), "
               "a partir del 《HSK考试大纲》 (2025).",
               "- **Tatoeba** (https://tatoeba.org): frases de ejemplo en chino y su traducción al español, "
-              "CC BY 2.0 FR. El número de cada frase va en el campo `fuente` del ejemplo.",
+              "CC BY 2.0 FR. El número de cada frase va en el campo `fuente` del ejemplo. Si dice «traducción "
+              "adaptada», el español se cambió en la revisión (por ejemplo, a español de Latinoamérica); el chino "
+              "solo se normaliza a puntuación de ancho completo.",
               "- **CC-CEDICT** (MDBG, CC BY-SA 4.0): solo se usa para descartar caracteres tradicionales; "
               "no se copia ningún texto suyo.",
               "- **Borrador IA**: traducciones, notas de uso, chunks y ejemplos propios, CC BY-SA 4.0. "
-              "Estado `borrador-ia`: pendientes de revisión (T074).",
+              f"Estado de los ítems: `{items[0]['estado'] if items else 'borrador-ia'}` (ver REVISION.md).",
               ""]
     return "\n".join(lines)
 
@@ -597,6 +632,8 @@ def main(argv: list[str] | None = None) -> int:
         parse_own_examples((DRAFTS / "hsk1-ejemplos-propios.txt").read_text(encoding="utf-8")),
         parse_units((DRAFTS / "hsk1-unidades.txt").read_text(encoding="utf-8")),
         pairs, trad_only,
+        tatoeba_fixes=parse_tatoeba_fixes((DRAFTS / "tatoeba-ajustes.txt").read_text(encoding="utf-8")),
+        state=parse_state((DRAFTS / "hsk1-estado.txt").read_text(encoding="utf-8")),
     )
     for error in report.errors:
         print(f"ERROR {error}")
