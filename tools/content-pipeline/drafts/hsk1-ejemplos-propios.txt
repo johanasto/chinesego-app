@@ -32,3 +32,6 @@
 55|现在三点十分。|Son las tres y diez.
 104|我家有五口人。|En mi familia somos cinco.
 172|五月一日我们不上班。|El uno de mayo no trabajamos.
+18|我喜欢唱歌。|Me gusta cantar.
+214|孩子们在外边玩。|Los niños juegan afuera.
+234|我家很小。|Mi casa es pequeña.

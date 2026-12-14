@@ -13,7 +13,7 @@
   "vigencia": "estable",
   "uso": "El trato normal. 您 es la forma respetuosa.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -40,9 +40,9 @@
   "registro": "neutro",
   "region": "general",
   "vigencia": "estable",
-  "uso": "你好 «hola». 好的 «vale». Delante de un adjetivo es «muy»: 好大.",
+  "uso": "你好 «hola». 好的 «de acuerdo». Delante de un adjetivo es «muy»: 好大.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -71,7 +71,7 @@
   "vigencia": "estable",
   "uso": "Saludo neutro. Entre amigos muchas veces se saluda sin él: 嗨, 早.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -79,8 +79,8 @@
     "hanzi": "你好。您想要什么吃的吗？",
     "pinyin": "Nǐ hǎo. Nín xiǎng yào shénme chī de ma?",
     "pinyin_habla": "Ní hǎo. Nín xiǎng yào shénme chī de ma?",
-    "es": "Hola, ¿quieren comer algo?",
-    "fuente": "Tatoeba #487691 (es #2349219)",
+    "es": "Hola, ¿quiere comer algo?",
+    "fuente": "Tatoeba #487691 (es #2349219), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -104,7 +104,7 @@
   "nivel": 1,
   "pinyin": "bài bài",
   "pinyin_habla": "bài bài",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -132,7 +132,7 @@
   "vigencia": "estable",
   "uso": "我是… «soy…».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -161,7 +161,7 @@
   "vigencia": "estable",
   "uso": "Une dos sustantivos: 我是学生. No se usa con adjetivos (我很高兴, sin 是).",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -190,7 +190,7 @@
   "vigencia": "estable",
   "uso": "Niega el presente y el futuro: 我不去. Para el pasado se usa 没. Cambia a bú antes de cuarto tono.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -219,9 +219,10 @@
   "vigencia": "estable",
   "uso": "Respuesta: 不客气 o, entre amigos, 没事儿.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
+  "duda": "Revisión T074: ¿es natural responder 没事儿 a 谢谢 o solo a 对不起? Confirmar con nativo.",
   "ejemplos": [
    {
     "hanzi": "谢谢那天晚上请我吃了饭。",
@@ -248,9 +249,10 @@
   "vigencia": "estable",
   "uso": "La respuesta normal a 谢谢. Entre amigos también se oye 没事儿.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
+  "duda": "Revisión T074: ¿es natural 没事儿 como respuesta a 谢谢 entre amigos? Confirmar con nativo.",
   "ejemplos": [
    {
     "hanzi": "谢谢你！——不客气。",
@@ -276,7 +278,7 @@
   "funcion": "muletilla",
   "uso": "Mostrar que sigues la conversación. Se dice rápido y bajando el tono.",
   "libro": "对",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "semilla del autor",
   "tipo": "chunk",
   "nivel": 1,
@@ -307,7 +309,7 @@
   "vigencia": "estable",
   "uso": "Despedida neutra. Entre amigos: 拜拜 o 回头见.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -338,7 +340,7 @@
   "nivel": 1,
   "pinyin": "wǒ yě shì",
   "pinyin_habla": "wó yě shì",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -366,7 +368,7 @@
   "vigencia": "estable",
   "uso": "Se pronuncia igual que 她 y 它: tā.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -395,7 +397,7 @@
   "vigencia": "estable",
   "uso": "Solo se distingue de 他 por escrito.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -416,7 +418,7 @@
   "hanzi": "你们",
   "pinyin": "nǐmen",
   "pinyin_habla": "nǐmen",
-  "es": "ustedes; vosotros",
+  "es": "ustedes",
   "literal": "tú + plural",
   "nivel": 1,
   "registro": "neutro",
@@ -424,7 +426,7 @@
   "vigencia": "estable",
   "uso": "你们好 «hola a todos».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -432,8 +434,8 @@
     "hanzi": "你们有没有问题？",
     "pinyin": "Nǐmen yǒu méiyǒu wèntí?",
     "pinyin_habla": "Nǐmen yǒu méiyǒu wèntí?",
-    "es": "¿Tenéis alguna pregunta?",
-    "fuente": "Tatoeba #1953326 (es #1970677)",
+    "es": "¿Tienen alguna pregunta?",
+    "fuente": "Tatoeba #1953326 (es #1970677), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -455,7 +457,7 @@
   "nivel": 1,
   "pinyin": "shì ma",
   "pinyin_habla": "shì ma",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -481,9 +483,9 @@
   "registro": "neutro",
   "region": "general",
   "vigencia": "estable",
-  "uso": "Al hablar con quien escucha, también 咱们 (incluye al oyente, más del norte).",
+  "uso": "Para incluir al que escucha también se usa 咱们 (más del norte).",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -491,8 +493,8 @@
     "hanzi": "我们什么都没看见。",
     "pinyin": "Wǒmen shénme dōu méi kànjiàn.",
     "pinyin_habla": "Wǒmen shénme dōu méi kànjiàn.",
-    "es": "No hemos visto nada.",
-    "fuente": "Tatoeba #10648755 (es #3236365)",
+    "es": "No vimos nada.",
+    "fuente": "Tatoeba #10648755 (es #3236365), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -512,7 +514,7 @@
   "vigencia": "estable",
   "uso": "También para grupos mixtos.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -541,7 +543,7 @@
   "vigencia": "estable",
   "uso": "Si el grupo es mixto se usa 他们.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -570,7 +572,7 @@
   "vigencia": "estable",
   "uso": "Trato de respeto para mayores, clientes o desconocidos. No tiene plural habitual.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -599,7 +601,7 @@
   "vigencia": "estable",
   "uso": "Solo con personas y pronombres: 我们, 老师们. No se usa con números (三个学生, sin 们).",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -607,8 +609,8 @@
     "hanzi": "学生们回来了。",
     "pinyin": "Xuéshēngmen huílái le.",
     "pinyin_habla": "Xuéshēngmen huílái le.",
-    "es": "Los estudiantes han vuelto.",
-    "fuente": "Tatoeba #799209 (es #1686751)",
+    "es": "Los estudiantes volvieron.",
+    "fuente": "Tatoeba #799209 (es #1686751), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -630,7 +632,7 @@
   "nivel": 1,
   "pinyin": "bú huì ba",
   "pinyin_habla": "bú huì ba",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -660,7 +662,7 @@
   "nivel": 1,
   "pinyin": "nǐ ne",
   "pinyin_habla": "nǐ ne",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -690,14 +692,14 @@
   "nivel": 1,
   "pinyin": "wǒ hěn hǎo",
   "pinyin_habla": "wó hén hǎo",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
-    "hanzi": "我很好，你呢？",
-    "pinyin": "Wǒ hěn hǎo, nǐ ne?",
-    "pinyin_habla": "Wó hén hǎo, nǐ ne?",
-    "es": "Estoy bien, ¿y tú?",
+    "hanzi": "我很好，谢谢。",
+    "pinyin": "Wǒ hěn hǎo, xièxie.",
+    "pinyin_habla": "Wó hén hǎo, xièxie.",
+    "es": "Estoy bien, gracias.",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -718,7 +720,7 @@
   "vigencia": "estable",
   "uso": "你叫什么名字？ «¿cómo te llamas?».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -747,12 +749,12 @@
   "vigencia": "estable",
   "uso": "你说什么？ «¿qué dices?». Al hablar suena shénme o shème.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
-    "hanzi": "你想吃什么东西吗?",
+    "hanzi": "你想吃什么东西吗？",
     "pinyin": "Nǐ xiǎng chī shénme dōngxi ma?",
     "pinyin_habla": "Ní xiǎng chī shénme dōngxi ma?",
     "es": "¿Quieres comer algo?",
@@ -776,7 +778,7 @@
   "vigencia": "estable",
   "uso": "你叫什么名字？ «¿cómo te llamas?».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -804,7 +806,7 @@
   "funcion": "muletilla",
   "uso": "Al hablar se pronuncia nèige y se alarga mientras piensas. También 这个 (zhèige).",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "semilla del autor",
   "tipo": "chunk",
   "nivel": 1,
@@ -835,7 +837,7 @@
   "vigencia": "estable",
   "uso": "中国人 «chino (persona)».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -864,7 +866,7 @@
   "vigencia": "estable",
   "uso": "中国人 «chino». 很多人 «mucha gente».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -872,8 +874,8 @@
     "hanzi": "这里有人会开车吗？",
     "pinyin": "Zhèlǐ yǒu rén huì kāichē ma?",
     "pinyin_habla": "Zhèlí yǒu rén huì kāichē ma?",
-    "es": "¿Hay alguien aquí que sepa conducir?",
-    "fuente": "Tatoeba #2357166 (es #1174728)",
+    "es": "¿Hay alguien aquí que sepa manejar?",
+    "fuente": "Tatoeba #2357166 (es #1174728), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -893,7 +895,7 @@
   "vigencia": "estable",
   "uso": "哪国人？ «¿de qué país?». Con tono 3 es pregunta; 那 (tono 4) es «ese».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -922,7 +924,7 @@
   "vigencia": "estable",
   "uso": "Suele ir en compuestos: 中国, 外国 «extranjero».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -951,7 +953,7 @@
   "vigencia": "estable",
   "uso": "很高兴认识你 «encantado de conocerte».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -959,8 +961,8 @@
     "hanzi": "认识你们，我很高兴。",
     "pinyin": "Rènshi nǐmen, wǒ hěn gāoxìng.",
     "pinyin_habla": "Rènshi nǐmen, wó hěn gāoxìng.",
-    "es": "Encantado de conoceros.",
-    "fuente": "Tatoeba #382999 (es #988921)",
+    "es": "Mucho gusto en conocerlos.",
+    "fuente": "Tatoeba #382999 (es #988921), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -982,7 +984,7 @@
   "nivel": 1,
   "pinyin": "duì le",
   "pinyin_habla": "duì le",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -1010,7 +1012,7 @@
   "vigencia": "estable",
   "uso": "很高兴认识你 «encantado de conocerte». No sirve para «conocer un lugar».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1034,14 +1036,14 @@
   "registro": "neutro",
   "region": "general",
   "vigencia": "estable",
-  "uso": "Al conocer a alguien. También 很高兴认识你.",
+  "uso": "Al conocer a alguien. Más habitual: 很高兴认识你.",
   "libro": "",
   "fuente": "borrador IA",
   "tipo": "chunk",
   "nivel": 1,
   "pinyin": "rènshi nǐ hěn gāoxìng",
   "pinyin_habla": "rènshi ní hěn gāoxìng",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -1069,7 +1071,7 @@
   "vigencia": "estable",
   "uso": "Cambia de tono: yí antes de cuarto tono, yì antes de los demás. En teléfonos: yāo.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1098,7 +1100,7 @@
   "vigencia": "estable",
   "uso": "Para contar y en números: 二十. Antes de clasificador se usa 两: 两个人.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1127,7 +1129,7 @@
   "vigencia": "estable",
   "uso": "三 + 个: 三个人.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1158,7 +1160,7 @@
   "nivel": 1,
   "pinyin": "duì ba",
   "pinyin_habla": "duì ba",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -1186,7 +1188,7 @@
   "vigencia": "estable",
   "uso": "Suena parecido a 死 «morir»: muchos edificios evitan el piso 4.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1215,7 +1217,7 @@
   "vigencia": "estable",
   "uso": "五 suena como 无 «nada».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1244,7 +1246,7 @@
   "vigencia": "estable",
   "uso": "Suena a 溜 «fluido»; por eso 666 se usa en internet como «¡qué crack!».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1273,7 +1275,7 @@
   "vigencia": "estable",
   "uso": "Cuidado: 七 (qī) y 一 (yī) se confunden al oído.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1302,7 +1304,7 @@
   "vigencia": "estable",
   "uso": "Número de la suerte en China: suena parecido a 发 «prosperar».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1320,7 +1322,7 @@
  {
   "id": "c106",
   "hanzi": "天哪",
-  "es": "¡Madre mía!",
+  "es": "¡Cielos! / ¡Dios mío!",
   "literal": "cielo + partícula",
   "funcion": "reaccion",
   "registro": "coloquial",
@@ -1333,14 +1335,14 @@
   "nivel": 1,
   "pinyin": "tiān nǎ",
   "pinyin_habla": "tiān nǎ",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
     "hanzi": "天哪，九点了！",
     "pinyin": "Tiān nǎ, jiǔ diǎn le!",
     "pinyin_habla": "Tiān nǎ, jiú diǎn le!",
-    "es": "¡Madre mía, ya son las nueve!",
+    "es": "¡Cielos, ya son las nueve!",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -1361,7 +1363,7 @@
   "vigencia": "estable",
   "uso": "九 suena como 久 «largo tiempo»; se asocia a lo duradero.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1390,7 +1392,7 @@
   "vigencia": "estable",
   "uso": "十一 «once», 二十 «veinte».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1419,7 +1421,7 @@
   "vigencia": "estable",
   "uso": "En números de teléfono el 1 se dice yāo y el 0 líng.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1448,7 +1450,7 @@
   "vigencia": "estable",
   "uso": "Con clasificador o con 百/千: 两个人, 两千. Para contar sin más se usa 二.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1480,7 +1482,7 @@
   "nivel": 1,
   "pinyin": "duō dà le",
   "pinyin_habla": "duō dà le",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -1508,7 +1510,7 @@
   "vigencia": "estable",
   "uso": "一百 «cien», 两百 «doscientos».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1538,7 +1540,7 @@
   "vigencia": "estable",
   "uso": "一千 «mil», 两千 «dos mil».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1567,12 +1569,12 @@
   "vigencia": "estable",
   "uso": "Para cantidades pequeñas: 几个？ «¿cuántos?». Con la edad de niños: 你几岁？",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
-    "hanzi": "我能问几个问题吗 ?",
+    "hanzi": "我能问几个问题吗？",
     "pinyin": "Wǒ néng wèn jǐ gè wèntí ma?",
     "pinyin_habla": "Wǒ néng wèn jǐ gè wèntí ma?",
     "es": "¿Puedo hacer algunas preguntas?",
@@ -1596,7 +1598,7 @@
   "vigencia": "estable",
   "uso": "Para cantidades grandes o precios: 多少钱？ «¿cuánto cuesta?». Para menos de diez se usa 几.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1627,7 +1629,7 @@
   "nivel": 1,
   "pinyin": "bù zhīdào",
   "pinyin_habla": "bù zhīdào",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -1655,7 +1657,7 @@
   "vigencia": "estable",
   "uso": "El clasificador más usado: 一个人, 三个苹果. Al hablar suele ir sin tono: ge.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1684,7 +1686,7 @@
   "vigencia": "estable",
   "uso": "很多人 «mucha gente». En preguntas: 多大？ «¿qué tamaño / edad?».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1713,7 +1715,7 @@
   "vigencia": "estable",
   "uso": "Lo normal en casa. La segunda sílaba va en tono neutro: bàba.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1721,8 +1723,8 @@
     "hanzi": "东西在爸爸的车上。",
     "pinyin": "Dōngxi zài bàba de chē shàng.",
     "pinyin_habla": "Dōngxi zài bàba de chē shàng.",
-    "es": "Las cosas están en el coche de papá.",
-    "fuente": "Tatoeba #10961059 (es #10967198)",
+    "es": "Las cosas están en el auto de papá.",
+    "fuente": "Tatoeba #10961059 (es #10967198), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -1742,7 +1744,7 @@
   "vigencia": "estable",
   "uso": "La segunda sílaba va neutra: māma.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1771,7 +1773,7 @@
   "vigencia": "estable",
   "uso": "Para el menor: 弟弟.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1802,7 +1804,7 @@
   "nivel": 1,
   "pinyin": "shì ba",
   "pinyin_habla": "shì ba",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -1830,7 +1832,7 @@
   "vigencia": "estable",
   "uso": "Para la menor: 妹妹.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1859,7 +1861,7 @@
   "vigencia": "estable",
   "uso": "Para el mayor: 哥哥.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1888,7 +1890,7 @@
   "vigencia": "estable",
   "uso": "Para la mayor: 姐姐.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1896,8 +1898,8 @@
     "hanzi": "我妹妹没有车。",
     "pinyin": "Wǒ mèimei méiyǒu chē.",
     "pinyin_habla": "Wǒ mèimei méiyǒu chē.",
-    "es": "Mi hermana no tiene coche.",
-    "fuente": "Tatoeba #12349307 (es #1126578)",
+    "es": "Mi hermana no tiene auto.",
+    "fuente": "Tatoeba #12349307 (es #1126578), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -1917,7 +1919,7 @@
   "vigencia": "estable",
   "uso": "Hija es 女儿.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1946,7 +1948,7 @@
   "vigencia": "estable",
   "uso": "Hijo es 儿子.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -1964,7 +1966,7 @@
  {
   "id": "c137",
   "hanzi": "好不好",
-  "es": "¿Vale? / ¿Sí?",
+  "es": "¿Te parece? / ¿Sí?",
   "literal": "bueno no bueno",
   "funcion": "particula",
   "registro": "coloquial",
@@ -1976,15 +1978,15 @@
   "tipo": "chunk",
   "nivel": 1,
   "pinyin": "hǎo bù hǎo",
-  "pinyin_habla": "hǎo bù hǎo",
-  "estado": "borrador-ia",
+  "pinyin_habla": "hǎo bu hǎo",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
     "hanzi": "我们去吃饺子，好不好？",
     "pinyin": "Wǒmen qù chī jiǎozi, hǎo bù hǎo?",
-    "pinyin_habla": "Wǒmen qù chī jiǎozi, hǎo bù hǎo?",
-    "es": "Vamos a comer jiaozi, ¿vale?",
+    "pinyin_habla": "Wǒmen qù chī jiǎozi, hǎo bu hǎo?",
+    "es": "Vamos a comer jiaozi, ¿te parece?",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -2005,7 +2007,7 @@
   "vigencia": "estable",
   "uso": "你有孩子吗？ «¿tienes hijos?».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -2034,7 +2036,7 @@
   "vigencia": "estable",
   "uso": "我的家人 «mi familia».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -2063,7 +2065,7 @@
   "vigencia": "estable",
   "uso": "回家 «volver a casa». 一家饭店 «un restaurante».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -2092,7 +2094,7 @@
   "vigencia": "estable",
   "uso": "我有… «tengo…». 有人吗？ «¿hay alguien?». Se niega con 没: 没有.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -2121,7 +2123,7 @@
   "vigencia": "estable",
   "uso": "Niega 有: 我没有钱. Niega acciones pasadas: 我没有去.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -2151,14 +2153,14 @@
   "tipo": "chunk",
   "nivel": 1,
   "pinyin": "shì bú shì",
-  "pinyin_habla": "shì bú shì",
-  "estado": "borrador-ia",
+  "pinyin_habla": "shì bu shì",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
     "hanzi": "你是不是病了？",
     "pinyin": "Nǐ shì bú shì bìng le?",
-    "pinyin_habla": "Nǐ shì bú shì bìng le?",
+    "pinyin_habla": "Nǐ shì bu shì bìng le?",
     "es": "¿No estarás enfermo?",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
@@ -2180,7 +2182,7 @@
   "vigencia": "estable",
   "uso": "你家有几口人？ «¿cuántos son en tu familia?».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -2209,7 +2211,7 @@
   "vigencia": "estable",
   "uso": "回家 «volver a casa». Como clasificador: 一回 «una vez».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -2217,8 +2219,8 @@
     "hanzi": "你今天几点回家？",
     "pinyin": "Nǐ jīntiān jǐ diǎn huí jiā?",
     "pinyin_habla": "Nǐ jīntiān jí diǎn huí jiā?",
-    "es": "¿A qué hora te vas a ir a casa?",
-    "fuente": "Tatoeba #717294 (es #754378)",
+    "es": "¿A qué hora vuelves hoy a casa?",
+    "fuente": "Tatoeba #717294 (es #754378), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -2238,7 +2240,7 @@
   "vigencia": "estable",
   "uso": "En un hotel: 我的房间.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -2267,7 +2269,7 @@
   "vigencia": "estable",
   "uso": "Se cuenta con 把: 一把椅子.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -2296,14 +2298,14 @@
   "vigencia": "estable",
   "uso": "Se cuenta con 张: 一张桌子.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
     "hanzi": "桌子上有只猫吗？",
-    "pinyin": "Zhuōzi shàng yǒu zhǐ māo ma?",
-    "pinyin_habla": "Zhuōzi shàng yóu zhǐ māo ma?",
+    "pinyin": "Zhuōzi shàng yǒu zhī māo ma?",
+    "pinyin_habla": "Zhuōzi shàng yǒu zhī māo ma?",
     "es": "¿Hay un gato sobre la mesa?",
     "fuente": "Tatoeba #1446967 (es #1352989)",
     "licencia": "CC BY 2.0 FR"
@@ -2327,7 +2329,7 @@
   "nivel": 1,
   "pinyin": "qù ba",
   "pinyin_habla": "qù ba",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -2357,7 +2359,7 @@
   "nivel": 1,
   "pinyin": "huí jiā ba",
   "pinyin_habla": "huí jiā ba",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -2387,7 +2389,7 @@
   "nivel": 1,
   "pinyin": "yǒu rén ma",
   "pinyin_habla": "yǒu rén ma",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -2415,7 +2417,7 @@
   "vigencia": "estable",
   "uso": "吃饭 «comer» en general, aunque no haya arroz. 你吃了吗？ es un saludo entre conocidos.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -2444,7 +2446,7 @@
   "vigencia": "estable",
   "uso": "喝水, 喝茶, 喝咖啡. Para la sopa también se usa 喝.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -2452,8 +2454,8 @@
     "hanzi": "这个女孩子在喝茶。",
     "pinyin": "Zhège nǚ háizi zài hē chá.",
     "pinyin_habla": "Zhèige nǚ háizi zài hē chá.",
-    "es": "La niña bebe el té.",
-    "fuente": "Tatoeba #1130853 (es #1131474)",
+    "es": "La niña está tomando té.",
+    "fuente": "Tatoeba #1130853 (es #1131474), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -2475,7 +2477,7 @@
   "nivel": 1,
   "pinyin": "chī ba",
   "pinyin_habla": "chī ba",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -2503,7 +2505,7 @@
   "vigencia": "estable",
   "uso": "吃饭 «comer». 早饭, 午饭, 晚饭: desayuno, almuerzo, cena.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -2511,8 +2513,8 @@
     "hanzi": "饭做好了，来吃吧！",
     "pinyin": "Fàn zuò hǎo le, lái chī ba!",
     "pinyin_habla": "Fàn zuò hǎo le, lái chī ba!",
-    "es": "La comida está lista.",
-    "fuente": "Tatoeba #10961160 (es #2052064)",
+    "es": "La comida está lista, ¡ven a comer!",
+    "fuente": "Tatoeba #10961160 (es #2052064), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -2532,7 +2534,7 @@
   "vigencia": "estable",
   "uso": "En el restaurante: 来一碗米饭 «un tazón de arroz».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -2561,7 +2563,7 @@
   "vigencia": "estable",
   "uso": "点菜 «pedir los platos» en el restaurante. 中国菜 «comida china».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -2590,7 +2592,7 @@
   "vigencia": "estable",
   "uso": "Para la comida. Para bebidas: 好喝.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -2621,7 +2623,7 @@
   "nivel": 1,
   "pinyin": "tài hǎochī le",
   "pinyin_habla": "tài hǎochī le",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -2649,7 +2651,7 @@
   "vigencia": "estable",
   "uso": "En restaurantes se pide 热水 o 冰水 según el gusto.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -2678,7 +2680,7 @@
   "vigencia": "estable",
   "uso": "喝茶 «tomar té». En un restaurante suelen servirlo sin pedirlo.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -2707,12 +2709,12 @@
   "vigencia": "estable",
   "uso": "吃早饭 «desayunar». También 早餐.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
-    "hanzi": "你早饭想吃什么?",
+    "hanzi": "你早饭想吃什么？",
     "pinyin": "Nǐ zǎofàn xiǎng chī shénme?",
     "pinyin_habla": "Ní zǎofàn xiǎng chī shénme?",
     "es": "¿Qué quieres desayunar?",
@@ -2736,7 +2738,7 @@
   "vigencia": "estable",
   "uso": "吃午饭 «almorzar».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -2765,7 +2767,7 @@
   "vigencia": "estable",
   "uso": "Con erhua (miàntiáor), típico del norte. También 面条 y, en el menú, 面.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -2794,7 +2796,7 @@
   "vigencia": "estable",
   "uso": "吃晚饭 «cenar».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -2802,8 +2804,8 @@
     "hanzi": "请你的朋友吃晚饭吧。",
     "pinyin": "Qǐng nǐ de péngyou chī wǎnfàn ba.",
     "pinyin_habla": "Qíng nǐ de péngyou chī wǎnfàn ba.",
-    "es": "Invita a tu amiga a cenar.",
-    "fuente": "Tatoeba #1694472 (es #1694303)",
+    "es": "Invita a tu amigo a cenar.",
+    "fuente": "Tatoeba #1694472 (es #1694303), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -2823,7 +2825,7 @@
   "vigencia": "estable",
   "uso": "谁做饭？ «¿quién cocina?».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -2852,7 +2854,7 @@
   "vigencia": "estable",
   "uso": "做饭 «cocinar», 做作业 «hacer los deberes».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -2881,7 +2883,7 @@
   "vigencia": "estable",
   "uso": "Desayuno típico del norte; se compran en la calle muy temprano.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -2902,7 +2904,7 @@
   "hanzi": "饺子",
   "pinyin": "jiǎozi",
   "pinyin_habla": "jiǎozi",
-  "es": "jiaozi (empanadillas chinas)",
+  "es": "jiaozi (dumplings chinos)",
   "literal": "jiaozi + sufijo",
   "nivel": 1,
   "registro": "neutro",
@@ -2910,7 +2912,7 @@
   "vigencia": "estable",
   "uso": "Comida de Año Nuevo en el norte. 包饺子 «hacer jiaozi».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -2941,7 +2943,7 @@
   "nivel": 1,
   "pinyin": "chī le ma",
   "pinyin_habla": "chī le ma",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -2967,9 +2969,9 @@
   "registro": "neutro",
   "region": "general",
   "vigencia": "estable",
-  "uso": "Llegó de Occidente: el pan no es comida tradicional china.",
+  "uso": "面包 es el pan de estilo occidental; los bollos al vapor tradicionales son 馒头 y 包子.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -3000,7 +3002,7 @@
   "nivel": 1,
   "pinyin": "hái yǒu ma",
   "pinyin_habla": "hái yǒu ma",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -3028,7 +3030,7 @@
   "vigencia": "estable",
   "uso": "买东西 «comprar cosas». Ojo: 买 (tercer tono) y 卖 (cuarto) son opuestos.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -3057,7 +3059,7 @@
   "vigencia": "estable",
   "uso": "Lo opuesto de 买. Solo cambia el tono.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -3065,8 +3067,8 @@
     "hanzi": "我不会卖的。",
     "pinyin": "Wǒ bú huì mài de.",
     "pinyin_habla": "Wǒ bú huì mài de.",
-    "es": "Yo no vendo.",
-    "fuente": "Tatoeba #471019 (es #927663)",
+    "es": "No lo voy a vender.",
+    "fuente": "Tatoeba #471019 (es #927663), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -3088,7 +3090,7 @@
   "nivel": 1,
   "pinyin": "tài guì le",
   "pinyin_habla": "tài guì le",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -3116,12 +3118,12 @@
   "vigencia": "estable",
   "uso": "多少钱？ «¿cuánto cuesta?». 没钱 «no tengo plata».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
-    "hanzi": "我没有钱,也没有朋友。",
+    "hanzi": "我没有钱，也没有朋友。",
     "pinyin": "Wǒ méiyǒu qián, yě méiyǒu péngyou.",
     "pinyin_habla": "Wǒ méiyǒu qián, yě méiyǒu péngyou.",
     "es": "No tengo dinero y tampoco tengo amigos.",
@@ -3145,7 +3147,7 @@
   "vigencia": "estable",
   "uso": "Al hablar se dice 块 en vez de 元: 十块钱 «diez yuanes».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -3174,7 +3176,7 @@
   "vigencia": "estable",
   "uso": "Escrito en precios: 10元. Al hablar se dice 块.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -3203,7 +3205,7 @@
   "vigencia": "estable",
   "uso": "太贵了！ «¡qué caro!». Al regatear es la frase clave.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -3232,7 +3234,7 @@
   "vigencia": "estable",
   "uso": "太贵了，便宜一点儿吧 «es muy caro, rebájelo un poco».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -3264,7 +3266,7 @@
   "nivel": 1,
   "pinyin": "piányi yìdiǎnr ba",
   "pinyin_habla": "piányi yìdiǎnr ba",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -3292,7 +3294,7 @@
   "vigencia": "estable",
   "uso": "买东西 «hacer compras». La segunda sílaba va neutra: dōngxi.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -3323,7 +3325,7 @@
   "nivel": 1,
   "pinyin": "duōshao qián",
   "pinyin_habla": "duōshao qián",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -3351,7 +3353,7 @@
   "vigencia": "estable",
   "uso": "Palabra general; para un súper se usa 超市.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -3378,9 +3380,9 @@
   "registro": "neutro",
   "region": "general",
   "vigencia": "estable",
-  "uso": "Préstamo del inglés supermarket adaptado.",
+  "uso": "Calco del inglés supermarket: abrevia 超级市场 «súper + mercado».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -3411,7 +3413,7 @@
   "nivel": 1,
   "pinyin": "lái yí gè",
   "pinyin_habla": "lái yí gè",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -3439,7 +3441,7 @@
   "vigencia": "estable",
   "uso": "Suele ir en compuestos: 饭店, 书店, 商店.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -3467,9 +3469,9 @@
   "registro": "neutro",
   "region": "general",
   "vigencia": "estable",
-  "uso": "去书店买书.",
+  "uso": "去书店买书 «ir a la librería a comprar libros».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -3498,7 +3500,7 @@
   "vigencia": "estable",
   "uso": "Más directo que 想: 我要这个 «quiero este». Al pedir comida: 要一个…",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -3527,7 +3529,7 @@
   "vigencia": "estable",
   "uso": "Prohibir: 不要说话 «no hables». También rechazar: 我不要 «no quiero».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -3556,7 +3558,7 @@
   "vigencia": "estable",
   "uso": "找人 «buscar a alguien». En una tienda: 找你五块 «le doy cinco de cambio».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -3587,7 +3589,7 @@
   "nivel": 1,
   "pinyin": "búyào le",
   "pinyin_habla": "búyào le",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -3615,7 +3617,7 @@
   "vigencia": "estable",
   "uso": "这是什么？ «¿qué es esto?».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -3623,8 +3625,8 @@
     "hanzi": "不是，这不是我的车。",
     "pinyin": "Bú shì, zhè bú shì wǒ de chē.",
     "pinyin_habla": "Bú shì, zhè bú shì wǒ de chē.",
-    "es": "No, éste no es mi coche.",
-    "fuente": "Tatoeba #10961139 (es #6150343)",
+    "es": "No, este no es mi auto.",
+    "fuente": "Tatoeba #10961139 (es #6150343), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -3646,7 +3648,7 @@
   "nivel": 1,
   "pinyin": "wǒ yào zhège",
   "pinyin_habla": "wǒ yào zhèige",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -3674,7 +3676,7 @@
   "vigencia": "estable",
   "uso": "那是什么？ «¿qué es eso?». Al inicio de frase: 那我们走吧 «entonces, vámonos».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -3703,12 +3705,12 @@
   "vigencia": "estable",
   "uso": "Al hablar suele sonar zhèige. También muletilla para pensar.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
-    "hanzi": "我可以吃这个吗?",
+    "hanzi": "我可以吃这个吗？",
     "pinyin": "Wǒ kěyǐ chī zhège ma?",
     "pinyin_habla": "Wó kéyǐ chī zhèige ma?",
     "es": "¿Puedo comerme esto?",
@@ -3727,14 +3729,14 @@
   "registro": "coloquial",
   "region": "general",
   "vigencia": "estable",
-  "uso": "Pregunta en tiendas: 有没有热水？ Más natural que 有…吗 al hablar.",
+  "uso": "Pregunta típica en tiendas: 有没有热水？ También se dice 有热水吗？",
   "libro": "",
   "fuente": "borrador IA",
   "tipo": "chunk",
   "nivel": 1,
   "pinyin": "yǒu méiyǒu",
   "pinyin_habla": "yǒu méiyǒu",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -3762,7 +3764,7 @@
   "vigencia": "estable",
   "uso": "Al hablar suele sonar nèige. También es muletilla para pensar: «este…».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -3791,7 +3793,7 @@
   "vigencia": "estable",
   "uso": "这些是我的 «estos son míos».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -3799,8 +3801,8 @@
     "hanzi": "这些是我的朋友。",
     "pinyin": "Zhèxiē shì wǒ de péngyou.",
     "pinyin_habla": "Zhèxiē shì wǒ de péngyou.",
-    "es": "Éstos son mis amigos.",
-    "fuente": "Tatoeba #606798 (es #763112)",
+    "es": "Estos son mis amigos.",
+    "fuente": "Tatoeba #606798 (es #763112), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -3820,7 +3822,7 @@
   "vigencia": "estable",
   "uso": "那些人 «esas personas».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -3849,7 +3851,7 @@
   "vigencia": "estable",
   "uso": "Con 这/那/哪: 这些, 那些, 哪些. 一些 «algunos».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -3878,7 +3880,7 @@
   "vigencia": "estable",
   "uso": "Al hablar se pronuncia a menudo něige.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -3909,7 +3911,7 @@
   "nivel": 1,
   "pinyin": "hái yǒu ne",
   "pinyin_habla": "hái yǒu ne",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -3937,7 +3939,7 @@
   "vigencia": "estable",
   "uso": "哪些人？ «¿qué personas?».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -3968,7 +3970,7 @@
   "nivel": 1,
   "pinyin": "hái yào shénme",
   "pinyin_habla": "hái yào shénme",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -3996,7 +3998,7 @@
   "vigencia": "estable",
   "uso": "Más frecuente en el sur y por escrito. Como respuesta a un elogio, 哪里哪里 es «no es para tanto».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4025,7 +4027,7 @@
   "vigencia": "estable",
   "uso": "La forma del norte de 哪里: 你去哪儿？",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4054,7 +4056,7 @@
   "vigencia": "estable",
   "uso": "Más del sur y de lo escrito; en el norte, 这儿.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4083,7 +4085,7 @@
   "vigencia": "estable",
   "uso": "Más del sur y de lo escrito; en el norte, 那儿.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4112,7 +4114,7 @@
   "vigencia": "estable",
   "uso": "La forma del norte de 这里: 来这儿.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4120,8 +4122,8 @@
     "hanzi": "你是一个人来这儿的吗？",
     "pinyin": "Nǐ shì yí gè rén lái zhèr de ma?",
     "pinyin_habla": "Nǐ shì yí gè rén lái zhèr de ma?",
-    "es": "¿Has venido aquí sola?",
-    "fuente": "Tatoeba #465830 (es #501689)",
+    "es": "¿Viniste solo aquí?",
+    "fuente": "Tatoeba #465830 (es #501689), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -4141,7 +4143,7 @@
   "vigencia": "estable",
   "uso": "在家 «en casa». 我在吃饭 «estoy comiendo».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4170,7 +4172,7 @@
   "vigencia": "estable",
   "uso": "La forma del norte de 那里.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4199,7 +4201,7 @@
   "vigencia": "estable",
   "uso": "Tras un sustantivo: 房间里 «en la habitación».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4226,9 +4228,9 @@
   "registro": "neutro",
   "region": "general",
   "vigencia": "estable",
-  "uso": "桌子上 «sobre la mesa». 上车 «subir al coche». 上个月 «el mes pasado».",
+  "uso": "桌子上 «sobre la mesa». 上车 «subir al auto». 上个月 «el mes pasado».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4255,9 +4257,9 @@
   "registro": "neutro",
   "region": "general",
   "vigencia": "estable",
-  "uso": "桌子下 «bajo la mesa». 下车 «bajar del coche». 下个月 «el mes que viene».",
+  "uso": "桌子下 «bajo la mesa». 下车 «bajar del auto». 下个月 «el mes que viene».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4286,7 +4288,7 @@
   "vigencia": "estable",
   "uso": "前边 «adelante», 以前 «antes».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4294,8 +4296,8 @@
     "hanzi": "我三年前见过他。",
     "pinyin": "Wǒ sān nián qián jiàn guò tā.",
     "pinyin_habla": "Wǒ sān nián qián jiàn guò tā.",
-    "es": "Le vi hace tres años.",
-    "fuente": "Tatoeba #348515 (es #567894)",
+    "es": "Lo vi hace tres años.",
+    "fuente": "Tatoeba #348515 (es #567894), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -4317,7 +4319,7 @@
   "nivel": 1,
   "pinyin": "nà shénme",
   "pinyin_habla": "nà shénme",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -4345,7 +4347,7 @@
   "vigencia": "estable",
   "uso": "以后 «después», 后边 «atrás».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4353,8 +4355,8 @@
     "hanzi": "她半年后就要出国了。",
     "pinyin": "Tā bàn nián hòu jiù yào chūguó le.",
     "pinyin_habla": "Tā bàn nián hòu jiù yào chūguó le.",
-    "es": "Se va al extranjero dentro de 6 meses.",
-    "fuente": "Tatoeba #332421 (es #789625)",
+    "es": "Se va al extranjero dentro de seis meses.",
+    "fuente": "Tatoeba #332421 (es #789625), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -4374,7 +4376,7 @@
   "vigencia": "estable",
   "uso": "外国 «extranjero», 外边 «afuera».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4404,7 +4406,7 @@
   "vigencia": "estable",
   "uso": "外边很冷 «afuera hace frío». La segunda sílaba suele ir neutra.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4431,9 +4433,9 @@
   "registro": "neutro",
   "region": "general",
   "vigencia": "estable",
-  "uso": "Casi siempre en compuestos: 这边 «por aquí», 外边 «afuera», 左边 «la izquierda».",
+  "uso": "Casi siempre en compuestos: 这边 «por aquí», 外边 «afuera». 边…边… es «hacer dos cosas a la vez».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4441,8 +4443,8 @@
     "hanzi": "我边吃饭边看书。",
     "pinyin": "Wǒ biān chī fàn biān kàn shū.",
     "pinyin_habla": "Wǒ biān chī fàn biān kàn shū.",
-    "es": "Yo leo un libro mientras como.",
-    "fuente": "Tatoeba #1185681 (es #1204770)",
+    "es": "Leo mientras como.",
+    "fuente": "Tatoeba #1185681 (es #1204770), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -4462,7 +4464,7 @@
   "vigencia": "estable",
   "uso": "请这边走 «por aquí, por favor».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4493,7 +4495,7 @@
   "nivel": 1,
   "pinyin": "nǐ zài nǎr",
   "pinyin_habla": "nǐ zài nǎr",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -4521,7 +4523,7 @@
   "vigencia": "estable",
   "uso": "那边有人 «allá hay alguien».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4529,8 +4531,8 @@
     "hanzi": "那边的两位女士是谁？",
     "pinyin": "Nàbiān de liǎng wèi nǚshì shì shéi?",
     "pinyin_habla": "Nàbiān de liǎng wèi nǚshì shì shéi?",
-    "es": "¿Quiénes son aquellas dos chicas?",
-    "fuente": "Tatoeba #3783463 (es #7696105)",
+    "es": "¿Quiénes son aquellas dos señoras?",
+    "fuente": "Tatoeba #3783463 (es #7696105), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -4552,7 +4554,7 @@
   "nivel": 1,
   "pinyin": "zhèbiān qǐng",
   "pinyin_habla": "zhèbiān qǐng",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -4580,7 +4582,7 @@
   "vigencia": "estable",
   "uso": "去中国 «ir a China». Sin 到: 去 + lugar.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4609,7 +4611,7 @@
   "vigencia": "estable",
   "uso": "来我家吧 «ven a mi casa». También «traer»: 来一个 «póngame uno» al pedir.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4638,7 +4640,7 @@
   "vigencia": "estable",
   "uso": "到了 «ya llegué». Como «hasta»: 从八点到九点 «de ocho a nueve».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4669,7 +4671,7 @@
   "nivel": 1,
   "pinyin": "lái le lái le",
   "pinyin_habla": "lái le lái le",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -4695,9 +4697,9 @@
   "registro": "neutro",
   "region": "general",
   "vigencia": "estable",
-  "uso": "请坐 «siéntese». 坐车 «ir en coche/bus», 坐飞机 «ir en avión».",
+  "uso": "请坐 «siéntese». 坐车 «ir en auto o en bus», 坐飞机 «ir en avión».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4718,15 +4720,15 @@
   "hanzi": "车",
   "pinyin": "chē",
   "pinyin_habla": "chē",
-  "es": "coche; vehículo",
+  "es": "auto; carro; vehículo",
   "literal": "vehículo",
   "nivel": 1,
   "registro": "neutro",
   "region": "general",
   "vigencia": "estable",
-  "uso": "Sirve para casi cualquier vehículo: 开车 «manejar», 坐车 «ir en coche/bus».",
+  "uso": "Sirve para casi cualquier vehículo: 开车 «manejar», 坐车 «ir en auto o en bus».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4734,8 +4736,8 @@
     "hanzi": "我知道这是谁的车。",
     "pinyin": "Wǒ zhīdào zhè shì shéi de chē.",
     "pinyin_habla": "Wǒ zhīdào zhè shì shéi de chē.",
-    "es": "Sé de quién es este coche.",
-    "fuente": "Tatoeba #10355655 (es #7851890)",
+    "es": "Sé de quién es este auto.",
+    "fuente": "Tatoeba #10355655 (es #7851890), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -4747,15 +4749,15 @@
   "hanzi": "开车",
   "pinyin": "kāichē",
   "pinyin_habla": "kāichē",
-  "es": "manejar; conducir (un coche)",
-  "literal": "conducir + vehículo",
+  "es": "manejar (un auto)",
+  "literal": "manejar + vehículo",
   "nivel": 1,
   "registro": "neutro",
   "region": "general",
   "vigencia": "estable",
   "uso": "你会开车吗？ «¿sabes manejar?».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4763,8 +4765,8 @@
     "hanzi": "他正在学怎么开车。",
     "pinyin": "Tā zhèngzài xué zěnme kāichē.",
     "pinyin_habla": "Tā zhèngzài xué zěnme kāichē.",
-    "es": "Está aprendiendo a conducir.",
-    "fuente": "Tatoeba #333901 (es #790452)",
+    "es": "Está aprendiendo a manejar.",
+    "fuente": "Tatoeba #333901 (es #790452), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -4784,7 +4786,7 @@
   "vigencia": "estable",
   "uso": "En la calle también se dice 打车 «tomar un taxi» y 的士 en el sur.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4813,7 +4815,7 @@
   "vigencia": "estable",
   "uso": "坐火车 «ir en tren». El tren de alta velocidad es 高铁.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4844,7 +4846,7 @@
   "nivel": 1,
   "pinyin": "nǐ qù nǎr",
   "pinyin_habla": "nǐ qù nǎr",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -4872,7 +4874,7 @@
   "vigencia": "estable",
   "uso": "坐飞机 «ir en avión».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4903,7 +4905,7 @@
   "nivel": 1,
   "pinyin": "wǒ dào le",
   "pinyin_habla": "wǒ dào le",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -4931,7 +4933,7 @@
   "vigencia": "estable",
   "uso": "今天几号？ «¿qué día es hoy?».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4960,7 +4962,7 @@
   "vigencia": "estable",
   "uso": "明天见 «hasta mañana».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -4989,7 +4991,7 @@
   "vigencia": "estable",
   "uso": "昨天晚上 «anoche».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -5009,7 +5011,7 @@
   "hanzi": "去不去",
   "es": "¿Vas o no?",
   "literal": "ir no ir",
-  "funcion": "particula",
+  "funcion": "situacional",
   "registro": "coloquial",
   "region": "general",
   "vigencia": "estable",
@@ -5019,14 +5021,14 @@
   "tipo": "chunk",
   "nivel": 1,
   "pinyin": "qù bú qù",
-  "pinyin_habla": "qù bú qù",
-  "estado": "borrador-ia",
+  "pinyin_habla": "qù bu qù",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
     "hanzi": "明天看电影，你去不去？",
     "pinyin": "Míngtiān kàn diànyǐng, nǐ qù bú qù?",
-    "pinyin_habla": "Míngtiān kàn diànyǐng, nǐ qù bú qù?",
+    "pinyin_habla": "Míngtiān kàn diànyǐng, nǐ qù bu qù?",
     "es": "Mañana vamos al cine, ¿vienes o no?",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
@@ -5048,7 +5050,7 @@
   "vigencia": "estable",
   "uso": "一天 «un día». 天气 «clima».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -5075,9 +5077,9 @@
   "registro": "neutro",
   "region": "general",
   "vigencia": "estable",
-  "uso": "今年我二十岁.",
+  "uso": "今年我二十岁。 «Este año cumplo veinte».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -5085,8 +5087,8 @@
     "hanzi": "今年雪比去年下得多。",
     "pinyin": "Jīnnián xuě bǐ qùnián xià dé duō.",
     "pinyin_habla": "Jīnnián xué bǐ qùnián xià dé duō.",
-    "es": "Este año ha nevado más que el año pasado.",
-    "fuente": "Tatoeba #2409707 (es #683890)",
+    "es": "Este año nevó más que el año pasado.",
+    "fuente": "Tatoeba #2409707 (es #683890), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -5106,12 +5108,12 @@
   "vigencia": "estable",
   "uso": "明年见 «nos vemos el año que viene».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
-    "hanzi": "我明年想学汉语.",
+    "hanzi": "我明年想学汉语。",
     "pinyin": "Wǒ míngnián xiǎng xué Hànyǔ.",
     "pinyin_habla": "Wǒ míngnián xiǎng xué Hànyǔ.",
     "es": "Quiero aprender chino el año que viene.",
@@ -5133,9 +5135,9 @@
   "registro": "neutro",
   "region": "general",
   "vigencia": "estable",
-  "uso": "去年我在北京.",
+  "uso": "去年我在北京。 «El año pasado estuve en Pekín».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -5164,7 +5166,7 @@
   "vigencia": "estable",
   "uso": "一年 «un año». Con fechas: 二〇二六年.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -5195,7 +5197,7 @@
   "nivel": 1,
   "pinyin": "bú shì ba",
   "pinyin_habla": "bú shì ba",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -5223,7 +5225,7 @@
   "vigencia": "estable",
   "uso": "一月 «enero», 三个月 «tres meses».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -5252,7 +5254,7 @@
   "vigencia": "estable",
   "uso": "几号？ «¿qué día (del mes)?». 五号 «el día cinco». También número de habitación o de teléfono.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -5281,7 +5283,7 @@
   "vigencia": "estable",
   "uso": "三点 «las tres». 一点儿 «un poco». También 点菜 «pedir comida».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -5302,7 +5304,7 @@
   "hanzi": "分",
   "pinyin": "fēn",
   "pinyin_habla": "fēn",
-  "es": "minuto; (unidad de dinero: céntimo)",
+  "es": "minuto; (unidad de dinero: centavo)",
   "literal": "dividir",
   "nivel": 1,
   "registro": "neutro",
@@ -5310,7 +5312,7 @@
   "vigencia": "estable",
   "uso": "Con la hora: 五点十分 «las cinco y diez». En dinero, 一分 es la centésima parte de un yuan.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -5339,7 +5341,7 @@
   "vigencia": "estable",
   "uso": "Duración: 十分钟 «diez minutos». Para la hora del reloj basta 分.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -5370,7 +5372,7 @@
   "nivel": 1,
   "pinyin": "jǐ diǎn le",
   "pinyin_habla": "jí diǎn le",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -5398,7 +5400,7 @@
   "vigencia": "estable",
   "uso": "Con horas: 三点半 «las tres y media». 一半 es «la mitad» de algo.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -5406,8 +5408,8 @@
     "hanzi": "六点半给我打电话。",
     "pinyin": "Liù diǎn bàn gěi wǒ dǎ diànhuà.",
     "pinyin_habla": "Liù diǎn bàn géi wó dǎ diànhuà.",
-    "es": "Llamame a las 6:30.",
-    "fuente": "Tatoeba #2431754 (es #2436591)",
+    "es": "Llámame a las seis y media.",
+    "fuente": "Tatoeba #2431754 (es #2436591), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -5427,7 +5429,7 @@
   "vigencia": "estable",
   "uso": "现在几点？ «¿qué hora es?».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -5456,7 +5458,7 @@
   "vigencia": "estable",
   "uso": "Duración: 两个小时 «dos horas». Para la hora del reloj se usa 点.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -5485,7 +5487,7 @@
   "vigencia": "estable",
   "uso": "…的时候 «cuando…»: 我吃饭的时候. 什么时候？ «¿cuándo?».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -5514,7 +5516,7 @@
   "vigencia": "estable",
   "uso": "你有时间吗？ «¿tienes tiempo?».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -5545,7 +5547,7 @@
   "nivel": 1,
   "pinyin": "hǎo le hǎo le",
   "pinyin_habla": "hǎo le hǎo le",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -5575,7 +5577,7 @@
   "nivel": 1,
   "pinyin": "méi shíjiān",
   "pinyin_habla": "méi shíjiān",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -5605,7 +5607,7 @@
   "nivel": 1,
   "pinyin": "tài wǎn le",
   "pinyin_habla": "tài wǎn le",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -5633,7 +5635,7 @@
   "vigencia": "estable",
   "uso": "早！ o 早上好 «buenos días». 太早了 «es muy temprano».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -5662,7 +5664,7 @@
   "vigencia": "estable",
   "uso": "早上好 «buenos días».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -5691,7 +5693,7 @@
   "vigencia": "estable",
   "uso": "上午九点 «las nueve de la mañana».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -5709,7 +5711,7 @@
  {
   "id": "c196",
   "hanzi": "在吗",
-  "es": "¿Estás?",
+  "es": "¿Estás ahí?",
   "literal": "estar + pregunta",
   "funcion": "situacional",
   "registro": "internet",
@@ -5723,14 +5725,14 @@
   "nivel": 1,
   "pinyin": "zài ma",
   "pinyin_habla": "zài ma",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
     "hanzi": "在吗？明天有时间吗？",
     "pinyin": "Zài ma? Míngtiān yǒu shíjiān ma?",
     "pinyin_habla": "Zài ma? Míngtiān yǒu shíjiān ma?",
-    "es": "¿Estás? ¿Mañana tienes tiempo?",
+    "es": "¿Estás ahí? ¿Mañana tienes tiempo?",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -5749,9 +5751,9 @@
   "registro": "neutro",
   "region": "general",
   "vigencia": "estable",
-  "uso": "中午十二点.",
+  "uso": "中午十二点 «las doce del mediodía». 吃午饭 se hace a esta hora.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -5780,7 +5782,7 @@
   "vigencia": "estable",
   "uso": "下午三点 «las tres de la tarde».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -5809,7 +5811,7 @@
   "vigencia": "estable",
   "uso": "晚上好 «buenas noches» (al llegar). Para despedirse: 晚安.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -5838,7 +5840,7 @@
   "vigencia": "estable",
   "uso": "Lo contrario de 晚上 «por la noche».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -5867,7 +5869,7 @@
   "vigencia": "estable",
   "uso": "太晚了 «es muy tarde». 晚了 «llegué tarde».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -5875,8 +5877,8 @@
     "hanzi": "现在太晚了。",
     "pinyin": "Xiànzài tài wǎn le.",
     "pinyin_habla": "Xiànzài tài wǎn le.",
-    "es": "Ya es muy de noche.",
-    "fuente": "Tatoeba #3539203 (es #3606199)",
+    "es": "Ya es muy tarde.",
+    "fuente": "Tatoeba #3539203 (es #3606199), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -5887,7 +5889,7 @@
   "hanzi": "要不要",
   "es": "¿Quieres…?",
   "literal": "querer no querer",
-  "funcion": "particula",
+  "funcion": "situacional",
   "registro": "coloquial",
   "region": "general",
   "vigencia": "estable",
@@ -5897,14 +5899,14 @@
   "tipo": "chunk",
   "nivel": 1,
   "pinyin": "yào búyào",
-  "pinyin_habla": "yào búyào",
-  "estado": "borrador-ia",
+  "pinyin_habla": "yào buyào",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
     "hanzi": "要不要喝点儿水？",
     "pinyin": "Yào búyào hē diǎnr shuǐ?",
-    "pinyin_habla": "Yào búyào hē diǎnr shuǐ?",
+    "pinyin_habla": "Yào buyào hē diǎnr shuǐ?",
     "es": "¿Quieres un poco de agua?",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
@@ -5928,7 +5930,7 @@
   "nivel": 1,
   "pinyin": "zǎoshang hǎo",
   "pinyin_habla": "zǎoshang hǎo",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -5958,7 +5960,7 @@
   "nivel": 1,
   "pinyin": "wǎnshang hǎo",
   "pinyin_habla": "wǎnshang hǎo",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -5986,7 +5988,7 @@
   "vigencia": "estable",
   "uso": "Los días: 星期一 «lunes»… 星期六 «sábado». Al hablar también 周 y 礼拜.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6015,7 +6017,7 @@
   "vigencia": "estable",
   "uso": "Más escrito; al hablar se prefiere 星期天.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6046,7 +6048,7 @@
   "nivel": 1,
   "pinyin": "wǒ xiǎng xiǎng",
   "pinyin_habla": "wó xiáng xiǎng",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -6074,7 +6076,7 @@
   "vigencia": "estable",
   "uso": "Lo normal al hablar.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6103,7 +6105,7 @@
   "vigencia": "estable",
   "uso": "你几岁？ «¿cuántos años tienes?» (a un niño).",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6132,7 +6134,7 @@
   "vigencia": "estable",
   "uso": "En fechas escritas: 五月一日. Al hablar se prefiere 号.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6161,7 +6163,7 @@
   "vigencia": "estable",
   "uso": "你几点起床？ «¿a qué hora te levantas?».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6169,8 +6171,8 @@
     "hanzi": "我不想很早起床。",
     "pinyin": "Wǒ bù xiǎng hěn zǎo qǐchuáng.",
     "pinyin_habla": "Wǒ bù xiáng hén záo qǐchuáng.",
-    "es": "No me quería levantar temprano.",
-    "fuente": "Tatoeba #779462 (es #1465155)",
+    "es": "No quiero levantarme muy temprano.",
+    "fuente": "Tatoeba #779462 (es #1465155), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -6192,7 +6194,7 @@
   "nivel": 1,
   "pinyin": "wǒ yě bù zhīdào",
   "pinyin_habla": "wó yě bù zhīdào",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -6220,7 +6222,7 @@
   "vigencia": "estable",
   "uso": "我要睡觉了 «me voy a dormir».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6249,7 +6251,7 @@
   "vigencia": "estable",
   "uso": "Suele ir en compuestos: 睡觉, 睡午觉 «dormir la siesta».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6278,7 +6280,7 @@
   "vigencia": "estable",
   "uso": "你做什么工作？ «¿en qué trabajas?».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6307,7 +6309,7 @@
   "vigencia": "estable",
   "uso": "在公司上班 «trabajar en una empresa».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6315,8 +6317,8 @@
     "hanzi": "那是公司的钱。",
     "pinyin": "Nà shì gōngsī de qián.",
     "pinyin_habla": "Nà shì gōngsī de qián.",
-    "es": "El dinero pertenece a la compañía.",
-    "fuente": "Tatoeba #11698268 (es #5043014)",
+    "es": "Ese es el dinero de la empresa.",
+    "fuente": "Tatoeba #11698268 (es #5043014), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -6338,7 +6340,7 @@
   "nivel": 1,
   "pinyin": "hái hǎo",
   "pinyin_habla": "hái hǎo",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -6366,7 +6368,7 @@
   "vigencia": "estable",
   "uso": "我九点上班. Lo contrario: 下班.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6395,7 +6397,7 @@
   "vigencia": "estable",
   "uso": "你几点下班？ «¿a qué hora sales del trabajo?».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6424,7 +6426,7 @@
   "vigencia": "estable",
   "uso": "你忙吗？ Muy usado como saludo de trabajo: 最近忙吗？",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6453,7 +6455,7 @@
   "vigencia": "estable",
   "uso": "休息一下 «descansa un rato».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6482,7 +6484,7 @@
   "vigencia": "estable",
   "uso": "王先生 «el señor Wang». 我先生 «mi esposo».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6514,7 +6516,7 @@
   "nivel": 1,
   "pinyin": "wǒ yǒu shìr",
   "pinyin_habla": "wó yǒu shìr",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -6542,7 +6544,7 @@
   "vigencia": "estable",
   "uso": "Trato formal: 王女士. En anuncios: 女士们，先生们.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6550,8 +6552,8 @@
     "hanzi": "那边的两位女士是谁？",
     "pinyin": "Nàbiān de liǎng wèi nǚshì shì shéi?",
     "pinyin_habla": "Nàbiān de liǎng wèi nǚshì shì shéi?",
-    "es": "¿Quiénes son aquellas dos chicas?",
-    "fuente": "Tatoeba #3783463 (es #7696105)",
+    "es": "¿Quiénes son aquellas dos señoras?",
+    "fuente": "Tatoeba #3783463 (es #7696105), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -6573,7 +6575,7 @@
   "nivel": 1,
   "pinyin": "nǐ máng ma",
   "pinyin_habla": "nǐ máng ma",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -6601,7 +6603,7 @@
   "vigencia": "estable",
   "uso": "在学校 «en la escuela».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6630,7 +6632,7 @@
   "vigencia": "estable",
   "uso": "我是学生.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6661,7 +6663,7 @@
   "nivel": 1,
   "pinyin": "zhīdào le",
   "pinyin_habla": "zhīdào le",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -6689,7 +6691,7 @@
   "vigencia": "estable",
   "uso": "También sirve para dirigirse: 王老师.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6718,7 +6720,7 @@
   "vigencia": "estable",
   "uso": "También para dirigirse a alumnos: 同学们.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6748,7 +6750,7 @@
   "vigencia": "estable",
   "uso": "上课 «tener clase», 第一课 «lección uno».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6777,7 +6779,7 @@
   "vigencia": "estable",
   "uso": "Lo contrario: 下课.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6806,7 +6808,7 @@
   "vigencia": "estable",
   "uso": "下课了！ «¡se acabó la clase!».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6837,7 +6839,7 @@
   "nivel": 1,
   "pinyin": "zuò zhèr",
   "pinyin_habla": "zuò zhèr",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -6865,7 +6867,7 @@
   "vigencia": "estable",
   "uso": "孩子去上学了.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6883,27 +6885,27 @@
  {
   "id": "c179",
   "hanzi": "老师好",
-  "es": "Buenos días, profesor",
+  "es": "¡Hola, profesor!",
   "literal": "profesor bien",
   "funcion": "cortesia",
   "registro": "neutro",
   "region": "general",
   "vigencia": "estable",
-  "uso": "Saludo de los alumnos. Sirve con cualquier título: 王老师好.",
+  "uso": "Saludo de los alumnos, a cualquier hora del día. Sirve con cualquier título: 王老师好.",
   "libro": "",
   "fuente": "borrador IA",
   "tipo": "chunk",
   "nivel": 1,
   "pinyin": "lǎoshī hǎo",
   "pinyin_habla": "lǎoshī hǎo",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
     "hanzi": "老师好！——同学们好！",
     "pinyin": "Lǎoshī hǎo! - Tóngxuémen hǎo!",
     "pinyin_habla": "Lǎoshī hǎo! - Tóngxuémen hǎo!",
-    "es": "¡Buenos días, profesor! —¡Buenos días, chicos!",
+    "es": "¡Hola, profesor! —¡Hola, chicos!",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -6924,7 +6926,7 @@
   "vigencia": "estable",
   "uso": "学汉语 «aprender chino».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6953,7 +6955,7 @@
   "vigencia": "estable",
   "uso": "Más formal o general que 学: 好好学习 «estudia bien».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -6984,7 +6986,7 @@
   "nivel": 1,
   "pinyin": "wǒ shì shuō",
   "pinyin_habla": "wǒ shì shuō",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -7012,7 +7014,7 @@
   "vigencia": "estable",
   "uso": "读书 «estudiar / leer libros». 读 en voz alta; para leer en silencio también 看.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -7033,7 +7035,7 @@
   "hanzi": "读书",
   "pinyin": "dúshū",
   "pinyin_habla": "dúshū",
-  "es": "estudiar; ir a la escuela",
+  "es": "estudiar; ir a la escuela; leer",
   "literal": "leer + libro",
   "nivel": 1,
   "registro": "neutro",
@@ -7041,7 +7043,7 @@
   "vigencia": "estable",
   "uso": "他在读书 puede ser «está leyendo» o «está estudiando (en la escuela)».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -7049,8 +7051,8 @@
     "hanzi": "她不会读书写字。",
     "pinyin": "Tā bú huì dúshū xiě zì.",
     "pinyin_habla": "Tā bú huì dúshū xiě zì.",
-    "es": "Ella no puede escribir ni leer.",
-    "fuente": "Tatoeba #1454431 (es #1502244)",
+    "es": "No sabe leer ni escribir.",
+    "fuente": "Tatoeba #1454431 (es #1502244), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -7070,7 +7072,7 @@
   "vigencia": "estable",
   "uso": "写汉字 «escribir caracteres».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -7078,8 +7080,8 @@
     "hanzi": "他写了两本书。",
     "pinyin": "Tā xiě le liǎng běn shū.",
     "pinyin_habla": "Tā xiě le liáng běn shū.",
-    "es": "Él ha escrito dos libros.",
-    "fuente": "Tatoeba #427984 (es #504480)",
+    "es": "Él escribió dos libros.",
+    "fuente": "Tatoeba #427984 (es #504480), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -7099,7 +7101,7 @@
   "vigencia": "estable",
   "uso": "写字 «escribir». 这个字怎么读？ «¿cómo se lee este carácter?».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -7128,7 +7130,7 @@
   "vigencia": "estable",
   "uso": "写汉字 «escribir caracteres».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -7159,7 +7161,7 @@
   "nivel": 1,
   "pinyin": "zěnme shuō ne",
   "pinyin_habla": "zěnme shuō ne",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -7185,14 +7187,14 @@
   "registro": "neutro",
   "region": "general",
   "vigencia": "estable",
-  "uso": "Lo dicen sobre todo los extranjeros; los chinos dicen también 中文 o 普通话.",
+  "uso": "El nombre estándar del idioma (汉语拼音, HSK = 汉语水平考试). Al hablar también se dice 中文 o 普通话.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
-    "hanzi": "谁是你的汉语老师?",
+    "hanzi": "谁是你的汉语老师？",
     "pinyin": "Shéi shì nǐ de Hànyǔ lǎoshī?",
     "pinyin_habla": "Shéi shì nǐ de Hànyú lǎoshī?",
     "es": "¿Quién es tu profesor de chino?",
@@ -7216,7 +7218,7 @@
   "vigencia": "estable",
   "uso": "Muy usado al hablar también: 你会说中文吗？",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -7245,7 +7247,7 @@
   "vigencia": "estable",
   "uso": "上大学 «ir a la universidad».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -7275,7 +7277,7 @@
   "vigencia": "estable",
   "uso": "Compuesto de 大学 + 学生.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -7306,7 +7308,7 @@
   "nivel": 1,
   "pinyin": "nǐ kàn nǐ",
   "pinyin_habla": "nǐ kàn nǐ",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -7334,7 +7336,7 @@
   "vigencia": "estable",
   "uso": "上小学 «ir a la primaria».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -7363,7 +7365,7 @@
   "vigencia": "estable",
   "uso": "Niños de 6 a 12 años.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -7392,7 +7394,7 @@
   "vigencia": "estable",
   "uso": "Incluye 初中 y 高中.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -7421,7 +7423,7 @@
   "vigencia": "estable",
   "uso": "Jóvenes de 12 a 18 años.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -7450,7 +7452,7 @@
   "vigencia": "estable",
   "uso": "Forma cariñosa de hablar de niños o a niños.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -7481,7 +7483,7 @@
   "nivel": 1,
   "pinyin": "wǒ juéde ba",
   "pinyin_habla": "wǒ juéde ba",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -7509,7 +7511,7 @@
   "vigencia": "estable",
   "uso": "你多大？ «¿cuántos años tienes?» (a un adulto joven).",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -7517,8 +7519,8 @@
     "hanzi": "你的孩子多大了？",
     "pinyin": "Nǐ de háizi duō dà le?",
     "pinyin_habla": "Nǐ de háizi duō dà le?",
-    "es": "¿Cuántos años tienen vuestros hijos?",
-    "fuente": "Tatoeba #478790 (es #449921)",
+    "es": "¿Cuántos años tiene tu hijo?",
+    "fuente": "Tatoeba #478790 (es #449921), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -7538,17 +7540,17 @@
   "vigencia": "estable",
   "uso": "小王 se usa con amigos o personas más jóvenes.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
-    "hanzi": "你好！我叫小雨。",
-    "pinyin": "Nǐ hǎo! Wǒ jiào xiǎo yǔ.",
-    "pinyin_habla": "Ní hǎo! Wǒ jiào xiáo yǔ.",
-    "es": "¡Hola! Me llamo Xiǎoyǔ.",
-    "fuente": "Tatoeba #6149242 (es #6149283)",
-    "licencia": "CC BY 2.0 FR"
+    "hanzi": "我家很小。",
+    "pinyin": "Wǒ jiā hěn xiǎo.",
+    "pinyin_habla": "Wǒ jiā hén xiǎo.",
+    "es": "Mi casa es pequeña.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u23"
@@ -7567,7 +7569,7 @@
   "vigencia": "estable",
   "uso": "说汉语 «hablar chino». 他说… «él dice…».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -7596,7 +7598,7 @@
   "vigencia": "estable",
   "uso": "别说话 «no hables». No lleva objeto: no se dice 说话汉语.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -7627,7 +7629,7 @@
   "nivel": 1,
   "pinyin": "shuō ba",
   "pinyin_habla": "shuō ba",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -7655,7 +7657,7 @@
   "vigencia": "estable",
   "uso": "问老师 «preguntar al profesor». Para pedir algo se usa 请 o 要, no 问.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -7684,7 +7686,7 @@
   "vigencia": "estable",
   "uso": "没问题 «sin problema». 有问题吗？ «¿alguna pregunta?».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -7713,7 +7715,7 @@
   "vigencia": "estable",
   "uso": "Para preguntar a un desconocido: 请问，洗手间在哪儿？",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -7721,8 +7723,8 @@
     "hanzi": "请问这条路是什么路？",
     "pinyin": "Qǐngwèn zhè tiáo lù shì shénme lù?",
     "pinyin_habla": "Qǐngwèn zhè tiáo lù shì shénme lù?",
-    "es": "¿Qué calle es ésta?",
-    "fuente": "Tatoeba #392197 (es #687411)",
+    "es": "¿Qué calle es esta?",
+    "fuente": "Tatoeba #392197 (es #687411), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -7742,7 +7744,7 @@
   "vigencia": "estable",
   "uso": "Al inicio: 请坐 «siéntese». También «invitar (a comer)»: 我请你 «yo invito».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -7771,7 +7773,7 @@
   "vigencia": "estable",
   "uso": "听音乐 «escuchar música». 听说 «he oído que…».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -7802,7 +7804,7 @@
   "nivel": 1,
   "pinyin": "nǐ shuō ne",
   "pinyin_habla": "nǐ shuō ne",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -7830,7 +7832,7 @@
   "vigencia": "estable",
   "uso": "Resultado: 我听见了 «lo oí». 听 solo es «escuchar».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -7859,9 +7861,10 @@
   "funcion": "acuerdo",
   "uso": "Aceptar un pedido con buena disposición.",
   "libro": "可以",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "semilla del autor",
   "tipo": "chunk",
+  "duda": "Revisión T074: 可以 no es un equivalente «de libro» exacto de 没问题 (es permiso o aceptación). Revisar el campo libro.",
   "nivel": 1,
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -7890,7 +7893,7 @@
   "vigencia": "estable",
   "uso": "看书 «leer», 看电视 «ver la tele». También 看病 «ir al médico».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -7919,7 +7922,7 @@
   "vigencia": "estable",
   "uso": "Resultado: 我看见他了 «lo vi». 看 solo es «mirar».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -7927,8 +7930,8 @@
     "hanzi": "我今天看见他们了。",
     "pinyin": "Wǒ jīntiān kànjiàn tāmen le.",
     "pinyin_habla": "Wǒ jīntiān kànjiàn tāmen le.",
-    "es": "Los he visto hoy.",
-    "fuente": "Tatoeba #10058536 (es #10058544)",
+    "es": "Hoy los vi.",
+    "fuente": "Tatoeba #10058536 (es #10058544), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -7950,7 +7953,7 @@
   "nivel": 1,
   "pinyin": "nǐ kàn",
   "pinyin_habla": "nǐ kàn",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -7978,7 +7981,7 @@
   "vigencia": "estable",
   "uso": "Para personas, ropa y películas: 这个电影很好看.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -8007,7 +8010,7 @@
   "vigencia": "estable",
   "uso": "看电视 «ver la tele».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -8015,8 +8018,8 @@
     "hanzi": "我今天早上看了电视。",
     "pinyin": "Wǒ jīntiān zǎoshang kàn le diànshì.",
     "pinyin_habla": "Wǒ jīntiān zǎoshang kàn le diànshì.",
-    "es": "Esta mañana he visto la televisión.",
-    "fuente": "Tatoeba #389795 (es #553364)",
+    "es": "Esta mañana vi televisión.",
+    "fuente": "Tatoeba #389795 (es #553364), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -8036,7 +8039,7 @@
   "vigencia": "estable",
   "uso": "看电影 «ver una película».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -8065,7 +8068,7 @@
   "vigencia": "estable",
   "uso": "去电影院 «ir al cine».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -8094,7 +8097,7 @@
   "vigencia": "estable",
   "uso": "Para personas, ropa y lugares. Ojo con el tono neutro: piàoliang.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -8126,13 +8129,13 @@
   "nivel": 1,
   "pinyin": "ài le ài le",
   "pinyin_habla": "ài le ài le",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
     "hanzi": "这只猫太漂亮了，爱了爱了！",
-    "pinyin": "Zhè zhǐ māo tài piàoliang le, ài le ài le!",
-    "pinyin_habla": "Zhè zhǐ māo tài piàoliang le, ài le ài le!",
+    "pinyin": "Zhè zhī māo tài piàoliang le, ài le ài le!",
+    "pinyin_habla": "Zhè zhī māo tài piàoliang le, ài le ài le!",
     "es": "¡Qué gato tan bonito, me encanta!",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
@@ -8154,7 +8157,7 @@
   "vigencia": "estable",
   "uso": "Para canciones y voces: 好听的歌.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -8185,7 +8188,7 @@
   "nivel": 1,
   "pinyin": "zhēn piàoliang",
   "pinyin_habla": "zhēn piàoliang",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -8213,7 +8216,7 @@
   "vigencia": "estable",
   "uso": "你的电话是多少？ «¿cuál es tu número?».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -8221,8 +8224,8 @@
     "hanzi": "我出去的时候有人打我电话吗？",
     "pinyin": "Wǒ chūqù de shíhou yǒu rén dǎ wǒ diànhuà ma?",
     "pinyin_habla": "Wǒ chūqù de shíhou yǒu rén dá wǒ diànhuà ma?",
-    "es": "¿Me ha llamado alguien mientras estaba fuera?",
-    "fuente": "Tatoeba #333978 (es #778642)",
+    "es": "¿Me llamó alguien mientras estaba fuera?",
+    "fuente": "Tatoeba #333978 (es #778642), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -8242,7 +8245,7 @@
   "vigencia": "estable",
   "uso": "打 sirve para muchas acciones: 打电话 «llamar», 打车 «tomar taxi».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -8273,7 +8276,7 @@
   "nivel": 1,
   "pinyin": "gěi wǒ yí gè",
   "pinyin_habla": "géi wǒ yí gè",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -8293,7 +8296,7 @@
   "hanzi": "手机",
   "pinyin": "shǒujī",
   "pinyin_habla": "shǒujī",
-  "es": "celular; teléfono móvil",
+  "es": "celular",
   "literal": "mano + máquina",
   "nivel": 1,
   "registro": "neutro",
@@ -8301,7 +8304,7 @@
   "vigencia": "estable",
   "uso": "手机号 «número de celular». En China casi todo se paga con el celular.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -8309,8 +8312,8 @@
     "hanzi": "给我你的手机。",
     "pinyin": "Gěi wǒ nǐ de shǒujī.",
     "pinyin_habla": "Géi wó nǐ de shǒujī.",
-    "es": "Dame tu móvil.",
-    "fuente": "Tatoeba #5983656 (es #9469327)",
+    "es": "Dame tu celular.",
+    "fuente": "Tatoeba #5983656 (es #9469327), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -8330,7 +8333,7 @@
   "vigencia": "estable",
   "uso": "笔记本电脑 es «laptop».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -8359,7 +8362,7 @@
   "vigencia": "estable",
   "uso": "Al contestar el teléfono suena wéi, en segundo tono.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -8388,7 +8391,7 @@
   "vigencia": "estable",
   "uso": "给我 «dámelo». Como «para»: 给妈妈打电话 «llamar a mamá».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -8409,7 +8412,7 @@
   "hanzi": "开",
   "pinyin": "kāi",
   "pinyin_habla": "kāi",
-  "es": "abrir; encender; conducir",
+  "es": "abrir; encender; manejar",
   "literal": "abrir",
   "nivel": 1,
   "registro": "neutro",
@@ -8417,7 +8420,7 @@
   "vigencia": "estable",
   "uso": "开门 «abrir la puerta», 开灯 «encender la luz», 开车 «manejar».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -8435,7 +8438,7 @@
  {
   "id": "c122",
   "hanzi": "好的好的",
-  "es": "Vale, vale",
+  "es": "Ya, ya / Está bien, está bien",
   "literal": "bien (repetido)",
   "funcion": "acuerdo",
   "registro": "coloquial",
@@ -8448,14 +8451,14 @@
   "nivel": 1,
   "pinyin": "hǎo de hǎo de",
   "pinyin_habla": "hǎo de hǎo de",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
     "hanzi": "好的好的，我知道了。",
     "pinyin": "Hǎo de hǎo de, wǒ zhīdào le.",
     "pinyin_habla": "Hǎo de hǎo de, wǒ zhīdào le.",
-    "es": "Vale, vale, entendido.",
+    "es": "Ya, ya, entendido.",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -8478,7 +8481,7 @@
   "nivel": 1,
   "pinyin": "wèi, nǐ hǎo",
   "pinyin_habla": "wéi, ní hǎo",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -8495,27 +8498,27 @@
  {
   "id": "c121",
   "hanzi": "好的",
-  "es": "Vale / De acuerdo",
+  "es": "De acuerdo / Está bien",
   "literal": "bien + partícula",
   "funcion": "acuerdo",
   "registro": "neutro",
   "region": "general",
   "vigencia": "estable",
-  "uso": "La forma más común de decir «vale», en persona y en mensajes.",
+  "uso": "La forma más común de decir «de acuerdo», en persona y en mensajes.",
   "libro": "",
   "fuente": "borrador IA",
   "tipo": "chunk",
   "nivel": 1,
   "pinyin": "hǎo de",
   "pinyin_habla": "hǎo de",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
     "hanzi": "明天八点见。——好的。",
     "pinyin": "Míngtiān bā diǎn jiàn. - Hǎo de.",
     "pinyin_habla": "Míngtiān bā diǎn jiàn. - Hǎo de.",
-    "es": "Nos vemos mañana a las ocho. —Vale.",
+    "es": "Nos vemos mañana a las ocho. —Está bien.",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -8536,7 +8539,7 @@
   "vigencia": "estable",
   "uso": "Para personas y para gustos fuertes: 我爱你 «te quiero», 我爱吃饺子 «me encantan los jiaozi».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -8544,8 +8547,8 @@
     "hanzi": "认识他的人都爱他。",
     "pinyin": "Rènshi tā de rén dōu ài tā.",
     "pinyin_habla": "Rènshi tā de rén dōu ài tā.",
-    "es": "Todos los que le conocen le quieren.",
-    "fuente": "Tatoeba #777582 (es #1786078)",
+    "es": "Todos los que lo conocen lo quieren.",
+    "fuente": "Tatoeba #777582 (es #1786078), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -8565,7 +8568,7 @@
   "vigencia": "estable",
   "uso": "我喜欢你 «me gustas». Para cosas: 喜欢喝茶.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -8594,7 +8597,7 @@
   "vigencia": "estable",
   "uso": "Con erhua (wánr), típico del norte. En el sur se dice 好玩.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -8623,16 +8626,16 @@
   "vigencia": "estable",
   "uso": "唱歌 «cantar», 听歌 «escuchar música».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
-    "hanzi": "你喜欢唱歌吗？",
-    "pinyin": "Nǐ xǐhuan chàng gē ma?",
-    "pinyin_habla": "Ní xǐhuan chàng gē ma?",
-    "es": "¿Te gusta cantar?",
-    "fuente": "Tatoeba #397199 (es #569584)",
+    "hanzi": "我妹妹唱歌很好听。",
+    "pinyin": "Wǒ mèimei chàng gē hěn hǎotīng.",
+    "pinyin_habla": "Wǒ mèimei chàng gē hén hǎotīng.",
+    "es": "Mi hermana pequeña canta muy bien.",
+    "fuente": "Tatoeba #346120 (es #746373)",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -8652,17 +8655,17 @@
   "vigencia": "estable",
   "uso": "唱歌 «cantar canciones»; el karaoke (KTV) es un plan muy común.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
-    "hanzi": "我妹妹唱歌很好听。",
-    "pinyin": "Wǒ mèimei chàng gē hěn hǎotīng.",
-    "pinyin_habla": "Wǒ mèimei chàng gē hén hǎotīng.",
-    "es": "Mi hermana pequeña canta muy bien.",
-    "fuente": "Tatoeba #346120 (es #746373)",
-    "licencia": "CC BY 2.0 FR"
+    "hanzi": "我喜欢唱歌。",
+    "pinyin": "Wǒ xǐhuan chàng gē.",
+    "pinyin_habla": "Wó xǐhuan chàng gē.",
+    "es": "Me gusta cantar.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u27"
@@ -8681,20 +8684,19 @@
   "vigencia": "estable",
   "uso": "去玩儿 «ir a divertirse / de paseo». En el norte con erhua: wánr.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
-    "hanzi": "我们过去常在公园玩。",
-    "pinyin": "Wǒmen guòqù cháng zài gōngyuán wán.",
-    "pinyin_habla": "Wǒmen guòqù cháng zài gōngyuán wán.",
-    "es": "Solíamos jugar en el parque.",
-    "fuente": "Tatoeba #333434 (es #783327)",
-    "licencia": "CC BY 2.0 FR"
+    "hanzi": "孩子们在外边玩。",
+    "pinyin": "Háizimen zài wàibian wán.",
+    "pinyin_habla": "Háizimen zài wàibian wán.",
+    "es": "Los niños juegan afuera.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
-  "duda": "El ejemplo usa palabras por encima del nivel 2: 常 (3), 公园 (3).",
   "unidad": "hsk1-u27"
  },
  {
@@ -8713,7 +8715,7 @@
   "nivel": 1,
   "pinyin": "tài hǎowánr le",
   "pinyin_habla": "tài hǎowánr le",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -8741,7 +8743,7 @@
   "vigencia": "estable",
   "uso": "Para opiniones: 我觉得很好 «me parece bien».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -8770,7 +8772,7 @@
   "vigencia": "estable",
   "uso": "我想去 «quiero ir». 想你 «te extraño». 想 es más suave que 要.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -8799,14 +8801,14 @@
   "vigencia": "estable",
   "uso": "Se cuenta con 只: 一只狗.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
     "hanzi": "我有一只狗和两只猫。",
-    "pinyin": "Wǒ yǒu yì zhī gǒu hé liǎng zhǐ māo.",
-    "pinyin_habla": "Wó yǒu yì zhī gǒu hé liáng zhǐ māo.",
+    "pinyin": "Wǒ yǒu yì zhī gǒu hé liǎng zhī māo.",
+    "pinyin_habla": "Wó yǒu yì zhī gǒu hé liǎng zhī māo.",
     "es": "Tengo un perro y dos gatos.",
     "fuente": "Tatoeba #381928 (es #760156)",
     "licencia": "CC BY 2.0 FR"
@@ -8828,7 +8830,7 @@
   "vigencia": "estable",
   "uso": "Se cuenta con 只: 一只猫.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -8859,7 +8861,7 @@
   "nivel": 1,
   "pinyin": "zhēn hǎo",
   "pinyin_habla": "zhēn hǎo",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -8887,7 +8889,7 @@
   "vigencia": "estable",
   "uso": "Para animales y cosas. Al hablar se oye igual que 他 y 她.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -8916,7 +8918,7 @@
   "vigencia": "estable",
   "uso": "Poco frecuente al hablar.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -8945,14 +8947,14 @@
   "vigencia": "estable",
   "uso": "一只猫 «un gato», 一只手 «una mano». Se lee zhī.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
     "hanzi": "这只猫在吃东西。",
-    "pinyin": "Zhè zhǐ māo zài chī dōngxi.",
-    "pinyin_habla": "Zhè zhǐ māo zài chī dōngxi.",
+    "pinyin": "Zhè zhī māo zài chī dōngxi.",
+    "pinyin_habla": "Zhè zhī māo zài chī dōngxi.",
     "es": "Este gato está comiendo.",
     "fuente": "Tatoeba #1192413 (es #1204721)",
     "licencia": "CC BY 2.0 FR"
@@ -8974,7 +8976,7 @@
   "vigencia": "estable",
   "uso": "一本书 «un libro». 看书 «leer».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -8992,7 +8994,7 @@
  {
   "id": "c195",
   "hanzi": "好好好",
-  "es": "Vale, vale, vale",
+  "es": "Ya, ya, ya",
   "literal": "bien (tres veces)",
   "funcion": "acuerdo",
   "registro": "coloquial",
@@ -9005,14 +9007,14 @@
   "nivel": 1,
   "pinyin": "hǎo hǎo hǎo",
   "pinyin_habla": "háo háo hǎo",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
     "hanzi": "好好好，我知道了。",
     "pinyin": "Hǎo hǎo hǎo, wǒ zhīdào le.",
     "pinyin_habla": "Háo háo hǎo, wǒ zhīdào le.",
-    "es": "Vale, vale, ya entendí.",
+    "es": "Ya, ya, ya entendí.",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -9033,7 +9035,7 @@
   "vigencia": "estable",
   "uso": "一本书 «un libro». Se pone entre el número y el sustantivo.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -9062,7 +9064,7 @@
   "vigencia": "estable",
   "uso": "Se cuenta con 个: 一个杯子. 一杯水 es «un vaso de agua».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -9091,7 +9093,7 @@
   "vigencia": "estable",
   "uso": "买衣服 «comprar ropa». La segunda sílaba va neutra.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -9118,9 +9120,9 @@
   "registro": "neutro",
   "region": "general",
   "vigencia": "estable",
-  "uso": "Para ropa y zapatos: 穿衣服. Para gorros y gafas se usa 戴.",
+  "uso": "Para ropa y zapatos: 穿衣服. Para gorros y lentes se usa 戴.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -9144,14 +9146,14 @@
   "registro": "coloquial",
   "region": "general",
   "vigencia": "estable",
-  "uso": "Sorpresa fuerte, buena o mala. Sin connotación religiosa.",
+  "uso": "Sorpresa fuerte, buena o mala. Muy común en la calle y en redes.",
   "libro": "",
   "fuente": "borrador IA",
   "tipo": "chunk",
   "nivel": 1,
   "pinyin": "wǒ de tiān",
   "pinyin_habla": "wǒ de tiān",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -9179,7 +9181,7 @@
   "vigencia": "estable",
   "uso": "一件衣服 «una prenda», 一件事 «un asunto».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -9208,7 +9210,7 @@
   "vigencia": "estable",
   "uso": "新年快乐 «feliz año nuevo».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -9237,7 +9239,7 @@
   "vigencia": "estable",
   "uso": "很少 «muy poco». 少一个 «falta uno».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -9268,7 +9270,7 @@
   "nivel": 1,
   "pinyin": "méi shénme",
   "pinyin_habla": "méi shénme",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -9296,12 +9298,12 @@
   "vigencia": "estable",
   "uso": "Con 了: 太好了 «¡genial!», 太贵了 «¡qué caro!».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
-    "hanzi": "要做的事太多了!",
+    "hanzi": "要做的事太多了！",
     "pinyin": "Yào zuò de shì tài duō le!",
     "pinyin_habla": "Yào zuò de shì tài duō le!",
     "es": "¡Hay demasiadas cosas que hacer!",
@@ -9327,7 +9329,7 @@
   "nivel": 1,
   "pinyin": "tài hǎo le",
   "pinyin_habla": "tài hǎo le",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -9355,7 +9357,7 @@
   "vigencia": "estable",
   "uso": "今天天气怎么样？ «¿qué tal el clima hoy?».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -9384,7 +9386,7 @@
   "vigencia": "estable",
   "uso": "今天很冷. Para bebidas frías también 冰.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -9415,7 +9417,7 @@
   "nivel": 1,
   "pinyin": "hǎo lěng",
   "pinyin_habla": "háo lěng",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -9443,7 +9445,7 @@
   "vigencia": "estable",
   "uso": "今天很热. Para agua caliente: 热水.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -9472,7 +9474,7 @@
   "vigencia": "estable",
   "uso": "下雨 «llover». 大雨 «lluvia fuerte».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -9501,7 +9503,7 @@
   "vigencia": "estable",
   "uso": "下雨了 «empezó a llover». Para nieve: 下雪.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -9530,7 +9532,7 @@
   "vigencia": "estable",
   "uso": "下雪 «nevar». En Pekín nieva poco, pero hace mucho frío.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -9559,7 +9561,7 @@
   "vigencia": "estable",
   "uso": "真好 «qué bien». 真的吗？ «¿en serio?».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -9579,7 +9581,7 @@
   "hanzi": "想什么呢",
   "es": "¿En qué piensas?",
   "literal": "pensar qué + partícula",
-  "funcion": "particula",
+  "funcion": "reaccion",
   "registro": "coloquial",
   "region": "general",
   "vigencia": "estable",
@@ -9590,7 +9592,7 @@
   "nivel": 1,
   "pinyin": "xiǎng shénme ne",
   "pinyin_habla": "xiǎng shénme ne",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -9620,7 +9622,7 @@
   "nivel": 1,
   "pinyin": "xià yǔ le",
   "pinyin_habla": "xià yǔ le",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -9650,7 +9652,7 @@
   "nivel": 1,
   "pinyin": "zhēn de ma",
   "pinyin_habla": "zhēn de ma",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -9678,7 +9680,7 @@
   "vigencia": "estable",
   "uso": "Como sustantivo: 他的病 «su enfermedad». Como verbo: 他病了 «se enfermó».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -9686,8 +9688,8 @@
     "hanzi": "我不知道她病了。",
     "pinyin": "Wǒ bù zhīdào tā bìng le.",
     "pinyin_habla": "Wǒ bù zhīdào tā bìng le.",
-    "es": "No sabía que se había puesto malo.",
-    "fuente": "Tatoeba #349554 (es #743893)",
+    "es": "No sabía que ella estaba enferma.",
+    "fuente": "Tatoeba #349554 (es #743893), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -9707,7 +9709,7 @@
   "vigencia": "estable",
   "uso": "他生病了 «se enfermó».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -9736,7 +9738,7 @@
   "vigencia": "estable",
   "uso": "El paciente 去看病; el médico 给人看病.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -9767,7 +9769,7 @@
   "nivel": 1,
   "pinyin": "duō hē rè shuǐ",
   "pinyin_habla": "duō hē rè shuǐ",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -9795,7 +9797,7 @@
   "vigencia": "estable",
   "uso": "Al hablar también se dice 大夫 (dàifu) en el norte.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -9824,7 +9826,7 @@
   "vigencia": "estable",
   "uso": "去医院 «ir al hospital». En China se va al hospital también para consultas simples.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -9853,7 +9855,7 @@
   "vigencia": "estable",
   "uso": "Para la leche de soya: 豆浆.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -9882,7 +9884,7 @@
   "vigencia": "estable",
   "uso": "吃水果 «comer fruta».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -9911,7 +9913,7 @@
   "vigencia": "estable",
   "uso": "En Nochebuena se regalan manzanas (平安果) por el juego de palabras con 平安 «paz».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -9929,7 +9931,7 @@
  {
   "id": "c123",
   "hanzi": "可以可以",
-  "es": "Sí, claro / Vale",
+  "es": "Sí, claro / Está bien",
   "literal": "poder (repetido)",
   "funcion": "acuerdo",
   "registro": "coloquial",
@@ -9942,7 +9944,7 @@
   "nivel": 1,
   "pinyin": "kěyǐ kěyǐ",
   "pinyin_habla": "kéyí kéyǐ",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -9970,7 +9972,7 @@
   "vigencia": "estable",
   "uso": "番茄炒鸡蛋 «huevo con tomate» es un plato casero muy común.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -9998,7 +10000,7 @@
   "funcion": "reaccion",
   "uso": "Preguntar con interés cuando notas que algo anda mal.",
   "libro": "发生什么事了",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "semilla del autor",
   "tipo": "chunk",
   "nivel": 1,
@@ -10029,7 +10031,7 @@
   "vigencia": "estable",
   "uso": "Según el lugar puede ser hotel o restaurante grande.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -10058,7 +10060,7 @@
   "vigencia": "estable",
   "uso": "Dirigirse a un grupo: 大家好 «hola a todos».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -10086,7 +10088,7 @@
   "funcion": "reaccion",
   "uso": "Responder a una disculpa o tranquilizar. En el sur: 没事.",
   "libro": "没关系",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "semilla del autor",
   "tipo": "chunk",
   "nivel": 1,
@@ -10117,7 +10119,7 @@
   "vigencia": "estable",
   "uso": "第一 «primero», 第二天 «el segundo día / al día siguiente».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -10146,7 +10148,7 @@
   "vigencia": "estable",
   "uso": "你住在哪儿？ «¿dónde vives?».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -10175,7 +10177,7 @@
   "vigencia": "estable",
   "uso": "我正在吃饭 «justo estoy comiendo».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -10204,7 +10206,7 @@
   "vigencia": "estable",
   "uso": "有事 «tener algo que hacer». 没事 «no pasa nada».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -10235,7 +10237,7 @@
   "nivel": 1,
   "pinyin": "dàjiā hǎo",
   "pinyin_habla": "dàjiā hǎo",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -10265,7 +10267,7 @@
   "nivel": 1,
   "pinyin": "méishì méishì",
   "pinyin_habla": "méishì méishì",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -10295,7 +10297,7 @@
   "nivel": 1,
   "pinyin": "qǐng zuò",
   "pinyin_habla": "qǐng zuò",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -10325,7 +10327,7 @@
   "nivel": 1,
   "pinyin": "wǒ huí jiā le",
   "pinyin_habla": "wǒ huí jiā le",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -10353,7 +10355,7 @@
   "vigencia": "estable",
   "uso": "Disculpa seria. Para algo leve (pasar, llamar) es más natural 不好意思.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -10361,8 +10363,8 @@
     "hanzi": "对不起，我迟到了。",
     "pinyin": "Duìbuqǐ, wǒ chídào le.",
     "pinyin_habla": "Duìbuqǐ, wǒ chídào le.",
-    "es": "Lo siento, he llegado tarde.",
-    "fuente": "Tatoeba #444740 (es #742463)",
+    "es": "Lo siento, llegué tarde.",
+    "fuente": "Tatoeba #444740 (es #742463), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -10383,7 +10385,7 @@
   "vigencia": "estable",
   "uso": "Respuesta a una disculpa. Entre amigos también 没事儿.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -10414,7 +10416,7 @@
   "nivel": 1,
   "pinyin": "méi guānxi de",
   "pinyin_habla": "méi guānxi de",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -10442,7 +10444,7 @@
   "vigencia": "estable",
   "uso": "没事 «tranquilo». También «estar libre»: 我今天没事.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -10471,12 +10473,12 @@
   "vigencia": "estable",
   "uso": "对！ «¡exacto!». 对不起 «perdón». Como preposición: 对他很好 «es bueno con él».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
-    "hanzi": "你有事想对我说吗?",
+    "hanzi": "你有事想对我说吗？",
     "pinyin": "Nǐ yǒu shì xiǎng duì wǒ shuō ma?",
     "pinyin_habla": "Ní yǒu shì xiǎng duì wǒ shuō ma?",
     "es": "¿Hay algo que me quieras decir?",
@@ -10500,7 +10502,7 @@
   "vigencia": "estable",
   "uso": "Más fuerte que 很: 非常好 «buenísimo».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -10508,8 +10510,8 @@
     "hanzi": "我们都非常想你。",
     "pinyin": "Wǒmen dōu fēicháng xiǎng nǐ.",
     "pinyin_habla": "Wǒmen dōu fēicháng xiáng nǐ.",
-    "es": "Todos le echamos mucho de menos.",
-    "fuente": "Tatoeba #335821 (es #744733)",
+    "es": "Todos te extrañamos mucho.",
+    "fuente": "Tatoeba #335821 (es #744733), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -10531,7 +10533,7 @@
   "nivel": 1,
   "pinyin": "nǎlǐ nǎlǐ",
   "pinyin_habla": "nálí nálǐ",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -10559,7 +10561,7 @@
   "vigencia": "estable",
   "uso": "Delante del adjetivo casi siempre, aunque no se traduzca: 我很好 «estoy bien».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -10587,7 +10589,7 @@
   "funcion": "cortesia",
   "uso": "Disculpa leve: pasar entre la gente, llamar a alguien, rechazar algo. Para una culpa seria: 对不起.",
   "libro": "对不起",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "semilla del autor",
   "tipo": "chunk",
   "nivel_excepcion": "不好意思 es nivel 2 en el temario 2025, pero es la disculpa más frecuente en la calle; se enseña desde el principio.",
@@ -10619,7 +10621,7 @@
   "vigencia": "estable",
   "uso": "我知道 «lo sé». Para habilidades se usa 会; para personas, 认识.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -10648,7 +10650,7 @@
   "vigencia": "estable",
   "uso": "Habilidad aprendida: 我会说汉语. Probabilidad: 明天会下雨.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -10679,7 +10681,7 @@
   "nivel": 1,
   "pinyin": "hái kěyǐ",
   "pinyin_habla": "hái kéyǐ",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -10707,7 +10709,7 @@
   "vigencia": "estable",
   "uso": "Capacidad o posibilidad concreta: 你能来吗？ Para habilidades aprendidas se usa 会.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -10736,7 +10738,7 @@
   "vigencia": "estable",
   "uso": "Permiso: 我可以进来吗？ Como valoración: 还可以 «no está mal».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -10765,7 +10767,7 @@
   "vigencia": "estable",
   "uso": "吃了 «ya comí». Al final: 下雨了 «se puso a llover». Se lee le.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -10796,7 +10798,7 @@
   "nivel": 1,
   "pinyin": "méi qián le",
   "pinyin_habla": "méi qián le",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -10823,7 +10825,7 @@
   "funcion": "situacional",
   "uso": "一 se pronuncia yí antes de un cuarto tono; al hablar rápido, 下 queda casi neutro. En el norte también: 等会儿.",
   "libro": "请等一下",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "semilla del autor",
   "tipo": "chunk",
   "nivel_excepcion": "等 es nivel 2 en el temario 2025, pero 等一下 se oye a diario desde el primer día.",
@@ -10855,7 +10857,7 @@
   "vigencia": "estable",
   "uso": "再说一遍 «dilo otra vez». 再见 «adiós».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -10884,7 +10886,7 @@
   "vigencia": "estable",
   "uso": "你还在吗？ «¿sigues ahí?». 还要 «quiero más». Se lee hái (con otro sentido, huán, es «devolver»).",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -10902,7 +10904,7 @@
  {
   "id": "c127",
   "hanzi": "都可以",
-  "es": "Cualquiera me vale",
+  "es": "Cualquiera está bien",
   "literal": "todo poder",
   "funcion": "acuerdo",
   "registro": "coloquial",
@@ -10915,14 +10917,14 @@
   "nivel": 1,
   "pinyin": "dōu kěyǐ",
   "pinyin_habla": "dōu kéyǐ",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
     "hanzi": "喝茶还是喝水？——都可以。",
     "pinyin": "Hē chá háishi hē shuǐ? - Dōu kěyǐ.",
     "pinyin_habla": "Hē chá háishi hē shuǐ? - Dōu kéyǐ.",
-    "es": "¿Té o agua? —Cualquiera me vale.",
+    "es": "¿Té o agua? —Cualquiera está bien.",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -10943,7 +10945,7 @@
   "vigencia": "estable",
   "uso": "Va antes del verbo: 我也是 «yo también».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -10972,12 +10974,12 @@
   "vigencia": "estable",
   "uso": "Va antes del verbo: 我们都去 «vamos todos».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
-    "hanzi": "说汉语的人都在吗?",
+    "hanzi": "说汉语的人都在吗？",
     "pinyin": "Shuō Hànyǔ de rén dōu zài ma?",
     "pinyin_habla": "Shuō Hànyǔ de rén dōu zài ma?",
     "es": "¿Están todos los que hablan chino?",
@@ -11001,7 +11003,7 @@
   "vigencia": "estable",
   "uso": "Al final de una afirmación la convierte en pregunta: 你好吗？",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -11009,8 +11011,8 @@
     "hanzi": "我能问一些问题吗？",
     "pinyin": "Wǒ néng wèn yìxiē wèntí ma?",
     "pinyin_habla": "Wǒ néng wèn yìxiē wèntí ma?",
-    "es": "¿Puedo hacer un par de preguntas?",
-    "fuente": "Tatoeba #332979 (es #633633)",
+    "es": "¿Puedo hacerte algunas preguntas?",
+    "fuente": "Tatoeba #332979 (es #633633), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -11030,14 +11032,14 @@
   "vigencia": "estable",
   "uso": "我很好，你呢？ «Estoy bien, ¿y tú?». 他在看书呢 «está leyendo».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
     "hanzi": "是的，我是小雨，你呢？",
-    "pinyin": "Shì de, wǒ shì xiǎo yǔ, nǐ ne?",
-    "pinyin_habla": "Shì de, wǒ shì xiáo yǔ, nǐ ne?",
+    "pinyin": "Shì de, wǒ shì Xiǎoyǔ, nǐ ne?",
+    "pinyin_habla": "Shì de, wǒ shì Xiáoyǔ, nǐ ne?",
     "es": "Sí, soy Xiǎoyǔ, ¿y tú?",
     "fuente": "Tatoeba #6142041 (es #6145981)",
     "licencia": "CC BY 2.0 FR"
@@ -11059,7 +11061,7 @@
   "vigencia": "estable",
   "uso": "Al final de la frase: 走吧 «vamos», 你是老师吧？ «eres profesor, ¿no?». Suaviza órdenes.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -11077,7 +11079,7 @@
  {
   "id": "c120",
   "hanzi": "那好吧",
-  "es": "Bueno, vale (qué remedio)",
+  "es": "Bueno, está bien (qué remedio)",
   "literal": "entonces bien + partícula",
   "funcion": "acuerdo",
   "registro": "coloquial",
@@ -11090,14 +11092,14 @@
   "nivel": 1,
   "pinyin": "nà hǎo ba",
   "pinyin_habla": "nà hǎo ba",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
     "hanzi": "你今天没时间？那好吧。",
     "pinyin": "Nǐ jīntiān méi shíjiān? Nà hǎo ba.",
     "pinyin_habla": "Nǐ jīntiān méi shíjiān? Nà hǎo ba.",
-    "es": "¿Hoy no tienes tiempo? Bueno, vale.",
+    "es": "¿Hoy no tienes tiempo? Bueno, está bien.",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -11118,7 +11120,7 @@
   "vigencia": "estable",
   "uso": "我的书 «mi libro», 好吃的菜 «comida rica». Se pronuncia de, sin tono.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -11126,8 +11128,8 @@
     "hanzi": "你的妈妈会开车吗？",
     "pinyin": "Nǐ de māma huì kāichē ma?",
     "pinyin_habla": "Nǐ de māma huì kāichē ma?",
-    "es": "¿Tu madre sabe conducir?",
-    "fuente": "Tatoeba #332715 (es #855028)",
+    "es": "¿Tu mamá sabe manejar?",
+    "fuente": "Tatoeba #332715 (es #855028), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -11143,10 +11145,10 @@
   "registro": "neutro",
   "region": "general",
   "vigencia": "estable",
-  "funcion": "particula",
+  "funcion": "acuerdo",
   "uso": "Aceptar sin muchas ganas. Compáralo con 好的, que es un sí normal y dispuesto.",
   "libro": "好的",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "semilla del autor",
   "tipo": "chunk",
   "nivel": 1,
@@ -11177,7 +11179,7 @@
   "vigencia": "estable",
   "uso": "一半 «la mitad». Con horas se usa 半: 三点半.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -11206,7 +11208,7 @@
   "vigencia": "estable",
   "uso": "Tras el verbo suaviza: 等一下 «espera un momento», 看一下 «echa un vistazo».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -11235,7 +11237,7 @@
   "vigencia": "estable",
   "uso": "Tras el verbo o adjetivo: 便宜一点儿 «un poco más barato». En el sur sin erhua: 一点.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -11265,7 +11267,7 @@
   "vigencia": "estable",
   "uso": "买一些水果 «comprar algo de fruta».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -11294,7 +11296,7 @@
   "vigencia": "estable",
   "uso": "有的人喜欢… «a algunos les gusta…».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -11323,7 +11325,7 @@
   "vigencia": "estable",
   "uso": "有些人 «algunas personas». También «un poco»: 有些累.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -11352,7 +11354,7 @@
   "vigencia": "estable",
   "uso": "Delante de adjetivos, casi siempre con sentido negativo: 有点儿贵 «algo caro».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -11380,7 +11382,7 @@
   "funcion": "particula",
   "uso": "吧 convierte la orden en una sugerencia amable.",
   "libro": "我们走",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "semilla del autor",
   "tipo": "chunk",
   "nivel_excepcion": "走 es nivel 2 en el temario 2025; 走吧 es de uso diario y muy útil desde el principio.",
@@ -11412,7 +11414,7 @@
   "vigencia": "estable",
   "uso": "男人, 男生. En los baños: 男.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -11441,7 +11443,7 @@
   "vigencia": "estable",
   "uso": "女人, 女生. En los baños: 女.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -11449,8 +11451,8 @@
     "hanzi": "这个女孩子在喝茶。",
     "pinyin": "Zhège nǚ háizi zài hē chá.",
     "pinyin_habla": "Zhèige nǚ háizi zài hē chá.",
-    "es": "La niña bebe el té.",
-    "fuente": "Tatoeba #1130853 (es #1131474)",
+    "es": "La niña está tomando té.",
+    "fuente": "Tatoeba #1130853 (es #1131474), traducción adaptada",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -11472,7 +11474,7 @@
   "nivel": 1,
   "pinyin": "wǒ qǐng nǐ",
   "pinyin_habla": "wó qíng nǐ",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -11500,7 +11502,7 @@
   "vigencia": "estable",
   "uso": "Se abrevia en chats como 男朋友 → 男友.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -11529,7 +11531,7 @@
   "vigencia": "estable",
   "uso": "Se abrevia en chats como 女友.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -11558,7 +11560,7 @@
   "vigencia": "estable",
   "uso": "La segunda sílaba va neutra: péngyou.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -11587,7 +11589,7 @@
   "vigencia": "estable",
   "uso": "明天见 «nos vemos mañana». 见朋友 «quedar con amigos».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -11618,7 +11620,7 @@
   "nivel": 1,
   "pinyin": "chī shénme",
   "pinyin_habla": "chī shénme",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -11646,7 +11648,7 @@
   "vigencia": "estable",
   "uso": "怎么走？ «¿cómo se llega?». 你怎么了？ «¿qué te pasa?».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -11675,7 +11677,7 @@
   "vigencia": "estable",
   "uso": "这个怎么样？ «¿qué tal este?».",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -11704,7 +11706,7 @@
   "vigencia": "estable",
   "uso": "Al hablar se dice shéi; shuí es una variante.",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -11733,7 +11735,7 @@
   "vigencia": "estable",
   "uso": "Une sustantivos: 我和你 «tú y yo». No se usa para unir frases (no es «y» de «y luego»).",
   "libro": "",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
@@ -11751,7 +11753,7 @@
  {
   "id": "c197",
   "hanzi": "好的呢",
-  "es": "¡Vale! (tono amable)",
+  "es": "¡Listo! (tono amable)",
   "literal": "bien + partícula + partícula",
   "funcion": "acuerdo",
   "registro": "internet",
@@ -11765,14 +11767,14 @@
   "nivel": 1,
   "pinyin": "hǎo de ne",
   "pinyin_habla": "hǎo de ne",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
     "hanzi": "好的呢，明天见！",
     "pinyin": "Hǎo de ne, míngtiān jiàn!",
     "pinyin_habla": "Hǎo de ne, míngtiān jiàn!",
-    "es": "¡Vale! ¡Hasta mañana!",
+    "es": "¡Listo! ¡Hasta mañana!",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -11795,7 +11797,7 @@
   "nivel": 1,
   "pinyin": "shì de",
   "pinyin_habla": "shì de",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -11825,7 +11827,7 @@
   "nivel": 1,
   "pinyin": "xièxie nǐ",
   "pinyin_habla": "xièxie nǐ",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -11842,7 +11844,7 @@
  {
   "id": "c191",
   "hanzi": "开车去",
-  "es": "Ir en coche",
+  "es": "Ir en auto",
   "literal": "manejar ir",
   "funcion": "situacional",
   "registro": "neutro",
@@ -11855,14 +11857,14 @@
   "nivel": 1,
   "pinyin": "kāichē qù",
   "pinyin_habla": "kāichē qù",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
     "hanzi": "我们开车去吧。",
     "pinyin": "Wǒmen kāichē qù ba.",
     "pinyin_habla": "Wǒmen kāichē qù ba.",
-    "es": "Vamos en coche.",
+    "es": "Vamos en auto.",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -11885,7 +11887,7 @@
   "nivel": 1,
   "pinyin": "búyào zhège",
   "pinyin_habla": "búyào zhèige",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -11915,7 +11917,7 @@
   "nivel": 1,
   "pinyin": "nǐ hǎo ma",
   "pinyin_habla": "ní hǎo ma",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
@@ -11945,7 +11947,7 @@
   "nivel": 1,
   "pinyin": "míngtiān jiàn",
   "pinyin_habla": "míngtiān jiàn",
-  "estado": "borrador-ia",
+  "estado": "revisado-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
