@@ -76,7 +76,9 @@ export const createOnboardingService = (deps: {
       return decision;
     }
     if (decision === 'in_app' || plan === null) return decision;
-    const result = await reminders.schedule(plan.time, reminderText(plan), { fromTomorrow: completed });
+    // La hora elegida en Ajustes manda; si no hay, la del plan de la bienvenida (data-model §2).
+    const time = (await settings.get(learnerId)).reminderTime ?? plan.time;
+    const result = await reminders.schedule(time, reminderText(plan), { fromTomorrow: completed });
     if (!result.ok) return result.error === 'unsupported' ? 'in_app' : 'explain_permission';
     return decision;
   };

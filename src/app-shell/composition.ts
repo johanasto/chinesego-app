@@ -7,10 +7,12 @@ import {
   createItemQuery,
   createOnboardingService,
   createPaceService,
+  createSettingsService,
   createStudyService,
   skipReminderOnCompletion,
   type ItemQuery,
   type OnboardingService,
+  type SettingsService,
   type PaceService,
   type StudyEvents,
   type StudyService,
@@ -55,6 +57,7 @@ export type AppServices = {
   readonly pace: PaceService;
   readonly reminders: ReminderPort;
   readonly onboarding: OnboardingService;
+  readonly settings: SettingsService;
   readonly progress: ProgressService;
 };
 
@@ -89,6 +92,13 @@ export const composeServices = (infra: Infrastructure): AppServices => {
     reminders: infra.reminders,
     study,
   });
+  const settingsService = createSettingsService({
+    settings,
+    content: infra.content,
+    cards,
+    study,
+    refreshReminder: onboarding.refreshReminder,
+  });
   skipReminderOnCompletion(events, infra.reminders);
   const progressRepository = createSqliteProgressRepository(infra.db);
   trackProgress(events, { progress: progressRepository, content: infra.content });
@@ -103,6 +113,7 @@ export const composeServices = (infra: Infrastructure): AppServices => {
     items,
     pace,
     onboarding,
+    settings: settingsService,
     progress,
   };
 };
