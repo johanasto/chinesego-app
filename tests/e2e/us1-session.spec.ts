@@ -25,9 +25,14 @@ const answerOne = async (page: Page) => {
     await page.getByRole('button', { name: 'Continuar' }).click();
   }
   // 10 s: con todas las pruebas en paralelo, el último paso (ir a "fin") a veces tarda más de 5 s.
-  await expect
-    .poll(async () => (page.url().endsWith('/sesion/fin') ? Infinity : (await progress(page)).current), { timeout: 10_000 })
-    .toBeGreaterThan(before);
+  // Cada lectura del contador espera como mucho 0,5 s: si la página pasa a "fin" justo
+  // mientras se lee, el contador desaparece y la lectura no debe quedarse esperando.
+  const current = async () => {
+    if (page.url().endsWith('/sesion/fin')) return Infinity;
+    const text = await page.getByText(/^\d+ de \d+$/).textContent({ timeout: 500 }).catch(() => null);
+    return text ? Number(text.split(' de ')[0]) : before;
+  };
+  await expect.poll(current, { timeout: 10_000 }).toBeGreaterThan(before);
 };
 
 test('sesión completa sin conexión, con guardar y salir a mitad y retomar', async ({ page, context }) => {
