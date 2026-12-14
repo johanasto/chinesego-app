@@ -158,3 +158,17 @@ def test_usable_pairs_drop_traditional_latin_and_unknown_names():
 
 def test_parse_rejected():
     assert b.parse_rejected("# id | palabra | motivo\n4147188|超市|frase incompleta\n") == {4147188}
+
+
+# --- Dentro de cada unidad, lo coloquial va repartido (RF-03.1: la proporción se nota cada día) ---
+def test_interleave_spreads_colloquial_items_and_keeps_order():
+    ids = ["w1", "w2", "w3", "w4", "w5", "w6", "w7", "w8", "c1", "c2"]
+    out = b.interleave(ids, lambda i: i.startswith("c"))
+    assert sorted(out) == sorted(ids)
+    assert [i for i in out if i.startswith("w")] == ["w1", "w2", "w3", "w4", "w5", "w6", "w7", "w8"]
+    assert out.index("c1") < 5 <= out.index("c2")  # uno en cada mitad
+    assert out.index("c1") < out.index("c2")
+
+
+def test_interleave_without_colloquial_items_changes_nothing():
+    assert b.interleave(["a", "b"], lambda i: False) == ["a", "b"]

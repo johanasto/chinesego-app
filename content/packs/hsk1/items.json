@@ -87,6 +87,38 @@
   "unidad": "hsk1-u01"
  },
  {
+  "id": "c199",
+  "hanzi": "拜拜",
+  "es": "¡Chao!",
+  "literal": "(del inglés bye-bye)",
+  "funcion": "cortesia",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Despedida informal muy común, también en mensajes (88).",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel_excepcion": "拜拜 no está en el temario, pero es la despedida informal más usada; se enseña junto a 再见.",
+  "duda": "Pronunciación: el generador da bàibài; en la calle se oye sobre todo báibái o bāibāi. Confirmar cuál se graba.",
+  "nivel": 1,
+  "pinyin": "bài bài",
+  "pinyin_habla": "bài bài",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "拜拜，明天见！",
+    "pinyin": "Bài bài, míngtiān jiàn!",
+    "pinyin_habla": "Bài bài, míngtiān jiàn!",
+    "es": "¡Chao, hasta mañana!",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u01"
+ },
+ {
   "id": "w221",
   "tipo": "palabra",
   "hanzi": "我",
@@ -232,6 +264,36 @@
   "unidad": "hsk1-u01"
  },
  {
+  "id": "c003",
+  "hanzi": "对对对",
+  "pinyin": "duì duì duì",
+  "pinyin_habla": "duì duì duì",
+  "es": "Sí, sí, exacto",
+  "literal": "correcto correcto correcto",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "funcion": "muletilla",
+  "uso": "Mostrar que sigues la conversación. Se dice rápido y bajando el tono.",
+  "libro": "对",
+  "estado": "borrador-ia",
+  "fuente": "semilla del autor",
+  "tipo": "chunk",
+  "nivel": 1,
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "对对对，我也想去。",
+    "pinyin": "Duì duì duì, wǒ yě xiǎng qù.",
+    "pinyin_habla": "Duì duì duì, wó yé xiǎng qù.",
+    "es": "Sí, sí, yo también quiero ir.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u01"
+ },
+ {
   "id": "w271",
   "tipo": "palabra",
   "hanzi": "再见",
@@ -254,38 +316,6 @@
     "pinyin": "Lǎoshī, zàijiàn!",
     "pinyin_habla": "Lǎoshī, zàijiàn!",
     "es": "¡Adiós, profesor!",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u01"
- },
- {
-  "id": "c199",
-  "hanzi": "拜拜",
-  "es": "¡Chao!",
-  "literal": "(del inglés bye-bye)",
-  "funcion": "cortesia",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Despedida informal muy común, también en mensajes (88).",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel_excepcion": "拜拜 no está en el temario, pero es la despedida informal más usada; se enseña junto a 再见.",
-  "duda": "Pronunciación: el generador da bàibài; en la calle se oye sobre todo báibái o bāibāi. Confirmar cuál se graba.",
-  "nivel": 1,
-  "pinyin": "bài bài",
-  "pinyin_habla": "bài bài",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "拜拜，明天见！",
-    "pinyin": "Bài bài, míngtiān jiàn!",
-    "pinyin_habla": "Bài bài, míngtiān jiàn!",
-    "es": "¡Chao, hasta mañana!",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -405,6 +435,36 @@
     "es": "¿Tenéis alguna pregunta?",
     "fuente": "Tatoeba #1953326 (es #1970677)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u02"
+ },
+ {
+  "id": "c102",
+  "hanzi": "是吗",
+  "es": "¿Ah, sí?",
+  "literal": "ser + partícula de pregunta",
+  "funcion": "reaccion",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Reacción a una noticia: muestra interés, no duda. Con tono bajo suena a «ah, mira».",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "shì ma",
+  "pinyin_habla": "shì ma",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "是吗？我不知道。",
+    "pinyin": "Shì ma? Wǒ bù zhīdào.",
+    "pinyin_habla": "Shì ma? Wǒ bù zhīdào.",
+    "es": "¿Ah, sí? No lo sabía.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u02"
@@ -555,6 +615,36 @@
   "unidad": "hsk1-u02"
  },
  {
+  "id": "c107",
+  "hanzi": "不会吧",
+  "es": "¡No puede ser!",
+  "literal": "no + poder + partícula",
+  "funcion": "reaccion",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Incredulidad ante algo inesperado, normalmente malo.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "bú huì ba",
+  "pinyin_habla": "bú huì ba",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "不会吧，他没来？",
+    "pinyin": "Bú huì ba, tā méi lái?",
+    "pinyin_habla": "Bú huì ba, tā méi lái?",
+    "es": "¡No puede ser! ¿No vino?",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u02"
+ },
+ {
   "id": "c129",
   "hanzi": "你呢",
   "es": "¿Y tú?",
@@ -608,66 +698,6 @@
     "pinyin": "Wǒ hěn hǎo, nǐ ne?",
     "pinyin_habla": "Wó hén hǎo, nǐ ne?",
     "es": "Estoy bien, ¿y tú?",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u02"
- },
- {
-  "id": "c184",
-  "hanzi": "你好吗",
-  "es": "¿Cómo estás?",
-  "literal": "tú bien + pregunta",
-  "funcion": "cortesia",
-  "registro": "estandar",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Muy de libro: los chinos rara vez lo usan como saludo; prefieren 最近怎么样？ o 吃了吗？.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "nǐ hǎo ma",
-  "pinyin_habla": "ní hǎo ma",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "你好吗？——我很好，谢谢。",
-    "pinyin": "Nǐ hǎo ma? - Wǒ hěn hǎo, xièxie.",
-    "pinyin_habla": "Ní hǎo ma? - Wó hén hǎo, xièxie.",
-    "es": "¿Cómo estás? —Muy bien, gracias.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u02"
- },
- {
-  "id": "c102",
-  "hanzi": "是吗",
-  "es": "¿Ah, sí?",
-  "literal": "ser + partícula de pregunta",
-  "funcion": "reaccion",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Reacción a una noticia: muestra interés, no duda. Con tono bajo suena a «ah, mira».",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "shì ma",
-  "pinyin_habla": "shì ma",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "是吗？我不知道。",
-    "pinyin": "Shì ma? Wǒ bù zhīdào.",
-    "pinyin_habla": "Shì ma? Wǒ bù zhīdào.",
-    "es": "¿Ah, sí? No lo sabía.",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -757,6 +787,36 @@
     "es": "¿Conoces su nombre?",
     "fuente": "Tatoeba #1528449 (es #1832243)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u03"
+ },
+ {
+  "id": "c005",
+  "hanzi": "那个",
+  "pinyin": "nàge",
+  "pinyin_habla": "nèige",
+  "es": "Este… (para ganar tiempo)",
+  "literal": "ese",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "funcion": "muletilla",
+  "uso": "Al hablar se pronuncia nèige y se alarga mientras piensas. También 这个 (zhèige).",
+  "libro": "",
+  "estado": "borrador-ia",
+  "fuente": "semilla del autor",
+  "tipo": "chunk",
+  "nivel": 1,
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "那个……你叫什么名字？",
+    "pinyin": "Nàge… nǐ jiào shénme míngzi?",
+    "pinyin_habla": "Nèige… nǐ jiào shénme míngzi?",
+    "es": "Este… ¿cómo te llamas?",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u03"
@@ -907,6 +967,36 @@
   "unidad": "hsk1-u03"
  },
  {
+  "id": "c128",
+  "hanzi": "对了",
+  "es": "¡Ah, por cierto!",
+  "literal": "correcto + 了",
+  "funcion": "conector",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Para cambiar de tema cuando te acuerdas de algo.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "duì le",
+  "pinyin_habla": "duì le",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "对了，你明天有时间吗？",
+    "pinyin": "Duì le, nǐ míngtiān yǒu shíjiān ma?",
+    "pinyin_habla": "Duì le, nǐ míngtiān yǒu shíjiān ma?",
+    "es": "Por cierto, ¿mañana tienes tiempo?",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u03"
+ },
+ {
   "id": "w171",
   "tipo": "palabra",
   "hanzi": "认识",
@@ -959,36 +1049,6 @@
     "pinyin": "Wǒ jiào Lǐ Míng, rènshi nǐ hěn gāoxìng.",
     "pinyin_habla": "Wǒ jiào Lǐ Míng, rènshi ní hěn gāoxìng.",
     "es": "Me llamo Li Ming, encantado de conocerte.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u03"
- },
- {
-  "id": "c005",
-  "hanzi": "那个",
-  "pinyin": "nàge",
-  "pinyin_habla": "nèige",
-  "es": "Este… (para ganar tiempo)",
-  "literal": "ese",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "funcion": "muletilla",
-  "uso": "Al hablar se pronuncia nèige y se alarga mientras piensas. También 这个 (zhèige).",
-  "libro": "",
-  "estado": "borrador-ia",
-  "fuente": "semilla del autor",
-  "tipo": "chunk",
-  "nivel": 1,
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "那个……你叫什么名字？",
-    "pinyin": "Nàge… nǐ jiào shénme míngzi?",
-    "pinyin_habla": "Nèige… nǐ jiào shénme míngzi?",
-    "es": "Este… ¿cómo te llamas?",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -1078,6 +1138,36 @@
     "es": "Los tres somos estudiantes.",
     "fuente": "Tatoeba #410489 (es #539379)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u04"
+ },
+ {
+  "id": "c130",
+  "hanzi": "对吧",
+  "es": "¿Verdad?",
+  "literal": "correcto + partícula",
+  "funcion": "particula",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Al final de una frase para pedir que te den la razón.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "duì ba",
+  "pinyin_habla": "duì ba",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "你是中国人，对吧？",
+    "pinyin": "Nǐ shì Zhōngguó rén, duì ba?",
+    "pinyin_habla": "Nǐ shì Zhōngguó rén, duì ba?",
+    "es": "Eres chino, ¿verdad?",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u04"
@@ -1228,6 +1318,36 @@
   "unidad": "hsk1-u04"
  },
  {
+  "id": "c106",
+  "hanzi": "天哪",
+  "es": "¡Madre mía!",
+  "literal": "cielo + partícula",
+  "funcion": "reaccion",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Como 我的天, un poco más dramático. También se escribe 天啊.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "tiān nǎ",
+  "pinyin_habla": "tiān nǎ",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "天哪，九点了！",
+    "pinyin": "Tiān nǎ, jiǔ diǎn le!",
+    "pinyin_habla": "Tiān nǎ, jiú diǎn le!",
+    "es": "¡Madre mía, ya son las nueve!",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u04"
+ },
+ {
   "id": "w095",
   "tipo": "palabra",
   "hanzi": "九",
@@ -1286,36 +1406,6 @@
   "unidad": "hsk1-u04"
  },
  {
-  "id": "c130",
-  "hanzi": "对吧",
-  "es": "¿Verdad?",
-  "literal": "correcto + partícula",
-  "funcion": "particula",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Al final de una frase para pedir que te den la razón.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "duì ba",
-  "pinyin_habla": "duì ba",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "你是中国人，对吧？",
-    "pinyin": "Nǐ shì Zhōngguó rén, duì ba?",
-    "pinyin_habla": "Nǐ shì Zhōngguó rén, duì ba?",
-    "es": "Eres chino, ¿verdad?",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u04"
- },
- {
   "id": "w112",
   "tipo": "palabra",
   "hanzi": "零",
@@ -1369,6 +1459,37 @@
     "es": "Hace dos años fui a China.",
     "fuente": "Tatoeba #1415875 (es #853478)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u05"
+ },
+ {
+  "id": "c190",
+  "hanzi": "多大了",
+  "es": "¿Cuántos años tienes?",
+  "literal": "cuánto grande + 了",
+  "funcion": "situacional",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Pregunta normal en China, incluso a desconocidos. A niños: 几岁了？; a mayores: 多大年纪？.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "duda": "多大年纪 (en el uso) es de nivel superior: solo se menciona.",
+  "nivel": 1,
+  "pinyin": "duō dà le",
+  "pinyin_habla": "duō dà le",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "你孩子多大了？",
+    "pinyin": "Nǐ háizi duō dà le?",
+    "pinyin_habla": "Nǐ háizi duō dà le?",
+    "es": "¿Cuántos años tiene tu hijo?",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u05"
@@ -1491,6 +1612,36 @@
   "unidad": "hsk1-u05"
  },
  {
+  "id": "c189",
+  "hanzi": "不知道",
+  "es": "Ni idea / No sé",
+  "literal": "no saber",
+  "funcion": "reaccion",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Respuesta corta. Con 我 delante es más completa: 我不知道.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "bù zhīdào",
+  "pinyin_habla": "bù zhīdào",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "他去哪儿了？——不知道。",
+    "pinyin": "Tā qù nǎr le? - Bù zhīdào.",
+    "pinyin_habla": "Tā qù nǎr le? - Bù zhīdào.",
+    "es": "¿A dónde fue? —Ni idea.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u05"
+ },
+ {
   "id": "w060",
   "tipo": "palabra",
   "hanzi": "个",
@@ -1544,67 +1695,6 @@
     "es": "El mes pasado llovió mucho.",
     "fuente": "Tatoeba #426336 (es #572210)",
     "licencia": "CC BY 2.0 FR"
-   }
-  ],
-  "unidad": "hsk1-u05"
- },
- {
-  "id": "c190",
-  "hanzi": "多大了",
-  "es": "¿Cuántos años tienes?",
-  "literal": "cuánto grande + 了",
-  "funcion": "situacional",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Pregunta normal en China, incluso a desconocidos. A niños: 几岁了？; a mayores: 多大年纪？.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "duda": "多大年纪 (en el uso) es de nivel superior: solo se menciona.",
-  "nivel": 1,
-  "pinyin": "duō dà le",
-  "pinyin_habla": "duō dà le",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "你孩子多大了？",
-    "pinyin": "Nǐ háizi duō dà le?",
-    "pinyin_habla": "Nǐ háizi duō dà le?",
-    "es": "¿Cuántos años tiene tu hijo?",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u05"
- },
- {
-  "id": "c189",
-  "hanzi": "不知道",
-  "es": "Ni idea / No sé",
-  "literal": "no saber",
-  "funcion": "reaccion",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Respuesta corta. Con 我 delante es más completa: 我不知道.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "bù zhīdào",
-  "pinyin_habla": "bù zhīdào",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "他去哪儿了？——不知道。",
-    "pinyin": "Tā qù nǎr le? - Bù zhīdào.",
-    "pinyin_habla": "Tā qù nǎr le? - Bù zhīdào.",
-    "es": "¿A dónde fue? —Ni idea.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u05"
@@ -1692,6 +1782,36 @@
     "es": "Es amigo de mi hermano.",
     "fuente": "Tatoeba #2029456 (es #2031399)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u06"
+ },
+ {
+  "id": "c131",
+  "hanzi": "是吧",
+  "es": "¿No? / ¿A que sí?",
+  "literal": "ser + partícula",
+  "funcion": "particula",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Como 对吧, más suave.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "shì ba",
+  "pinyin_habla": "shì ba",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "这个很好吃，是吧？",
+    "pinyin": "Zhège hěn hǎochī, shì ba?",
+    "pinyin_habla": "Zhèige hén hǎochī, shì ba?",
+    "es": "Esto está rico, ¿a que sí?",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u06"
@@ -1842,6 +1962,36 @@
   "unidad": "hsk1-u06"
  },
  {
+  "id": "c137",
+  "hanzi": "好不好",
+  "es": "¿Vale? / ¿Sí?",
+  "literal": "bueno no bueno",
+  "funcion": "particula",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Al final de una propuesta para pedir acuerdo con cariño.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "hǎo bù hǎo",
+  "pinyin_habla": "hǎo bù hǎo",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "我们去吃饺子，好不好？",
+    "pinyin": "Wǒmen qù chī jiǎozi, hǎo bù hǎo?",
+    "pinyin_habla": "Wǒmen qù chī jiǎozi, hǎo bù hǎo?",
+    "es": "Vamos a comer jiaozi, ¿vale?",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u06"
+ },
+ {
   "id": "w068",
   "tipo": "palabra",
   "hanzi": "孩子",
@@ -1895,36 +2045,6 @@
     "es": "Es para mi familia.",
     "fuente": "Tatoeba #406692 (es #430903)",
     "licencia": "CC BY 2.0 FR"
-   }
-  ],
-  "unidad": "hsk1-u06"
- },
- {
-  "id": "c131",
-  "hanzi": "是吧",
-  "es": "¿No? / ¿A que sí?",
-  "literal": "ser + partícula",
-  "funcion": "particula",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Como 对吧, más suave.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "shì ba",
-  "pinyin_habla": "shì ba",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "这个很好吃，是吧？",
-    "pinyin": "Zhège hěn hǎochī, shì ba?",
-    "pinyin_habla": "Zhèige hén hǎochī, shì ba?",
-    "es": "Esto está rico, ¿a que sí?",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u06"
@@ -2012,6 +2132,36 @@
     "es": "Mi hermana no dijo \"Hola\".",
     "fuente": "Tatoeba #510903 (es #614753)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u07"
+ },
+ {
+  "id": "c138",
+  "hanzi": "是不是",
+  "es": "¿No es así?",
+  "literal": "ser no ser",
+  "funcion": "particula",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Pregunta de confirmación; puede ir al final o en medio: 你是不是累了？",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "shì bú shì",
+  "pinyin_habla": "shì bú shì",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "你是不是病了？",
+    "pinyin": "Nǐ shì bú shì bìng le?",
+    "pinyin_habla": "Nǐ shì bú shì bìng le?",
+    "es": "¿No estarás enfermo?",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u07"
@@ -2162,6 +2312,36 @@
   "unidad": "hsk1-u07"
  },
  {
+  "id": "c134",
+  "hanzi": "去吧",
+  "es": "Anda, ve",
+  "literal": "ir + partícula",
+  "funcion": "particula",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Anima a alguien a ir, o le da permiso.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "qù ba",
+  "pinyin_habla": "qù ba",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "你想去？去吧！",
+    "pinyin": "Nǐ xiǎng qù? Qù ba!",
+    "pinyin_habla": "Ní xiǎng qù? Qù ba!",
+    "es": "¿Quieres ir? ¡Anda, ve!",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u07"
+ },
+ {
   "id": "c141",
   "hanzi": "回家吧",
   "es": "Vámonos a casa",
@@ -2185,36 +2365,6 @@
     "pinyin": "Tài wǎn le, huí jiā ba.",
     "pinyin_habla": "Tài wǎn le, huí jiā ba.",
     "es": "Ya es tarde, vámonos a casa.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u07"
- },
- {
-  "id": "c138",
-  "hanzi": "是不是",
-  "es": "¿No es así?",
-  "literal": "ser no ser",
-  "funcion": "particula",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Pregunta de confirmación; puede ir al final o en medio: 你是不是累了？",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "shì bú shì",
-  "pinyin_habla": "shì bú shì",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "你是不是病了？",
-    "pinyin": "Nǐ shì bú shì bìng le?",
-    "pinyin_habla": "Nǐ shì bú shì bìng le?",
-    "es": "¿No estarás enfermo?",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -2305,6 +2455,36 @@
     "es": "La niña bebe el té.",
     "fuente": "Tatoeba #1130853 (es #1131474)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u08"
+ },
+ {
+  "id": "c140",
+  "hanzi": "吃吧",
+  "es": "Come, come",
+  "literal": "comer + partícula",
+  "funcion": "particula",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Para ofrecer comida. Los anfitriones lo repiten mucho: 多吃点儿.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "chī ba",
+  "pinyin_habla": "chī ba",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "饭好了，吃吧！",
+    "pinyin": "Fàn hǎo le, chī ba!",
+    "pinyin_habla": "Fàn hǎo le, chī ba!",
+    "es": "La comida está lista, ¡a comer!",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u08"
@@ -2426,6 +2606,36 @@
   "unidad": "hsk1-u08"
  },
  {
+  "id": "c112",
+  "hanzi": "太好吃了",
+  "es": "¡Está buenísimo!",
+  "literal": "demasiado sabroso + 了",
+  "funcion": "reaccion",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Elogio a la comida; a quien cocinó le encanta oírlo.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "tài hǎochī le",
+  "pinyin_habla": "tài hǎochī le",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "妈妈做的饺子太好吃了！",
+    "pinyin": "Māma zuò de jiǎozi tài hǎochī le!",
+    "pinyin_habla": "Māma zuò de jiǎozi tài hǎochī le!",
+    "es": "¡Los jiaozi de mamá están buenísimos!",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u08"
+ },
+ {
   "id": "w192",
   "tipo": "palabra",
   "hanzi": "水",
@@ -2484,96 +2694,6 @@
   "unidad": "hsk1-u08"
  },
  {
-  "id": "c140",
-  "hanzi": "吃吧",
-  "es": "Come, come",
-  "literal": "comer + partícula",
-  "funcion": "particula",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Para ofrecer comida. Los anfitriones lo repiten mucho: 多吃点儿.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "chī ba",
-  "pinyin_habla": "chī ba",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "饭好了，吃吧！",
-    "pinyin": "Fàn hǎo le, chī ba!",
-    "pinyin_habla": "Fàn hǎo le, chī ba!",
-    "es": "La comida está lista, ¡a comer!",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u08"
- },
- {
-  "id": "c112",
-  "hanzi": "太好吃了",
-  "es": "¡Está buenísimo!",
-  "literal": "demasiado sabroso + 了",
-  "funcion": "reaccion",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Elogio a la comida; a quien cocinó le encanta oírlo.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "tài hǎochī le",
-  "pinyin_habla": "tài hǎochī le",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "妈妈做的饺子太好吃了！",
-    "pinyin": "Māma zuò de jiǎozi tài hǎochī le!",
-    "pinyin_habla": "Māma zuò de jiǎozi tài hǎochī le!",
-    "es": "¡Los jiaozi de mamá están buenísimos!",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u08"
- },
- {
-  "id": "c174",
-  "hanzi": "吃什么",
-  "es": "¿Qué comemos?",
-  "literal": "comer qué",
-  "funcion": "situacional",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "La gran pregunta de cada día. También 中午吃什么？.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "chī shénme",
-  "pinyin_habla": "chī shénme",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "我们中午吃什么？",
-    "pinyin": "Wǒmen zhōngwǔ chī shénme?",
-    "pinyin_habla": "Wǒmen zhōngwǔ chī shénme?",
-    "es": "¿Qué comemos al mediodía?",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u08"
- },
- {
   "id": "w274",
   "tipo": "palabra",
   "hanzi": "早饭",
@@ -2627,6 +2747,35 @@
     "es": "¿Todavía no has comido?",
     "fuente": "Tatoeba #4903426 (es #4940979)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u09"
+ },
+ {
+  "id": "w127",
+  "tipo": "palabra",
+  "hanzi": "面条儿",
+  "pinyin": "miàntiáor",
+  "pinyin_habla": "miàntiáor",
+  "es": "fideos",
+  "literal": "harina + tira",
+  "nivel": 1,
+  "registro": "coloquial",
+  "region": "norte",
+  "vigencia": "estable",
+  "uso": "Con erhua (miàntiáor), típico del norte. También 面条 y, en el menú, 面.",
+  "libro": "",
+  "estado": "borrador-ia",
+  "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "我想吃面条儿。",
+    "pinyin": "Wǒ xiǎng chī miàntiáor.",
+    "pinyin_habla": "Wó xiǎng chī miàntiáor.",
+    "es": "Quiero comer fideos.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u09"
@@ -2777,28 +2926,29 @@
   "unidad": "hsk1-u09"
  },
  {
-  "id": "w127",
-  "tipo": "palabra",
-  "hanzi": "面条儿",
-  "pinyin": "miàntiáor",
-  "pinyin_habla": "miàntiáor",
-  "es": "fideos",
-  "literal": "harina + tira",
-  "nivel": 1,
+  "id": "c132",
+  "hanzi": "吃了吗",
+  "es": "¿Ya comiste?",
+  "literal": "comer + 了 + pregunta",
+  "funcion": "situacional",
   "registro": "coloquial",
-  "region": "norte",
+  "region": "general",
   "vigencia": "estable",
-  "uso": "Con erhua (miàntiáor), típico del norte. También 面条 y, en el menú, 面.",
+  "uso": "Saludo entre conocidos, sobre todo personas mayores. No es una invitación a comer.",
   "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "chī le ma",
+  "pinyin_habla": "chī le ma",
   "estado": "borrador-ia",
-  "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
-    "hanzi": "我想吃面条儿。",
-    "pinyin": "Wǒ xiǎng chī miàntiáor.",
-    "pinyin_habla": "Wó xiǎng chī miàntiáor.",
-    "es": "Quiero comer fideos.",
+    "hanzi": "王老师，吃了吗？",
+    "pinyin": "Wáng lǎoshī, chī le ma?",
+    "pinyin_habla": "Wáng lǎoshī, chī le ma?",
+    "es": "Profesor Wang, ¿ya comió?",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -2830,36 +2980,6 @@
     "es": "El chico está comiendo pan.",
     "fuente": "Tatoeba #1192411 (es #1192431)",
     "licencia": "CC BY 2.0 FR"
-   }
-  ],
-  "unidad": "hsk1-u09"
- },
- {
-  "id": "c132",
-  "hanzi": "吃了吗",
-  "es": "¿Ya comiste?",
-  "literal": "comer + 了 + pregunta",
-  "funcion": "situacional",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Saludo entre conocidos, sobre todo personas mayores. No es una invitación a comer.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "chī le ma",
-  "pinyin_habla": "chī le ma",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "王老师，吃了吗？",
-    "pinyin": "Wáng lǎoshī, chī le ma?",
-    "pinyin_habla": "Wáng lǎoshī, chī le ma?",
-    "es": "Profesor Wang, ¿ya comió?",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u09"
@@ -2948,6 +3068,36 @@
     "es": "Yo no vendo.",
     "fuente": "Tatoeba #471019 (es #927663)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u10"
+ },
+ {
+  "id": "c104",
+  "hanzi": "太贵了",
+  "es": "¡Qué caro!",
+  "literal": "demasiado caro + 了",
+  "funcion": "situacional",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "La frase clave para empezar a regatear en mercados y puestos.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "tài guì le",
+  "pinyin_habla": "tài guì le",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "一百块？太贵了！",
+    "pinyin": "Yì bǎi kuài? Tài guì le!",
+    "pinyin_habla": "Yì bǎi kuài? Tài guì le!",
+    "es": "¿Cien yuanes? ¡Qué caro!",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u10"
@@ -3099,6 +3249,36 @@
   "unidad": "hsk1-u10"
  },
  {
+  "id": "c151",
+  "hanzi": "便宜一点儿吧",
+  "es": "Rebájemelo un poco",
+  "literal": "barato un poco + partícula",
+  "funcion": "situacional",
+  "registro": "coloquial",
+  "region": "norte",
+  "vigencia": "estable",
+  "uso": "Para regatear en mercados. En el sur, sin erhua: 便宜一点吧.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "piányi yìdiǎnr ba",
+  "pinyin_habla": "piányi yìdiǎnr ba",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "太贵了，便宜一点儿吧。",
+    "pinyin": "Tài guì le, piányi yìdiǎnr ba.",
+    "pinyin_habla": "Tài guì le, piányi yìdiǎnr ba.",
+    "es": "Es muy caro, rebájemelo un poco.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u10"
+ },
+ {
   "id": "w040",
   "tipo": "palabra",
   "hanzi": "东西",
@@ -3158,66 +3338,6 @@
   "unidad": "hsk1-u10"
  },
  {
-  "id": "c104",
-  "hanzi": "太贵了",
-  "es": "¡Qué caro!",
-  "literal": "demasiado caro + 了",
-  "funcion": "situacional",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "La frase clave para empezar a regatear en mercados y puestos.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "tài guì le",
-  "pinyin_habla": "tài guì le",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "一百块？太贵了！",
-    "pinyin": "Yì bǎi kuài? Tài guì le!",
-    "pinyin_habla": "Yì bǎi kuài? Tài guì le!",
-    "es": "¿Cien yuanes? ¡Qué caro!",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u10"
- },
- {
-  "id": "c151",
-  "hanzi": "便宜一点儿吧",
-  "es": "Rebájemelo un poco",
-  "literal": "barato un poco + partícula",
-  "funcion": "situacional",
-  "registro": "coloquial",
-  "region": "norte",
-  "vigencia": "estable",
-  "uso": "Para regatear en mercados. En el sur, sin erhua: 便宜一点吧.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "piányi yìdiǎnr ba",
-  "pinyin_habla": "piányi yìdiǎnr ba",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "太贵了，便宜一点儿吧。",
-    "pinyin": "Tài guì le, piányi yìdiǎnr ba.",
-    "pinyin_habla": "Tài guì le, piányi yìdiǎnr ba.",
-    "es": "Es muy caro, rebájemelo un poco.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u10"
- },
- {
   "id": "w174",
   "tipo": "palabra",
   "hanzi": "商店",
@@ -3269,6 +3389,36 @@
     "pinyin": "Wǒ qù chāoshì mǎi shuǐguǒ.",
     "pinyin_habla": "Wǒ qù chāoshì mái shuíguǒ.",
     "es": "Voy al súper a comprar fruta.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u11"
+ },
+ {
+  "id": "c153",
+  "hanzi": "来一个",
+  "es": "Póngame uno",
+  "literal": "venir uno",
+  "funcion": "situacional",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Al pedir comida o bebida. 来 aquí significa «traer, servir».",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "lái yí gè",
+  "pinyin_habla": "lái yí gè",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "来一个包子，谢谢！",
+    "pinyin": "Lái yí gè bāozi, xièxie!",
+    "pinyin_habla": "Lái yí gè bāozi, xièxie!",
+    "es": "¡Póngame un baozi, gracias!",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -3422,6 +3572,36 @@
   "unidad": "hsk1-u11"
  },
  {
+  "id": "c154",
+  "hanzi": "不要了",
+  "es": "Ya no quiero / No, gracias",
+  "literal": "no querer + 了",
+  "funcion": "situacional",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Rechaza algo que te ofrecen o cancela un pedido.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "búyào le",
+  "pinyin_habla": "búyào le",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "还要米饭吗？——不要了，谢谢。",
+    "pinyin": "Hái yào mǐfàn ma? - Búyào le, xièxie.",
+    "pinyin_habla": "Hái yào mǐfàn ma? - Búyào le, xièxie.",
+    "es": "¿Quiere más arroz? —No, gracias.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u11"
+ },
+ {
   "id": "w279",
   "tipo": "palabra",
   "hanzi": "这",
@@ -3474,66 +3654,6 @@
     "pinyin": "Wǒ yào zhège, xièxie.",
     "pinyin_habla": "Wǒ yào zhèige, xièxie.",
     "es": "Quiero este, gracias.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u11"
- },
- {
-  "id": "c153",
-  "hanzi": "来一个",
-  "es": "Póngame uno",
-  "literal": "venir uno",
-  "funcion": "situacional",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Al pedir comida o bebida. 来 aquí significa «traer, servir».",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "lái yí gè",
-  "pinyin_habla": "lái yí gè",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "来一个包子，谢谢！",
-    "pinyin": "Lái yí gè bāozi, xièxie!",
-    "pinyin_habla": "Lái yí gè bāozi, xièxie!",
-    "es": "¡Póngame un baozi, gracias!",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u11"
- },
- {
-  "id": "c154",
-  "hanzi": "不要了",
-  "es": "Ya no quiero / No, gracias",
-  "literal": "no querer + 了",
-  "funcion": "situacional",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Rechaza algo que te ofrecen o cancela un pedido.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "búyào le",
-  "pinyin_habla": "búyào le",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "还要米饭吗？——不要了，谢谢。",
-    "pinyin": "Hái yào mǐfàn ma? - Búyào le, xièxie.",
-    "pinyin_habla": "Hái yào mǐfàn ma? - Búyào le, xièxie.",
-    "es": "¿Quiere más arroz? —No, gracias.",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -3594,6 +3714,36 @@
     "es": "¿Puedo comerme esto?",
     "fuente": "Tatoeba #411609 (es #580900)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u12"
+ },
+ {
+  "id": "c175",
+  "hanzi": "有没有",
+  "es": "¿Tienen…? / ¿Hay…?",
+  "literal": "haber no haber",
+  "funcion": "situacional",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Pregunta en tiendas: 有没有热水？ Más natural que 有…吗 al hablar.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "yǒu méiyǒu",
+  "pinyin_habla": "yǒu méiyǒu",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "你们有没有面条儿？",
+    "pinyin": "Nǐmen yǒu méiyǒu miàntiáor?",
+    "pinyin_habla": "Nǐmen yǒu méiyǒu miàntiáor?",
+    "es": "¿Tienen fideos?",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u12"
@@ -3744,6 +3894,36 @@
   "unidad": "hsk1-u12"
  },
  {
+  "id": "c193",
+  "hanzi": "还有呢",
+  "es": "¿Y qué más?",
+  "literal": "todavía haber + partícula",
+  "funcion": "particula",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Anima a seguir contando o pide la lista completa.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "hái yǒu ne",
+  "pinyin_habla": "hái yǒu ne",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "我想买苹果。——还有呢？",
+    "pinyin": "Wǒ xiǎng mǎi píngguǒ. - Hái yǒu ne?",
+    "pinyin_habla": "Wó xiáng mǎi píngguǒ. - Hái yǒu ne?",
+    "es": "Quiero comprar manzanas. —¿Y qué más?",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u12"
+ },
+ {
   "id": "w135",
   "tipo": "palabra",
   "hanzi": "哪些",
@@ -3796,66 +3976,6 @@
     "pinyin": "Nǐ hái yào shénme?",
     "pinyin_habla": "Nǐ hái yào shénme?",
     "es": "¿Quiere algo más?",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u12"
- },
- {
-  "id": "c175",
-  "hanzi": "有没有",
-  "es": "¿Tienen…? / ¿Hay…?",
-  "literal": "haber no haber",
-  "funcion": "situacional",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Pregunta en tiendas: 有没有热水？ Más natural que 有…吗 al hablar.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "yǒu méiyǒu",
-  "pinyin_habla": "yǒu méiyǒu",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "你们有没有面条儿？",
-    "pinyin": "Nǐmen yǒu méiyǒu miàntiáor?",
-    "pinyin_habla": "Nǐmen yǒu méiyǒu miàntiáor?",
-    "es": "¿Tienen fideos?",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u12"
- },
- {
-  "id": "c193",
-  "hanzi": "还有呢",
-  "es": "¿Y qué más?",
-  "literal": "todavía haber + partícula",
-  "funcion": "particula",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Anima a seguir contando o pide la lista completa.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "hái yǒu ne",
-  "pinyin_habla": "hái yǒu ne",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "我想买苹果。——还有呢？",
-    "pinyin": "Wǒ xiǎng mǎi píngguǒ. - Hái yǒu ne?",
-    "pinyin_habla": "Wó xiáng mǎi píngguǒ. - Hái yǒu ne?",
-    "es": "Quiero comprar manzanas. —¿Y qué más?",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -3950,35 +4070,6 @@
   "unidad": "hsk1-u13"
  },
  {
-  "id": "w283",
-  "tipo": "palabra",
-  "hanzi": "这儿",
-  "pinyin": "zhèr",
-  "pinyin_habla": "zhèr",
-  "es": "aquí",
-  "literal": "este + erhua",
-  "nivel": 1,
-  "registro": "coloquial",
-  "region": "norte",
-  "vigencia": "estable",
-  "uso": "La forma del norte de 这里: 来这儿.",
-  "libro": "",
-  "estado": "borrador-ia",
-  "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "你是一个人来这儿的吗？",
-    "pinyin": "Nǐ shì yí gè rén lái zhèr de ma?",
-    "pinyin_habla": "Nǐ shì yí gè rén lái zhèr de ma?",
-    "es": "¿Has venido aquí sola?",
-    "fuente": "Tatoeba #465830 (es #501689)",
-    "licencia": "CC BY 2.0 FR"
-   }
-  ],
-  "unidad": "hsk1-u13"
- },
- {
   "id": "w139",
   "tipo": "palabra",
   "hanzi": "那里",
@@ -4008,29 +4099,29 @@
   "unidad": "hsk1-u13"
  },
  {
-  "id": "w140",
+  "id": "w283",
   "tipo": "palabra",
-  "hanzi": "那儿",
-  "pinyin": "nàr",
-  "pinyin_habla": "nàr",
-  "es": "allí",
-  "literal": "ese + erhua",
+  "hanzi": "这儿",
+  "pinyin": "zhèr",
+  "pinyin_habla": "zhèr",
+  "es": "aquí",
+  "literal": "este + erhua",
   "nivel": 1,
   "registro": "coloquial",
   "region": "norte",
   "vigencia": "estable",
-  "uso": "La forma del norte de 那里.",
+  "uso": "La forma del norte de 这里: 来这儿.",
   "libro": "",
   "estado": "borrador-ia",
   "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
-    "hanzi": "我不知道怎么去那儿。",
-    "pinyin": "Wǒ bù zhīdào zěnme qù nàr.",
-    "pinyin_habla": "Wǒ bù zhīdào zěnme qù nàr.",
-    "es": "No sé cómo llegar allí.",
-    "fuente": "Tatoeba #472890 (es #473538)",
+    "hanzi": "你是一个人来这儿的吗？",
+    "pinyin": "Nǐ shì yí gè rén lái zhèr de ma?",
+    "pinyin_habla": "Nǐ shì yí gè rén lái zhèr de ma?",
+    "es": "¿Has venido aquí sola?",
+    "fuente": "Tatoeba #465830 (es #501689)",
     "licencia": "CC BY 2.0 FR"
    }
   ],
@@ -4066,6 +4157,35 @@
   "unidad": "hsk1-u13"
  },
  {
+  "id": "w140",
+  "tipo": "palabra",
+  "hanzi": "那儿",
+  "pinyin": "nàr",
+  "pinyin_habla": "nàr",
+  "es": "allí",
+  "literal": "ese + erhua",
+  "nivel": 1,
+  "registro": "coloquial",
+  "region": "norte",
+  "vigencia": "estable",
+  "uso": "La forma del norte de 那里.",
+  "libro": "",
+  "estado": "borrador-ia",
+  "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "我不知道怎么去那儿。",
+    "pinyin": "Wǒ bù zhīdào zěnme qù nàr.",
+    "pinyin_habla": "Wǒ bù zhīdào zěnme qù nàr.",
+    "es": "No sé cómo llegar allí.",
+    "fuente": "Tatoeba #472890 (es #473538)",
+    "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u13"
+ },
+ {
   "id": "w110",
   "tipo": "palabra",
   "hanzi": "里",
@@ -4090,66 +4210,6 @@
     "es": "¿Hay alguien en la habitación?",
     "fuente": "Tatoeba #349657 (es #343503)",
     "licencia": "CC BY 2.0 FR"
-   }
-  ],
-  "unidad": "hsk1-u13"
- },
- {
-  "id": "c156",
-  "hanzi": "你在哪儿",
-  "es": "¿Dónde estás?",
-  "literal": "tú estar dónde",
-  "funcion": "situacional",
-  "registro": "coloquial",
-  "region": "norte",
-  "vigencia": "estable",
-  "uso": "Lo primero que se pregunta al teléfono para quedar.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "nǐ zài nǎr",
-  "pinyin_habla": "nǐ zài nǎr",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "喂，你在哪儿？",
-    "pinyin": "Wèi, nǐ zài nǎr?",
-    "pinyin_habla": "Wéi, nǐ zài nǎr?",
-    "es": "¿Aló? ¿Dónde estás?",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u13"
- },
- {
-  "id": "c167",
-  "hanzi": "坐这儿",
-  "es": "Siéntate aquí",
-  "literal": "sentarse aquí",
-  "funcion": "situacional",
-  "registro": "coloquial",
-  "region": "norte",
-  "vigencia": "estable",
-  "uso": "Ofrece un asiento. En el sur: 坐这里.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "zuò zhèr",
-  "pinyin_habla": "zuò zhèr",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "来，坐这儿吧！",
-    "pinyin": "Lái, zuò zhèr ba!",
-    "pinyin_habla": "Lái, zuò zhèr ba!",
-    "es": "¡Ven, siéntate aquí!",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u13"
@@ -4237,6 +4297,36 @@
     "es": "Le vi hace tres años.",
     "fuente": "Tatoeba #348515 (es #567894)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u14"
+ },
+ {
+  "id": "c149",
+  "hanzi": "那什么",
+  "es": "Esto… / Oye…",
+  "literal": "ese qué",
+  "funcion": "muletilla",
+  "registro": "coloquial",
+  "region": "norte",
+  "vigencia": "estable",
+  "uso": "Muletilla del norte para empezar a hablar o cambiar de tema.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "nà shénme",
+  "pinyin_habla": "nà shénme",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "那什么，我回家了。",
+    "pinyin": "Nà shénme, wǒ huí jiā le.",
+    "pinyin_habla": "Nà shénme, wǒ huí jiā le.",
+    "es": "Oye, me voy a casa.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u14"
@@ -4388,6 +4478,36 @@
   "unidad": "hsk1-u14"
  },
  {
+  "id": "c156",
+  "hanzi": "你在哪儿",
+  "es": "¿Dónde estás?",
+  "literal": "tú estar dónde",
+  "funcion": "situacional",
+  "registro": "coloquial",
+  "region": "norte",
+  "vigencia": "estable",
+  "uso": "Lo primero que se pregunta al teléfono para quedar.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "nǐ zài nǎr",
+  "pinyin_habla": "nǐ zài nǎr",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "喂，你在哪儿？",
+    "pinyin": "Wèi, nǐ zài nǎr?",
+    "pinyin_habla": "Wéi, nǐ zài nǎr?",
+    "es": "¿Aló? ¿Dónde estás?",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u14"
+ },
+ {
   "id": "w137",
   "tipo": "palabra",
   "hanzi": "那边",
@@ -4440,36 +4560,6 @@
     "pinyin": "Nǐ hǎo, zhèbiān qǐng.",
     "pinyin_habla": "Ní hǎo, zhèbiān qǐng.",
     "es": "Hola, por aquí, por favor.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u14"
- },
- {
-  "id": "c149",
-  "hanzi": "那什么",
-  "es": "Esto… / Oye…",
-  "literal": "ese qué",
-  "funcion": "muletilla",
-  "registro": "coloquial",
-  "region": "norte",
-  "vigencia": "estable",
-  "uso": "Muletilla del norte para empezar a hablar o cambiar de tema.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "nà shénme",
-  "pinyin_habla": "nà shénme",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "那什么，我回家了。",
-    "pinyin": "Nà shénme, wǒ huí jiā le.",
-    "pinyin_habla": "Nà shénme, wǒ huí jiā le.",
-    "es": "Oye, me voy a casa.",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -4557,6 +4647,36 @@
     "pinyin": "Wǒ dào xuéxiào le.",
     "pinyin_habla": "Wǒ dào xuéxiào le.",
     "es": "Ya llegué a la escuela.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u15"
+ },
+ {
+  "id": "c133",
+  "hanzi": "来了来了",
+  "es": "¡Ya voy, ya voy!",
+  "literal": "venir + 了 (repetido)",
+  "funcion": "situacional",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Lo que se grita cuando llaman a la puerta o te llaman desde otro cuarto.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "lái le lái le",
+  "pinyin_habla": "lái le lái le",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "有人吗？——来了来了！",
+    "pinyin": "Yǒu rén ma? - Lái le lái le!",
+    "pinyin_habla": "Yǒu rén ma? - Lái le lái le!",
+    "es": "¿Hay alguien? —¡Ya voy, ya voy!",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -4709,6 +4829,36 @@
   "unidad": "hsk1-u15"
  },
  {
+  "id": "c169",
+  "hanzi": "你去哪儿",
+  "es": "¿A dónde vas?",
+  "literal": "tú ir dónde",
+  "funcion": "situacional",
+  "registro": "coloquial",
+  "region": "norte",
+  "vigencia": "estable",
+  "uso": "Saludo de paso entre conocidos; no es indiscreto.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "nǐ qù nǎr",
+  "pinyin_habla": "nǐ qù nǎr",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "你去哪儿？——我去超市。",
+    "pinyin": "Nǐ qù nǎr? - Wǒ qù chāoshì.",
+    "pinyin_habla": "Nǐ qù nǎr? - Wǒ qù chāoshì.",
+    "es": "¿A dónde vas? —Al súper.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u15"
+ },
+ {
   "id": "w053",
   "tipo": "palabra",
   "hanzi": "飞机",
@@ -4761,36 +4911,6 @@
     "pinyin": "Wǒ dào le, nǐ zài nǎr?",
     "pinyin_habla": "Wǒ dào le, nǐ zài nǎr?",
     "es": "Ya llegué, ¿dónde estás?",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u15"
- },
- {
-  "id": "c133",
-  "hanzi": "来了来了",
-  "es": "¡Ya voy, ya voy!",
-  "literal": "venir + 了 (repetido)",
-  "funcion": "situacional",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Lo que se grita cuando llaman a la puerta o te llaman desde otro cuarto.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "lái le lái le",
-  "pinyin_habla": "lái le lái le",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "有人吗？——来了来了！",
-    "pinyin": "Yǒu rén ma? - Lái le lái le!",
-    "pinyin_habla": "Yǒu rén ma? - Lái le lái le!",
-    "es": "¿Hay alguien? —¡Ya voy, ya voy!",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -4880,6 +5000,36 @@
     "es": "Ayer fui allí.",
     "fuente": "Tatoeba #795753 (es #503282)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u16"
+ },
+ {
+  "id": "c139",
+  "hanzi": "去不去",
+  "es": "¿Vas o no?",
+  "literal": "ir no ir",
+  "funcion": "particula",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Pregunta directa entre amigos; pide un sí o un no.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "qù bú qù",
+  "pinyin_habla": "qù bú qù",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "明天看电影，你去不去？",
+    "pinyin": "Míngtiān kàn diànyǐng, nǐ qù bú qù?",
+    "pinyin_habla": "Míngtiān kàn diànyǐng, nǐ qù bú qù?",
+    "es": "Mañana vamos al cine, ¿vienes o no?",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u16"
@@ -5030,6 +5180,36 @@
   "unidad": "hsk1-u16"
  },
  {
+  "id": "c108",
+  "hanzi": "不是吧",
+  "es": "¿En serio? / ¡No me digas!",
+  "literal": "no ser + partícula",
+  "funcion": "reaccion",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Parecida a 不会吧; suena más a queja o asombro.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "bú shì ba",
+  "pinyin_habla": "bú shì ba",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "不是吧，他是你哥哥？",
+    "pinyin": "Bú shì ba, tā shì nǐ gēge?",
+    "pinyin_habla": "Bú shì ba, tā shì nǐ gēge?",
+    "es": "¿En serio? ¿Él es tu hermano mayor?",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u16"
+ },
+ {
   "id": "w269",
   "tipo": "palabra",
   "hanzi": "月",
@@ -5083,66 +5263,6 @@
     "es": "¿Cuál es la fecha de hoy?",
     "fuente": "Tatoeba #332135 (es #332137)",
     "licencia": "CC BY 2.0 FR"
-   }
-  ],
-  "unidad": "hsk1-u16"
- },
- {
-  "id": "c160",
-  "hanzi": "明天见",
-  "es": "Hasta mañana",
-  "literal": "mañana ver",
-  "funcion": "cortesia",
-  "registro": "neutro",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Despedida de compañeros que se verán al día siguiente.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "míngtiān jiàn",
-  "pinyin_habla": "míngtiān jiàn",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "下课了，明天见！",
-    "pinyin": "Xiàkè le, míngtiān jiàn!",
-    "pinyin_habla": "Xiàkè le, míngtiān jiàn!",
-    "es": "Se acabó la clase, ¡hasta mañana!",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u16"
- },
- {
-  "id": "c139",
-  "hanzi": "去不去",
-  "es": "¿Vas o no?",
-  "literal": "ir no ir",
-  "funcion": "particula",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Pregunta directa entre amigos; pide un sí o un no.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "qù bú qù",
-  "pinyin_habla": "qù bú qù",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "明天看电影，你去不去？",
-    "pinyin": "Míngtiān kàn diànyǐng, nǐ qù bú qù?",
-    "pinyin_habla": "Míngtiān kàn diànyǐng, nǐ qù bú qù?",
-    "es": "Mañana vamos al cine, ¿vienes o no?",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u16"
@@ -5230,6 +5350,36 @@
     "es": "Volveré en unos minutos.",
     "fuente": "Tatoeba #347075 (es #499706)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u17"
+ },
+ {
+  "id": "c159",
+  "hanzi": "几点了",
+  "es": "¿Qué hora es?",
+  "literal": "cuántos puntos + 了",
+  "funcion": "situacional",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Forma corta de 现在几点了？. El 了 indica «a estas alturas».",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "jǐ diǎn le",
+  "pinyin_habla": "jí diǎn le",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "几点了？我要回家了。",
+    "pinyin": "Jǐ diǎn le? Wǒ yào huí jiā le.",
+    "pinyin_habla": "Jí diǎn le? Wǒ yào huí jiā le.",
+    "es": "¿Qué hora es? Me tengo que ir a casa.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u17"
@@ -5380,29 +5530,29 @@
   "unidad": "hsk1-u17"
  },
  {
-  "id": "c159",
-  "hanzi": "几点了",
-  "es": "¿Qué hora es?",
-  "literal": "cuántos puntos + 了",
-  "funcion": "situacional",
+  "id": "c119",
+  "hanzi": "好了好了",
+  "es": "Ya, ya (está bien)",
+  "literal": "bien + 了 (repetido)",
+  "funcion": "reaccion",
   "registro": "coloquial",
   "region": "general",
   "vigencia": "estable",
-  "uso": "Forma corta de 现在几点了？. El 了 indica «a estas alturas».",
+  "uso": "Para calmar a alguien o cortar una discusión.",
   "libro": "",
   "fuente": "borrador IA",
   "tipo": "chunk",
   "nivel": 1,
-  "pinyin": "jǐ diǎn le",
-  "pinyin_habla": "jí diǎn le",
+  "pinyin": "hǎo le hǎo le",
+  "pinyin_habla": "hǎo le hǎo le",
   "estado": "borrador-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
-    "hanzi": "几点了？我要回家了。",
-    "pinyin": "Jǐ diǎn le? Wǒ yào huí jiā le.",
-    "pinyin_habla": "Jí diǎn le? Wǒ yào huí jiā le.",
-    "es": "¿Qué hora es? Me tengo que ir a casa.",
+    "hanzi": "好了好了，我知道了。",
+    "pinyin": "Hǎo le hǎo le, wǒ zhīdào le.",
+    "pinyin_habla": "Hǎo le hǎo le, wǒ zhīdào le.",
+    "es": "Ya, ya, ya entendí.",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -5557,6 +5707,37 @@
   "unidad": "hsk1-u18"
  },
  {
+  "id": "c196",
+  "hanzi": "在吗",
+  "es": "¿Estás?",
+  "literal": "estar + pregunta",
+  "funcion": "situacional",
+  "registro": "internet",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Primer mensaje típico en WeChat antes de pedir algo. Muchos prefieren que vayas directo al grano.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "revisado_en": "2026-12",
+  "nivel": 1,
+  "pinyin": "zài ma",
+  "pinyin_habla": "zài ma",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "在吗？明天有时间吗？",
+    "pinyin": "Zài ma? Míngtiān yǒu shíjiān ma?",
+    "pinyin_habla": "Zài ma? Míngtiān yǒu shíjiān ma?",
+    "es": "¿Estás? ¿Mañana tienes tiempo?",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u18"
+ },
+ {
   "id": "w291",
   "tipo": "palabra",
   "hanzi": "中午",
@@ -5702,6 +5883,36 @@
   "unidad": "hsk1-u18"
  },
  {
+  "id": "c188",
+  "hanzi": "要不要",
+  "es": "¿Quieres…?",
+  "literal": "querer no querer",
+  "funcion": "particula",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Ofrecer algo: 要不要喝茶？ Más natural que 你要…吗？.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "yào búyào",
+  "pinyin_habla": "yào búyào",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "要不要喝点儿水？",
+    "pinyin": "Yào búyào hē diǎnr shuǐ?",
+    "pinyin_habla": "Yào búyào hē diǎnr shuǐ?",
+    "es": "¿Quieres un poco de agua?",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u18"
+ },
+ {
   "id": "c182",
   "hanzi": "早上好",
   "es": "Buenos días",
@@ -5762,37 +5973,6 @@
   "unidad": "hsk1-u18"
  },
  {
-  "id": "c196",
-  "hanzi": "在吗",
-  "es": "¿Estás?",
-  "literal": "estar + pregunta",
-  "funcion": "situacional",
-  "registro": "internet",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Primer mensaje típico en WeChat antes de pedir algo. Muchos prefieren que vayas directo al grano.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "revisado_en": "2026-12",
-  "nivel": 1,
-  "pinyin": "zài ma",
-  "pinyin_habla": "zài ma",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "在吗？明天有时间吗？",
-    "pinyin": "Zài ma? Míngtiān yǒu shíjiān ma?",
-    "pinyin_habla": "Zài ma? Míngtiān yǒu shíjiān ma?",
-    "es": "¿Estás? ¿Mañana tienes tiempo?",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u18"
- },
- {
   "id": "w243",
   "tipo": "palabra",
   "hanzi": "星期",
@@ -5846,6 +6026,36 @@
     "es": "Hoy es domingo.",
     "fuente": "Tatoeba #1178260 (es #540294)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u19"
+ },
+ {
+  "id": "c148",
+  "hanzi": "我想想",
+  "es": "Déjame pensar",
+  "literal": "yo pensar (repetido)",
+  "funcion": "muletilla",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "El verbo repetido hace la acción breve. También 我想一想.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "wǒ xiǎng xiǎng",
+  "pinyin_habla": "wó xiáng xiǎng",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "你几点来？——我想想……八点吧。",
+    "pinyin": "Nǐ jǐ diǎn lái? - Wǒ xiǎng xiǎng… bā diǎn ba.",
+    "pinyin_habla": "Ní jí diǎn lái? - Wó xiáng xiǎng… bā diǎn ba.",
+    "es": "¿A qué hora vienes? —Déjame pensar… a las ocho.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u19"
@@ -5967,6 +6177,36 @@
   "unidad": "hsk1-u19"
  },
  {
+  "id": "c143",
+  "hanzi": "我也不知道",
+  "es": "Yo tampoco sé",
+  "literal": "yo también no saber",
+  "funcion": "reaccion",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "也 va antes de 不: 我也不… «yo tampoco…».",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "wǒ yě bù zhīdào",
+  "pinyin_habla": "wó yě bù zhīdào",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "他去哪儿了？——我也不知道。",
+    "pinyin": "Tā qù nǎr le? - Wǒ yě bù zhīdào.",
+    "pinyin_habla": "Tā qù nǎr le? - Wó yě bù zhīdào.",
+    "es": "¿A dónde fue? —Yo tampoco sé.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u19"
+ },
+ {
   "id": "w195",
   "tipo": "palabra",
   "hanzi": "睡觉",
@@ -6025,66 +6265,6 @@
   "unidad": "hsk1-u19"
  },
  {
-  "id": "c148",
-  "hanzi": "我想想",
-  "es": "Déjame pensar",
-  "literal": "yo pensar (repetido)",
-  "funcion": "muletilla",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "El verbo repetido hace la acción breve. También 我想一想.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "wǒ xiǎng xiǎng",
-  "pinyin_habla": "wó xiáng xiǎng",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "你几点来？——我想想……八点吧。",
-    "pinyin": "Nǐ jǐ diǎn lái? - Wǒ xiǎng xiǎng… bā diǎn ba.",
-    "pinyin_habla": "Ní jí diǎn lái? - Wó xiáng xiǎng… bā diǎn ba.",
-    "es": "¿A qué hora vienes? —Déjame pensar… a las ocho.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u19"
- },
- {
-  "id": "c143",
-  "hanzi": "我也不知道",
-  "es": "Yo tampoco sé",
-  "literal": "yo también no saber",
-  "funcion": "reaccion",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "也 va antes de 不: 我也不… «yo tampoco…».",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "wǒ yě bù zhīdào",
-  "pinyin_habla": "wó yě bù zhīdào",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "他去哪儿了？——我也不知道。",
-    "pinyin": "Tā qù nǎr le? - Wǒ yě bù zhīdào.",
-    "pinyin_habla": "Tā qù nǎr le? - Wó yě bù zhīdào.",
-    "es": "¿A dónde fue? —Yo tampoco sé.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u19"
- },
- {
   "id": "w062",
   "tipo": "palabra",
   "hanzi": "工作",
@@ -6138,6 +6318,36 @@
     "es": "El dinero pertenece a la compañía.",
     "fuente": "Tatoeba #11698268 (es #5043014)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u20"
+ },
+ {
+  "id": "c111",
+  "hanzi": "还好",
+  "es": "Bien, más o menos / Menos mal",
+  "literal": "todavía + bien",
+  "funcion": "reaccion",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Respuesta modesta a 忙吗？ o 累吗？. También «menos mal»: 还好你来了.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "hái hǎo",
+  "pinyin_habla": "hái hǎo",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "你忙吗？还好。",
+    "pinyin": "Nǐ máng ma? Hái hǎo.",
+    "pinyin_habla": "Nǐ máng ma? Hái hǎo.",
+    "es": "¿Estás ocupado? Más o menos.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u20"
@@ -6289,6 +6499,36 @@
   "unidad": "hsk1-u20"
  },
  {
+  "id": "c170",
+  "hanzi": "我有事儿",
+  "es": "Tengo cosas que hacer",
+  "literal": "yo tener asunto",
+  "funcion": "situacional",
+  "registro": "coloquial",
+  "region": "norte",
+  "vigencia": "estable",
+  "uso": "Excusa educada para irse o rechazar un plan sin dar detalles.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "wǒ yǒu shìr",
+  "pinyin_habla": "wó yǒu shìr",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "对不起，今天我有事儿。",
+    "pinyin": "Duìbuqǐ, jīntiān wǒ yǒu shìr.",
+    "pinyin_habla": "Duìbuqǐ, jīntiān wó yǒu shìr.",
+    "es": "Lo siento, hoy tengo cosas que hacer.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u20"
+ },
+ {
   "id": "w155",
   "tipo": "palabra",
   "hanzi": "女士",
@@ -6341,66 +6581,6 @@
     "pinyin": "Nǐ máng ma? Wǒ yǒu gè wèntí.",
     "pinyin_habla": "Nǐ máng ma? Wó yǒu gè wèntí.",
     "es": "¿Estás ocupado? Tengo una pregunta.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u20"
- },
- {
-  "id": "c111",
-  "hanzi": "还好",
-  "es": "Bien, más o menos / Menos mal",
-  "literal": "todavía + bien",
-  "funcion": "reaccion",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Respuesta modesta a 忙吗？ o 累吗？. También «menos mal»: 还好你来了.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "hái hǎo",
-  "pinyin_habla": "hái hǎo",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "你忙吗？还好。",
-    "pinyin": "Nǐ máng ma? Hái hǎo.",
-    "pinyin_habla": "Nǐ máng ma? Hái hǎo.",
-    "es": "¿Estás ocupado? Más o menos.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u20"
- },
- {
-  "id": "c170",
-  "hanzi": "我有事儿",
-  "es": "Tengo cosas que hacer",
-  "literal": "yo tener asunto",
-  "funcion": "situacional",
-  "registro": "coloquial",
-  "region": "norte",
-  "vigencia": "estable",
-  "uso": "Excusa educada para irse o rechazar un plan sin dar detalles.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "wǒ yǒu shìr",
-  "pinyin_habla": "wó yǒu shìr",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "对不起，今天我有事儿。",
-    "pinyin": "Duìbuqǐ, jīntiān wǒ yǒu shìr.",
-    "pinyin_habla": "Duìbuqǐ, jīntiān wó yǒu shìr.",
-    "es": "Lo siento, hoy tengo cosas que hacer.",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -6461,6 +6641,36 @@
     "es": "Un estudiante quiere verte.",
     "fuente": "Tatoeba #717152 (es #753506)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u21"
+ },
+ {
+  "id": "c126",
+  "hanzi": "知道了",
+  "es": "Entendido / Ya sé",
+  "literal": "saber + 了",
+  "funcion": "acuerdo",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Confirma que recibiste el mensaje. Dicho seco puede sonar a «ya, ya».",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "zhīdào le",
+  "pinyin_habla": "zhīdào le",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "明天早上八点上课。——知道了。",
+    "pinyin": "Míngtiān zǎoshang bā diǎn shàngkè. - Zhīdào le.",
+    "pinyin_habla": "Míngtiān zǎoshang bā diǎn shàngkè. - Zhīdào le.",
+    "es": "Mañana hay clase a las ocho. —Entendido.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u21"
@@ -6612,6 +6822,36 @@
   "unidad": "hsk1-u21"
  },
  {
+  "id": "c167",
+  "hanzi": "坐这儿",
+  "es": "Siéntate aquí",
+  "literal": "sentarse aquí",
+  "funcion": "situacional",
+  "registro": "coloquial",
+  "region": "norte",
+  "vigencia": "estable",
+  "uso": "Ofrece un asiento. En el sur: 坐这里.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "zuò zhèr",
+  "pinyin_habla": "zuò zhèr",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "来，坐这儿吧！",
+    "pinyin": "Lái, zuò zhèr ba!",
+    "pinyin_habla": "Lái, zuò zhèr ba!",
+    "es": "¡Ven, siéntate aquí!",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u21"
+ },
+ {
   "id": "w179",
   "tipo": "palabra",
   "hanzi": "上学",
@@ -6664,36 +6904,6 @@
     "pinyin": "Lǎoshī hǎo! - Tóngxuémen hǎo!",
     "pinyin_habla": "Lǎoshī hǎo! - Tóngxuémen hǎo!",
     "es": "¡Buenos días, profesor! —¡Buenos días, chicos!",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u21"
- },
- {
-  "id": "c126",
-  "hanzi": "知道了",
-  "es": "Entendido / Ya sé",
-  "literal": "saber + 了",
-  "funcion": "acuerdo",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Confirma que recibiste el mensaje. Dicho seco puede sonar a «ya, ya».",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "zhīdào le",
-  "pinyin_habla": "zhīdào le",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "明天早上八点上课。——知道了。",
-    "pinyin": "Míngtiān zǎoshang bā diǎn shàngkè. - Zhīdào le.",
-    "pinyin_habla": "Míngtiān zǎoshang bā diǎn shàngkè. - Zhīdào le.",
-    "es": "Mañana hay clase a las ocho. —Entendido.",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -6754,6 +6964,36 @@
     "es": "Ahora estoy estudiando.",
     "fuente": "Tatoeba #437290 (es #1207104)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u22"
+ },
+ {
+  "id": "c144",
+  "hanzi": "我是说",
+  "es": "O sea, lo que digo es…",
+  "literal": "yo ser decir",
+  "funcion": "muletilla",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Para aclarar o corregir lo que acabas de decir.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "wǒ shì shuō",
+  "pinyin_habla": "wǒ shì shuō",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "我是说，明天我没时间。",
+    "pinyin": "Wǒ shì shuō, míngtiān wǒ méi shíjiān.",
+    "pinyin_habla": "Wǒ shì shuō, míngtiān wǒ méi shíjiān.",
+    "es": "O sea, mañana no tengo tiempo.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u22"
@@ -6904,6 +7144,36 @@
   "unidad": "hsk1-u22"
  },
  {
+  "id": "c147",
+  "hanzi": "怎么说呢",
+  "es": "¿Cómo te lo digo?",
+  "literal": "cómo decir + partícula",
+  "funcion": "muletilla",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Para pensar antes de algo delicado o difícil de explicar.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "zěnme shuō ne",
+  "pinyin_habla": "zěnme shuō ne",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "怎么说呢，这个菜还可以。",
+    "pinyin": "Zěnme shuō ne, zhège cài hái kěyǐ.",
+    "pinyin_habla": "Zěnme shuō ne, zhèige cài hái kéyǐ.",
+    "es": "¿Cómo te lo digo? Este plato no está mal.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u22"
+ },
+ {
   "id": "w069",
   "tipo": "palabra",
   "hanzi": "汉语",
@@ -6957,66 +7227,6 @@
     "es": "Estudié chino en Pekín.",
     "fuente": "Tatoeba #844714 (es #1815156)",
     "licencia": "CC BY 2.0 FR"
-   }
-  ],
-  "unidad": "hsk1-u22"
- },
- {
-  "id": "c144",
-  "hanzi": "我是说",
-  "es": "O sea, lo que digo es…",
-  "literal": "yo ser decir",
-  "funcion": "muletilla",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Para aclarar o corregir lo que acabas de decir.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "wǒ shì shuō",
-  "pinyin_habla": "wǒ shì shuō",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "我是说，明天我没时间。",
-    "pinyin": "Wǒ shì shuō, míngtiān wǒ méi shíjiān.",
-    "pinyin_habla": "Wǒ shì shuō, míngtiān wǒ méi shíjiān.",
-    "es": "O sea, mañana no tengo tiempo.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u22"
- },
- {
-  "id": "c147",
-  "hanzi": "怎么说呢",
-  "es": "¿Cómo te lo digo?",
-  "literal": "cómo decir + partícula",
-  "funcion": "muletilla",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Para pensar antes de algo delicado o difícil de explicar.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "zěnme shuō ne",
-  "pinyin_habla": "zěnme shuō ne",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "怎么说呢，这个菜还可以。",
-    "pinyin": "Zěnme shuō ne, zhège cài hái kěyǐ.",
-    "pinyin_habla": "Zěnme shuō ne, zhèige cài hái kéyǐ.",
-    "es": "¿Cómo te lo digo? Este plato no está mal.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u22"
@@ -7076,6 +7286,36 @@
     "es": "Soy universitario.",
     "fuente": "Tatoeba #380861 (es #1610863)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u23"
+ },
+ {
+  "id": "c192",
+  "hanzi": "你看你",
+  "es": "¡Mira lo que hiciste! / ¡Ay, tú!",
+  "literal": "tú mirar tú",
+  "funcion": "reaccion",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Regaño cariñoso cuando alguien hace algo torpe.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "nǐ kàn nǐ",
+  "pinyin_habla": "nǐ kàn nǐ",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "你看你，还没起床！",
+    "pinyin": "Nǐ kàn nǐ, hái méi qǐchuáng!",
+    "pinyin_habla": "Nǐ kàn nǐ, hái méi qǐchuáng!",
+    "es": "¡Mírate, todavía no te has levantado!",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u23"
@@ -7226,6 +7466,36 @@
   "unidad": "hsk1-u23"
  },
  {
+  "id": "c146",
+  "hanzi": "我觉得吧",
+  "es": "Yo creo que…",
+  "literal": "yo parecer + partícula",
+  "funcion": "muletilla",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "吧 tras 我觉得 hace una pausa y suaviza la opinión que viene.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "wǒ juéde ba",
+  "pinyin_habla": "wǒ juéde ba",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "我觉得吧，这个太贵了。",
+    "pinyin": "Wǒ juéde ba, zhège tài guì le.",
+    "pinyin_habla": "Wǒ juéde ba, zhèige tài guì le.",
+    "es": "Yo creo que… esto es muy caro.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u23"
+ },
+ {
   "id": "w025",
   "tipo": "palabra",
   "hanzi": "大",
@@ -7284,36 +7554,6 @@
   "unidad": "hsk1-u23"
  },
  {
-  "id": "c192",
-  "hanzi": "你看你",
-  "es": "¡Mira lo que hiciste! / ¡Ay, tú!",
-  "literal": "tú mirar tú",
-  "funcion": "reaccion",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Regaño cariñoso cuando alguien hace algo torpe.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "nǐ kàn nǐ",
-  "pinyin_habla": "nǐ kàn nǐ",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "你看你，还没起床！",
-    "pinyin": "Nǐ kàn nǐ, hái méi qǐchuáng!",
-    "pinyin_habla": "Nǐ kàn nǐ, hái méi qǐchuáng!",
-    "es": "¡Mírate, todavía no te has levantado!",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u23"
- },
- {
   "id": "w196",
   "tipo": "palabra",
   "hanzi": "说",
@@ -7367,6 +7607,36 @@
     "es": "Quiero hablar con ella.",
     "fuente": "Tatoeba #10648751 (es #1325013)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u24"
+ },
+ {
+  "id": "c135",
+  "hanzi": "说吧",
+  "es": "Dime / Suéltalo",
+  "literal": "decir + partícula",
+  "funcion": "particula",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Invita al otro a contar algo. Puede sonar impaciente.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "shuō ba",
+  "pinyin_habla": "shuō ba",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "你有什么事？说吧。",
+    "pinyin": "Nǐ yǒu shénme shì? Shuō ba.",
+    "pinyin_habla": "Ní yǒu shénme shì? Shuō ba.",
+    "es": "¿Qué pasa? Dime.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u24"
@@ -7517,6 +7787,36 @@
   "unidad": "hsk1-u24"
  },
  {
+  "id": "c142",
+  "hanzi": "你说呢",
+  "es": "¿Tú qué dices? / ¿Tú qué crees?",
+  "literal": "tú decir + partícula",
+  "funcion": "particula",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Pide la opinión del otro. Con tono irónico: «¿tú qué crees?».",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "nǐ shuō ne",
+  "pinyin_habla": "nǐ shuō ne",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "我们去哪儿吃饭？你说呢？",
+    "pinyin": "Wǒmen qù nǎr chī fàn? Nǐ shuō ne?",
+    "pinyin_habla": "Wǒmen qù nǎr chī fàn? Nǐ shuō ne?",
+    "es": "¿Dónde comemos? ¿Tú qué dices?",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u24"
+ },
+ {
   "id": "w210",
   "tipo": "palabra",
   "hanzi": "听见",
@@ -7577,66 +7877,6 @@
   "unidad": "hsk1-u24"
  },
  {
-  "id": "c135",
-  "hanzi": "说吧",
-  "es": "Dime / Suéltalo",
-  "literal": "decir + partícula",
-  "funcion": "particula",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Invita al otro a contar algo. Puede sonar impaciente.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "shuō ba",
-  "pinyin_habla": "shuō ba",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "你有什么事？说吧。",
-    "pinyin": "Nǐ yǒu shénme shì? Shuō ba.",
-    "pinyin_habla": "Ní yǒu shénme shì? Shuō ba.",
-    "es": "¿Qué pasa? Dime.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u24"
- },
- {
-  "id": "c142",
-  "hanzi": "你说呢",
-  "es": "¿Tú qué dices? / ¿Tú qué crees?",
-  "literal": "tú decir + partícula",
-  "funcion": "particula",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Pide la opinión del otro. Con tono irónico: «¿tú qué crees?».",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "nǐ shuō ne",
-  "pinyin_habla": "nǐ shuō ne",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "我们去哪儿吃饭？你说呢？",
-    "pinyin": "Wǒmen qù nǎr chī fàn? Nǐ shuō ne?",
-    "pinyin_habla": "Wǒmen qù nǎr chī fàn? Nǐ shuō ne?",
-    "es": "¿Dónde comemos? ¿Tú qué dices?",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u24"
- },
- {
   "id": "w099",
   "tipo": "palabra",
   "hanzi": "看",
@@ -7690,6 +7930,36 @@
     "es": "Los he visto hoy.",
     "fuente": "Tatoeba #10058536 (es #10058544)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u25"
+ },
+ {
+  "id": "c145",
+  "hanzi": "你看",
+  "es": "Mira…",
+  "literal": "tú mirar",
+  "funcion": "muletilla",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Para introducir una explicación o un argumento, aunque no haya nada que mirar.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "nǐ kàn",
+  "pinyin_habla": "nǐ kàn",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "你看，现在太晚了。",
+    "pinyin": "Nǐ kàn, xiànzài tài wǎn le.",
+    "pinyin_habla": "Nǐ kàn, xiànzài tài wǎn le.",
+    "es": "Mira, ya es muy tarde.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u25"
@@ -7840,6 +8110,37 @@
   "unidad": "hsk1-u25"
  },
  {
+  "id": "c198",
+  "hanzi": "爱了爱了",
+  "es": "¡Me encanta!",
+  "literal": "amar + 了 (repetido)",
+  "funcion": "reaccion",
+  "registro": "internet",
+  "region": "general",
+  "vigencia": "de-moda",
+  "uso": "Comentario en redes ante algo que gusta mucho (comida, fotos, mascotas).",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "revisado_en": "2026-12",
+  "nivel": 1,
+  "pinyin": "ài le ài le",
+  "pinyin_habla": "ài le ài le",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "这只猫太漂亮了，爱了爱了！",
+    "pinyin": "Zhè zhǐ māo tài piàoliang le, ài le ài le!",
+    "pinyin_habla": "Zhè zhǐ māo tài piàoliang le, ài le ài le!",
+    "es": "¡Qué gato tan bonito, me encanta!",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u25"
+ },
+ {
   "id": "w074",
   "tipo": "palabra",
   "hanzi": "好听",
@@ -7892,67 +8193,6 @@
     "pinyin": "Nǐ de yīfu zhēn piàoliang!",
     "pinyin_habla": "Nǐ de yīfu zhēn piàoliang!",
     "es": "¡Qué bonita tu ropa!",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u25"
- },
- {
-  "id": "c145",
-  "hanzi": "你看",
-  "es": "Mira…",
-  "literal": "tú mirar",
-  "funcion": "muletilla",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Para introducir una explicación o un argumento, aunque no haya nada que mirar.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "nǐ kàn",
-  "pinyin_habla": "nǐ kàn",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "你看，现在太晚了。",
-    "pinyin": "Nǐ kàn, xiànzài tài wǎn le.",
-    "pinyin_habla": "Nǐ kàn, xiànzài tài wǎn le.",
-    "es": "Mira, ya es muy tarde.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u25"
- },
- {
-  "id": "c198",
-  "hanzi": "爱了爱了",
-  "es": "¡Me encanta!",
-  "literal": "amar + 了 (repetido)",
-  "funcion": "reaccion",
-  "registro": "internet",
-  "region": "general",
-  "vigencia": "de-moda",
-  "uso": "Comentario en redes ante algo que gusta mucho (comida, fotos, mascotas).",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "revisado_en": "2026-12",
-  "nivel": 1,
-  "pinyin": "ài le ài le",
-  "pinyin_habla": "ài le ài le",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "这只猫太漂亮了，爱了爱了！",
-    "pinyin": "Zhè zhǐ māo tài piàoliang le, ài le ài le!",
-    "pinyin_habla": "Zhè zhǐ māo tài piàoliang le, ài le ài le!",
-    "es": "¡Qué gato tan bonito, me encanta!",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -8013,6 +8253,36 @@
     "es": "Quiero llamar a mi familia.",
     "fuente": "Tatoeba #9963202 (es #9965232)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u26"
+ },
+ {
+  "id": "c164",
+  "hanzi": "给我一个",
+  "es": "Dame uno",
+  "literal": "dar yo uno",
+  "funcion": "situacional",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Directo; con 请 o 吧 suena más amable.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "gěi wǒ yí gè",
+  "pinyin_habla": "géi wǒ yí gè",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "这个苹果很好，给我一个。",
+    "pinyin": "Zhège píngguǒ hěn hǎo, gěi wǒ yí gè.",
+    "pinyin_habla": "Zhèige píngguó hén hǎo, géi wǒ yí gè.",
+    "es": "Esta manzana está buena, dame una.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u26"
@@ -8163,66 +8433,6 @@
   "unidad": "hsk1-u26"
  },
  {
-  "id": "c165",
-  "hanzi": "喂，你好",
-  "es": "¿Aló? Hola",
-  "literal": "aló, hola",
-  "funcion": "situacional",
-  "registro": "neutro",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Al contestar el teléfono. 喂 suena wéi (segundo tono) al teléfono.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "wèi, nǐ hǎo",
-  "pinyin_habla": "wéi, ní hǎo",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "喂，你好，请问你是谁？",
-    "pinyin": "Wèi, nǐ hǎo, qǐngwèn nǐ shì shéi?",
-    "pinyin_habla": "Wéi, ní hǎo, qǐngwèn nǐ shì shéi?",
-    "es": "¿Aló? Hola, ¿quién habla?",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u26"
- },
- {
-  "id": "c164",
-  "hanzi": "给我一个",
-  "es": "Dame uno",
-  "literal": "dar yo uno",
-  "funcion": "situacional",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Directo; con 请 o 吧 suena más amable.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "gěi wǒ yí gè",
-  "pinyin_habla": "géi wǒ yí gè",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "这个苹果很好，给我一个。",
-    "pinyin": "Zhège píngguǒ hěn hǎo, gěi wǒ yí gè.",
-    "pinyin_habla": "Zhèige píngguó hén hǎo, géi wǒ yí gè.",
-    "es": "Esta manzana está buena, dame una.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u26"
- },
- {
   "id": "c122",
   "hanzi": "好的好的",
   "es": "Vale, vale",
@@ -8246,6 +8456,36 @@
     "pinyin": "Hǎo de hǎo de, wǒ zhīdào le.",
     "pinyin_habla": "Hǎo de hǎo de, wǒ zhīdào le.",
     "es": "Vale, vale, entendido.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u26"
+ },
+ {
+  "id": "c165",
+  "hanzi": "喂，你好",
+  "es": "¿Aló? Hola",
+  "literal": "aló, hola",
+  "funcion": "situacional",
+  "registro": "neutro",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Al contestar el teléfono. 喂 suena wéi (segundo tono) al teléfono.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "wèi, nǐ hǎo",
+  "pinyin_habla": "wéi, ní hǎo",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "喂，你好，请问你是谁？",
+    "pinyin": "Wèi, nǐ hǎo, qǐngwèn nǐ shì shéi?",
+    "pinyin_habla": "Wéi, ní hǎo, qǐngwèn nǐ shì shéi?",
+    "es": "¿Aló? Hola, ¿quién habla?",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -8341,6 +8581,35 @@
   "unidad": "hsk1-u27"
  },
  {
+  "id": "w075",
+  "tipo": "palabra",
+  "hanzi": "好玩儿",
+  "pinyin": "hǎowánr",
+  "pinyin_habla": "hǎowánr",
+  "es": "divertido",
+  "literal": "bueno + jugar",
+  "nivel": 1,
+  "registro": "coloquial",
+  "region": "norte",
+  "vigencia": "estable",
+  "uso": "Con erhua (wánr), típico del norte. En el sur se dice 好玩.",
+  "libro": "",
+  "estado": "borrador-ia",
+  "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "北京很好玩儿。",
+    "pinyin": "Běijīng hěn hǎowánr.",
+    "pinyin_habla": "Běijīng hén hǎowánr.",
+    "es": "Pekín es muy divertido.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u27"
+ },
+ {
   "id": "w059",
   "tipo": "palabra",
   "hanzi": "歌",
@@ -8429,28 +8698,29 @@
   "unidad": "hsk1-u27"
  },
  {
-  "id": "w075",
-  "tipo": "palabra",
-  "hanzi": "好玩儿",
-  "pinyin": "hǎowánr",
-  "pinyin_habla": "hǎowánr",
-  "es": "divertido",
-  "literal": "bueno + jugar",
-  "nivel": 1,
+  "id": "c115",
+  "hanzi": "太好玩儿了",
+  "es": "¡Qué divertido!",
+  "literal": "demasiado divertido + 了",
+  "funcion": "reaccion",
   "registro": "coloquial",
   "region": "norte",
   "vigencia": "estable",
-  "uso": "Con erhua (wánr), típico del norte. En el sur se dice 好玩.",
+  "uso": "Con erhua, típico del norte. En el sur: 太好玩了.",
   "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "tài hǎowánr le",
+  "pinyin_habla": "tài hǎowánr le",
   "estado": "borrador-ia",
-  "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
-    "hanzi": "北京很好玩儿。",
-    "pinyin": "Běijīng hěn hǎowánr.",
-    "pinyin_habla": "Běijīng hén hǎowánr.",
-    "es": "Pekín es muy divertido.",
+    "hanzi": "北京太好玩儿了！",
+    "pinyin": "Běijīng tài hǎowánr le!",
+    "pinyin_habla": "Běijīng tài hǎowánr le!",
+    "es": "¡Pekín es divertidísimo!",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -8516,96 +8786,6 @@
   "unidad": "hsk1-u27"
  },
  {
-  "id": "c146",
-  "hanzi": "我觉得吧",
-  "es": "Yo creo que…",
-  "literal": "yo parecer + partícula",
-  "funcion": "muletilla",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "吧 tras 我觉得 hace una pausa y suaviza la opinión que viene.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "wǒ juéde ba",
-  "pinyin_habla": "wǒ juéde ba",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "我觉得吧，这个太贵了。",
-    "pinyin": "Wǒ juéde ba, zhège tài guì le.",
-    "pinyin_habla": "Wǒ juéde ba, zhèige tài guì le.",
-    "es": "Yo creo que… esto es muy caro.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u27"
- },
- {
-  "id": "c115",
-  "hanzi": "太好玩儿了",
-  "es": "¡Qué divertido!",
-  "literal": "demasiado divertido + 了",
-  "funcion": "reaccion",
-  "registro": "coloquial",
-  "region": "norte",
-  "vigencia": "estable",
-  "uso": "Con erhua, típico del norte. En el sur: 太好玩了.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "tài hǎowánr le",
-  "pinyin_habla": "tài hǎowánr le",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "北京太好玩儿了！",
-    "pinyin": "Běijīng tài hǎowánr le!",
-    "pinyin_habla": "Běijīng tài hǎowánr le!",
-    "es": "¡Pekín es divertidísimo!",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u27"
- },
- {
-  "id": "c136",
-  "hanzi": "想什么呢",
-  "es": "¿En qué piensas?",
-  "literal": "pensar qué + partícula",
-  "funcion": "particula",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Cuando alguien está distraído. 呢 hace la pregunta más suave.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "xiǎng shénme ne",
-  "pinyin_habla": "xiǎng shénme ne",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "你想什么呢？",
-    "pinyin": "Nǐ xiǎng shénme ne?",
-    "pinyin_habla": "Ní xiǎng shénme ne?",
-    "es": "¿En qué estás pensando?",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u27"
- },
- {
   "id": "w064",
   "tipo": "palabra",
   "hanzi": "狗",
@@ -8659,6 +8839,36 @@
     "es": "No es un gato. Es un perro.",
     "fuente": "Tatoeba #476230 (es #475645)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u28"
+ },
+ {
+  "id": "c109",
+  "hanzi": "真好",
+  "es": "¡Qué bien!",
+  "literal": "verdaderamente bueno",
+  "funcion": "reaccion",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Alegría o envidia sana: 你有男朋友了？真好！",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "zhēn hǎo",
+  "pinyin_habla": "zhēn hǎo",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "你明天不上课？真好！",
+    "pinyin": "Nǐ míngtiān bú shàngkè? Zhēn hǎo!",
+    "pinyin_habla": "Nǐ míngtiān bú shàngkè? Zhēn hǎo!",
+    "es": "¿Mañana no tienes clase? ¡Qué bien!",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u28"
@@ -8780,6 +8990,36 @@
   "unidad": "hsk1-u28"
  },
  {
+  "id": "c195",
+  "hanzi": "好好好",
+  "es": "Vale, vale, vale",
+  "literal": "bien (tres veces)",
+  "funcion": "acuerdo",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Acepta con prisa o para que el otro deje de insistir.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "hǎo hǎo hǎo",
+  "pinyin_habla": "háo háo hǎo",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "好好好，我知道了。",
+    "pinyin": "Hǎo hǎo hǎo, wǒ zhīdào le.",
+    "pinyin_habla": "Háo háo hǎo, wǒ zhīdào le.",
+    "es": "Vale, vale, ya entendí.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u28"
+ },
+ {
   "id": "w010",
   "tipo": "palabra",
   "hanzi": "本",
@@ -8838,66 +9078,6 @@
   "unidad": "hsk1-u28"
  },
  {
-  "id": "c109",
-  "hanzi": "真好",
-  "es": "¡Qué bien!",
-  "literal": "verdaderamente bueno",
-  "funcion": "reaccion",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Alegría o envidia sana: 你有男朋友了？真好！",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "zhēn hǎo",
-  "pinyin_habla": "zhēn hǎo",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "你明天不上课？真好！",
-    "pinyin": "Nǐ míngtiān bú shàngkè? Zhēn hǎo!",
-    "pinyin_habla": "Nǐ míngtiān bú shàngkè? Zhēn hǎo!",
-    "es": "¿Mañana no tienes clase? ¡Qué bien!",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u28"
- },
- {
-  "id": "c195",
-  "hanzi": "好好好",
-  "es": "Vale, vale, vale",
-  "literal": "bien (tres veces)",
-  "funcion": "acuerdo",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Acepta con prisa o para que el otro deje de insistir.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "hǎo hǎo hǎo",
-  "pinyin_habla": "háo háo hǎo",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "好好好，我知道了。",
-    "pinyin": "Hǎo hǎo hǎo, wǒ zhīdào le.",
-    "pinyin_habla": "Háo háo hǎo, wǒ zhīdào le.",
-    "es": "Vale, vale, ya entendí.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u28"
- },
- {
   "id": "w259",
   "tipo": "palabra",
   "hanzi": "衣服",
@@ -8951,6 +9131,36 @@
     "es": "Ponte lo que quieras.",
     "fuente": "Tatoeba #5911765 (es #5950099)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u29"
+ },
+ {
+  "id": "c105",
+  "hanzi": "我的天",
+  "es": "¡Dios mío!",
+  "literal": "mi cielo",
+  "funcion": "reaccion",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Sorpresa fuerte, buena o mala. Sin connotación religiosa.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "wǒ de tiān",
+  "pinyin_habla": "wǒ de tiān",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "我的天，太贵了！",
+    "pinyin": "Wǒ de tiān, tài guì le!",
+    "pinyin_habla": "Wǒ de tiān, tài guì le!",
+    "es": "¡Dios mío, qué caro!",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u29"
@@ -9043,6 +9253,36 @@
   "unidad": "hsk1-u29"
  },
  {
+  "id": "c114",
+  "hanzi": "没什么",
+  "es": "No es nada",
+  "literal": "no hay qué",
+  "funcion": "reaccion",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Quita importancia a algo, o responde a un agradecimiento.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "méi shénme",
+  "pinyin_habla": "méi shénme",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "谢谢你！——没什么。",
+    "pinyin": "Xièxie nǐ! - Méi shénme.",
+    "pinyin_habla": "Xièxie nǐ! - Méi shénme.",
+    "es": "¡Gracias! —No es nada.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u29"
+ },
+ {
   "id": "w206",
   "tipo": "palabra",
   "hanzi": "太",
@@ -9095,96 +9335,6 @@
     "pinyin": "Míngtiān bú shàngbān? Tài hǎo le!",
     "pinyin_habla": "Míngtiān bú shàngbān? Tài hǎo le!",
     "es": "¿Mañana no trabajamos? ¡Genial!",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u29"
- },
- {
-  "id": "c105",
-  "hanzi": "我的天",
-  "es": "¡Dios mío!",
-  "literal": "mi cielo",
-  "funcion": "reaccion",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Sorpresa fuerte, buena o mala. Sin connotación religiosa.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "wǒ de tiān",
-  "pinyin_habla": "wǒ de tiān",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "我的天，太贵了！",
-    "pinyin": "Wǒ de tiān, tài guì le!",
-    "pinyin_habla": "Wǒ de tiān, tài guì le!",
-    "es": "¡Dios mío, qué caro!",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u29"
- },
- {
-  "id": "c106",
-  "hanzi": "天哪",
-  "es": "¡Madre mía!",
-  "literal": "cielo + partícula",
-  "funcion": "reaccion",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Como 我的天, un poco más dramático. También se escribe 天啊.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "tiān nǎ",
-  "pinyin_habla": "tiān nǎ",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "天哪，九点了！",
-    "pinyin": "Tiān nǎ, jiǔ diǎn le!",
-    "pinyin_habla": "Tiān nǎ, jiú diǎn le!",
-    "es": "¡Madre mía, ya son las nueve!",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u29"
- },
- {
-  "id": "c114",
-  "hanzi": "没什么",
-  "es": "No es nada",
-  "literal": "no hay qué",
-  "funcion": "reaccion",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Quita importancia a algo, o responde a un agradecimiento.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "méi shénme",
-  "pinyin_habla": "méi shénme",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "谢谢你！——没什么。",
-    "pinyin": "Xièxie nǐ! - Méi shénme.",
-    "pinyin_habla": "Xièxie nǐ! - Méi shénme.",
-    "es": "¡Gracias! —No es nada.",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -9245,6 +9395,36 @@
     "es": "Esta mañana hacía mucho frío.",
     "fuente": "Tatoeba #779474 (es #863978)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u30"
+ },
+ {
+  "id": "c116",
+  "hanzi": "好冷",
+  "es": "¡Qué frío!",
+  "literal": "muy frío",
+  "funcion": "reaccion",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Aquí 好 significa «muy». Igual: 好热 «qué calor», 好贵 «qué caro».",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "hǎo lěng",
+  "pinyin_habla": "háo lěng",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "今天好冷！",
+    "pinyin": "Jīntiān hǎo lěng!",
+    "pinyin_habla": "Jīntiān háo lěng!",
+    "es": "¡Qué frío hace hoy!",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u30"
@@ -9395,6 +9575,36 @@
   "unidad": "hsk1-u30"
  },
  {
+  "id": "c136",
+  "hanzi": "想什么呢",
+  "es": "¿En qué piensas?",
+  "literal": "pensar qué + partícula",
+  "funcion": "particula",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Cuando alguien está distraído. 呢 hace la pregunta más suave.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "xiǎng shénme ne",
+  "pinyin_habla": "xiǎng shénme ne",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "你想什么呢？",
+    "pinyin": "Nǐ xiǎng shénme ne?",
+    "pinyin_habla": "Ní xiǎng shénme ne?",
+    "es": "¿En qué estás pensando?",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u30"
+ },
+ {
   "id": "c173",
   "hanzi": "下雨了",
   "es": "¡Está lloviendo!",
@@ -9418,36 +9628,6 @@
     "pinyin": "Xià yǔ le, wǒmen huí jiā ba.",
     "pinyin_habla": "Xià yǔ le, wǒmen huí jiā ba.",
     "es": "Está lloviendo, vámonos a casa.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u30"
- },
- {
-  "id": "c116",
-  "hanzi": "好冷",
-  "es": "¡Qué frío!",
-  "literal": "muy frío",
-  "funcion": "reaccion",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Aquí 好 significa «muy». Igual: 好热 «qué calor», 好贵 «qué caro».",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "hǎo lěng",
-  "pinyin_habla": "háo lěng",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "今天好冷！",
-    "pinyin": "Jīntiān hǎo lěng!",
-    "pinyin_habla": "Jīntiān háo lěng!",
-    "es": "¡Qué frío hace hoy!",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -9565,6 +9745,36 @@
     "pinyin": "Wǒ míngtiān qù yīyuàn kànbìng.",
     "pinyin_habla": "Wǒ míngtiān qù yīyuàn kànbìng.",
     "es": "Mañana voy al médico.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u31"
+ },
+ {
+  "id": "c163",
+  "hanzi": "多喝热水",
+  "es": "Bebe agua caliente",
+  "literal": "mucho beber agua caliente",
+  "funcion": "situacional",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "El consejo típico para cualquier malestar. En internet se usa en broma por lo poco útil que es.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "duō hē rè shuǐ",
+  "pinyin_habla": "duō hē rè shuǐ",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "你病了？多喝热水。",
+    "pinyin": "Nǐ bìng le? Duō hē rè shuǐ.",
+    "pinyin_habla": "Nǐ bìng le? Duō hē rè shuǐ.",
+    "es": "¿Estás enfermo? Bebe agua caliente.",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -9717,6 +9927,36 @@
   "unidad": "hsk1-u31"
  },
  {
+  "id": "c123",
+  "hanzi": "可以可以",
+  "es": "Sí, claro / Vale",
+  "literal": "poder (repetido)",
+  "funcion": "acuerdo",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Acepta una petición con amabilidad.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "kěyǐ kěyǐ",
+  "pinyin_habla": "kéyí kéyǐ",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "我坐这儿，可以吗？——可以可以。",
+    "pinyin": "Wǒ zuò zhèr, kěyǐ ma? - Kěyǐ kěyǐ.",
+    "pinyin_habla": "Wǒ zuò zhèr, kéyǐ ma? - Kéyí kéyǐ.",
+    "es": "¿Me siento aquí? —Sí, claro.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u31"
+ },
+ {
   "id": "w084",
   "tipo": "palabra",
   "hanzi": "鸡蛋",
@@ -9741,36 +9981,6 @@
     "es": "Por favor, ¿dónde están los huevos?",
     "fuente": "Tatoeba #334425 (es #2756)",
     "licencia": "CC BY 2.0 FR"
-   }
-  ],
-  "unidad": "hsk1-u31"
- },
- {
-  "id": "c163",
-  "hanzi": "多喝热水",
-  "es": "Bebe agua caliente",
-  "literal": "mucho beber agua caliente",
-  "funcion": "situacional",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "El consejo típico para cualquier malestar. En internet se usa en broma por lo poco útil que es.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "duō hē rè shuǐ",
-  "pinyin_habla": "duō hē rè shuǐ",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "你病了？多喝热水。",
-    "pinyin": "Nǐ bìng le? Duō hē rè shuǐ.",
-    "pinyin_habla": "Nǐ bìng le? Duō hē rè shuǐ.",
-    "es": "¿Estás enfermo? Bebe agua caliente.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u31"
@@ -9859,6 +10069,36 @@
     "es": "Todo el mundo sabe su nombre.",
     "fuente": "Tatoeba #381932 (es #774137)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u32"
+ },
+ {
+  "id": "c001",
+  "hanzi": "没事儿",
+  "pinyin": "méi shìr",
+  "pinyin_habla": "méi shìr",
+  "es": "Tranqui, no pasa nada",
+  "literal": "no hay asunto",
+  "registro": "coloquial",
+  "region": "norte",
+  "vigencia": "estable",
+  "funcion": "reaccion",
+  "uso": "Responder a una disculpa o tranquilizar. En el sur: 没事.",
+  "libro": "没关系",
+  "estado": "borrador-ia",
+  "fuente": "semilla del autor",
+  "tipo": "chunk",
+  "nivel": 1,
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "对不起！——没事儿。",
+    "pinyin": "Duìbuqǐ! - Méishìr.",
+    "pinyin_habla": "Duìbuqǐ! - Méishìr.",
+    "es": "¡Perdón! —Tranqui, no pasa nada.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u32"
@@ -10010,66 +10250,6 @@
   "unidad": "hsk1-u32"
  },
  {
-  "id": "c177",
-  "hanzi": "请坐",
-  "es": "Siéntese, por favor",
-  "literal": "por favor sentarse",
-  "funcion": "cortesia",
-  "registro": "estandar",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Educado; en casa ajena te lo dirán al entrar.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "qǐng zuò",
-  "pinyin_habla": "qǐng zuò",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "你好，请坐。",
-    "pinyin": "Nǐ hǎo, qǐng zuò.",
-    "pinyin_habla": "Ní hǎo, qǐng zuò.",
-    "es": "Hola, siéntese, por favor.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u32"
- },
- {
-  "id": "c001",
-  "hanzi": "没事儿",
-  "pinyin": "méi shìr",
-  "pinyin_habla": "méi shìr",
-  "es": "Tranqui, no pasa nada",
-  "literal": "no hay asunto",
-  "registro": "coloquial",
-  "region": "norte",
-  "vigencia": "estable",
-  "funcion": "reaccion",
-  "uso": "Responder a una disculpa o tranquilizar. En el sur: 没事.",
-  "libro": "没关系",
-  "estado": "borrador-ia",
-  "fuente": "semilla del autor",
-  "tipo": "chunk",
-  "nivel": 1,
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "对不起！——没事儿。",
-    "pinyin": "Duìbuqǐ! - Méishìr.",
-    "pinyin_habla": "Duìbuqǐ! - Méishìr.",
-    "es": "¡Perdón! —Tranqui, no pasa nada.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u32"
- },
- {
   "id": "c118",
   "hanzi": "没事没事",
   "es": "Tranquilo, tranquilo",
@@ -10093,6 +10273,36 @@
     "pinyin": "Duìbuqǐ! - Méishì méishì.",
     "pinyin_habla": "Duìbuqǐ! - Méishì méishì.",
     "es": "¡Perdón! —Tranquilo, tranquilo.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u32"
+ },
+ {
+  "id": "c177",
+  "hanzi": "请坐",
+  "es": "Siéntese, por favor",
+  "literal": "por favor sentarse",
+  "funcion": "cortesia",
+  "registro": "estandar",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Educado; en casa ajena te lo dirán al entrar.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "qǐng zuò",
+  "pinyin_habla": "qǐng zuò",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "你好，请坐。",
+    "pinyin": "Nǐ hǎo, qǐng zuò.",
+    "pinyin_habla": "Ní hǎo, qǐng zuò.",
+    "es": "Hola, siéntese, por favor.",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -10189,6 +10399,36 @@
   "unidad": "hsk1-u33"
  },
  {
+  "id": "c181",
+  "hanzi": "没关系的",
+  "es": "No pasa nada, de verdad",
+  "literal": "no relación + partícula",
+  "funcion": "cortesia",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "El 的 final hace la respuesta más cálida y tranquilizadora.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "méi guānxi de",
+  "pinyin_habla": "méi guānxi de",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "对不起，我来晚了。——没关系的。",
+    "pinyin": "Duìbuqǐ, wǒ lái wǎn le. - Méi guānxi de.",
+    "pinyin_habla": "Duìbuqǐ, wǒ lái wǎn le. - Méi guānxi de.",
+    "es": "Perdón, llegué tarde. —No pasa nada, de verdad.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u33"
+ },
+ {
   "id": "w121",
   "tipo": "palabra",
   "hanzi": "没事",
@@ -10276,6 +10516,36 @@
   "unidad": "hsk1-u33"
  },
  {
+  "id": "c187",
+  "hanzi": "哪里哪里",
+  "es": "No es para tanto",
+  "literal": "dónde dónde",
+  "funcion": "cortesia",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "en-declive",
+  "uso": "Respuesta modesta a un elogio. Hoy los jóvenes dicen más 谢谢 o 还好啦.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "nǎlǐ nǎlǐ",
+  "pinyin_habla": "nálí nálǐ",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "你汉语真好！——哪里哪里。",
+    "pinyin": "Nǐ Hànyǔ zhēn hǎo! - Nǎlǐ nǎlǐ.",
+    "pinyin_habla": "Nǐ Hànyǔ zhēn hǎo! - Nálí nálǐ.",
+    "es": "¡Qué bien hablas chino! —No es para tanto.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u33"
+ },
+ {
   "id": "w079",
   "tipo": "palabra",
   "hanzi": "很",
@@ -10336,126 +10606,6 @@
   "unidad": "hsk1-u33"
  },
  {
-  "id": "c181",
-  "hanzi": "没关系的",
-  "es": "No pasa nada, de verdad",
-  "literal": "no relación + partícula",
-  "funcion": "cortesia",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "El 的 final hace la respuesta más cálida y tranquilizadora.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "méi guānxi de",
-  "pinyin_habla": "méi guānxi de",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "对不起，我来晚了。——没关系的。",
-    "pinyin": "Duìbuqǐ, wǒ lái wǎn le. - Méi guānxi de.",
-    "pinyin_habla": "Duìbuqǐ, wǒ lái wǎn le. - Méi guānxi de.",
-    "es": "Perdón, llegué tarde. —No pasa nada, de verdad.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u33"
- },
- {
-  "id": "c003",
-  "hanzi": "对对对",
-  "pinyin": "duì duì duì",
-  "pinyin_habla": "duì duì duì",
-  "es": "Sí, sí, exacto",
-  "literal": "correcto correcto correcto",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "funcion": "muletilla",
-  "uso": "Mostrar que sigues la conversación. Se dice rápido y bajando el tono.",
-  "libro": "对",
-  "estado": "borrador-ia",
-  "fuente": "semilla del autor",
-  "tipo": "chunk",
-  "nivel": 1,
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "对对对，我也想去。",
-    "pinyin": "Duì duì duì, wǒ yě xiǎng qù.",
-    "pinyin_habla": "Duì duì duì, wó yé xiǎng qù.",
-    "es": "Sí, sí, yo también quiero ir.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u33"
- },
- {
-  "id": "c128",
-  "hanzi": "对了",
-  "es": "¡Ah, por cierto!",
-  "literal": "correcto + 了",
-  "funcion": "conector",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Para cambiar de tema cuando te acuerdas de algo.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "duì le",
-  "pinyin_habla": "duì le",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "对了，你明天有时间吗？",
-    "pinyin": "Duì le, nǐ míngtiān yǒu shíjiān ma?",
-    "pinyin_habla": "Duì le, nǐ míngtiān yǒu shíjiān ma?",
-    "es": "Por cierto, ¿mañana tienes tiempo?",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u33"
- },
- {
-  "id": "c187",
-  "hanzi": "哪里哪里",
-  "es": "No es para tanto",
-  "literal": "dónde dónde",
-  "funcion": "cortesia",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "en-declive",
-  "uso": "Respuesta modesta a un elogio. Hoy los jóvenes dicen más 谢谢 o 还好啦.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "nǎlǐ nǎlǐ",
-  "pinyin_habla": "nálí nálǐ",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "你汉语真好！——哪里哪里。",
-    "pinyin": "Nǐ Hànyǔ zhēn hǎo! - Nǎlǐ nǎlǐ.",
-    "pinyin_habla": "Nǐ Hànyǔ zhēn hǎo! - Nálí nálǐ.",
-    "es": "¡Qué bien hablas chino! —No es para tanto.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u33"
- },
- {
   "id": "w288",
   "tipo": "palabra",
   "hanzi": "知道",
@@ -10509,6 +10659,36 @@
     "es": "Creo que hoy hará calor.",
     "fuente": "Tatoeba #510680 (es #629701)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u34"
+ },
+ {
+  "id": "c110",
+  "hanzi": "还可以",
+  "es": "No está mal",
+  "literal": "todavía + poder",
+  "funcion": "reaccion",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Valoración tibia: ni bueno ni malo. Muy útil para opinar de comida.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "hái kěyǐ",
+  "pinyin_habla": "hái kéyǐ",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "这个菜怎么样？还可以。",
+    "pinyin": "Zhège cài zěnmeyàng? Hái kěyǐ.",
+    "pinyin_habla": "Zhèige cài zěnmeyàng? Hái kéyǐ.",
+    "es": "¿Qué tal este plato? No está mal.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u34"
@@ -10601,59 +10781,29 @@
   "unidad": "hsk1-u34"
  },
  {
-  "id": "c123",
-  "hanzi": "可以可以",
-  "es": "Sí, claro / Vale",
-  "literal": "poder (repetido)",
-  "funcion": "acuerdo",
+  "id": "c172",
+  "hanzi": "没钱了",
+  "es": "Me quedé sin plata",
+  "literal": "no haber dinero + 了",
+  "funcion": "situacional",
   "registro": "coloquial",
   "region": "general",
   "vigencia": "estable",
-  "uso": "Acepta una petición con amabilidad.",
+  "uso": "Queja típica a fin de mes. Ojo: 没钱 es directo, mejor entre amigos.",
   "libro": "",
   "fuente": "borrador IA",
   "tipo": "chunk",
   "nivel": 1,
-  "pinyin": "kěyǐ kěyǐ",
-  "pinyin_habla": "kéyí kéyǐ",
+  "pinyin": "méi qián le",
+  "pinyin_habla": "méi qián le",
   "estado": "borrador-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
-    "hanzi": "我坐这儿，可以吗？——可以可以。",
-    "pinyin": "Wǒ zuò zhèr, kěyǐ ma? - Kěyǐ kěyǐ.",
-    "pinyin_habla": "Wǒ zuò zhèr, kéyǐ ma? - Kéyí kéyǐ.",
-    "es": "¿Me siento aquí? —Sí, claro.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u34"
- },
- {
-  "id": "c110",
-  "hanzi": "还可以",
-  "es": "No está mal",
-  "literal": "todavía + poder",
-  "funcion": "reaccion",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Valoración tibia: ni bueno ni malo. Muy útil para opinar de comida.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "hái kěyǐ",
-  "pinyin_habla": "hái kéyǐ",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "这个菜怎么样？还可以。",
-    "pinyin": "Zhège cài zěnmeyàng? Hái kěyǐ.",
-    "pinyin_habla": "Zhèige cài zěnmeyàng? Hái kéyǐ.",
-    "es": "¿Qué tal este plato? No está mal.",
+    "hanzi": "这个月没钱了。",
+    "pinyin": "Zhège yuè méi qián le.",
+    "pinyin_habla": "Zhèige yuè méi qián le.",
+    "es": "Este mes me quedé sin plata.",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -10685,66 +10835,6 @@
     "pinyin": "Děng yíxià, wǒ lái le!",
     "pinyin_habla": "Děng yíxia, wǒ lái le!",
     "es": "¡Espera un momento, ya voy!",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u34"
- },
- {
-  "id": "c172",
-  "hanzi": "没钱了",
-  "es": "Me quedé sin plata",
-  "literal": "no haber dinero + 了",
-  "funcion": "situacional",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Queja típica a fin de mes. Ojo: 没钱 es directo, mejor entre amigos.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "méi qián le",
-  "pinyin_habla": "méi qián le",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "这个月没钱了。",
-    "pinyin": "Zhège yuè méi qián le.",
-    "pinyin_habla": "Zhèige yuè méi qián le.",
-    "es": "Este mes me quedé sin plata.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u34"
- },
- {
-  "id": "c119",
-  "hanzi": "好了好了",
-  "es": "Ya, ya (está bien)",
-  "literal": "bien + 了 (repetido)",
-  "funcion": "reaccion",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Para calmar a alguien o cortar una discusión.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "hǎo le hǎo le",
-  "pinyin_habla": "hǎo le hǎo le",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "好了好了，我知道了。",
-    "pinyin": "Hǎo le hǎo le, wǒ zhīdào le.",
-    "pinyin_habla": "Hǎo le hǎo le, wǒ zhīdào le.",
-    "es": "Ya, ya, ya entendí.",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -10805,6 +10895,36 @@
     "es": "¿Todavía no has cenado?",
     "fuente": "Tatoeba #496538 (es #1032923)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u35"
+ },
+ {
+  "id": "c127",
+  "hanzi": "都可以",
+  "es": "Cualquiera me vale",
+  "literal": "todo poder",
+  "funcion": "acuerdo",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Cuando te dan a elegir y no te importa. Educado, a diferencia de 随便.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "dōu kěyǐ",
+  "pinyin_habla": "dōu kéyǐ",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "喝茶还是喝水？——都可以。",
+    "pinyin": "Hē chá háishi hē shuǐ? - Dōu kěyǐ.",
+    "pinyin_habla": "Hē chá háishi hē shuǐ? - Dōu kéyǐ.",
+    "es": "¿Té o agua? —Cualquiera me vale.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u35"
@@ -10955,6 +11075,36 @@
   "unidad": "hsk1-u35"
  },
  {
+  "id": "c120",
+  "hanzi": "那好吧",
+  "es": "Bueno, vale (qué remedio)",
+  "literal": "entonces bien + partícula",
+  "funcion": "acuerdo",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Aceptar algo sin mucho entusiasmo.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "nà hǎo ba",
+  "pinyin_habla": "nà hǎo ba",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "你今天没时间？那好吧。",
+    "pinyin": "Nǐ jīntiān méi shíjiān? Nà hǎo ba.",
+    "pinyin_habla": "Nǐ jīntiān méi shíjiān? Nà hǎo ba.",
+    "es": "¿Hoy no tienes tiempo? Bueno, vale.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u35"
+ },
+ {
   "id": "w030",
   "tipo": "palabra",
   "hanzi": "的",
@@ -10984,36 +11134,6 @@
   "unidad": "hsk1-u35"
  },
  {
-  "id": "c127",
-  "hanzi": "都可以",
-  "es": "Cualquiera me vale",
-  "literal": "todo poder",
-  "funcion": "acuerdo",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Cuando te dan a elegir y no te importa. Educado, a diferencia de 随便.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "dōu kěyǐ",
-  "pinyin_habla": "dōu kéyǐ",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "喝茶还是喝水？——都可以。",
-    "pinyin": "Hē chá háishi hē shuǐ? - Dōu kěyǐ.",
-    "pinyin_habla": "Hē chá háishi hē shuǐ? - Dōu kéyǐ.",
-    "es": "¿Té o agua? —Cualquiera me vale.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u35"
- },
- {
   "id": "c015",
   "hanzi": "好吧",
   "pinyin": "hǎo ba",
@@ -11037,36 +11157,6 @@
     "pinyin": "Hǎo ba, wǒmen míngtiān qù.",
     "pinyin_habla": "Hǎo ba, wǒmen míngtiān qù.",
     "es": "Bueno, está bien: vamos mañana.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u35"
- },
- {
-  "id": "c120",
-  "hanzi": "那好吧",
-  "es": "Bueno, vale (qué remedio)",
-  "literal": "entonces bien + partícula",
-  "funcion": "acuerdo",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Aceptar algo sin mucho entusiasmo.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "nà hǎo ba",
-  "pinyin_habla": "nà hǎo ba",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "你今天没时间？那好吧。",
-    "pinyin": "Nǐ jīntiān méi shíjiān? Nà hǎo ba.",
-    "pinyin_habla": "Nǐ jīntiān méi shíjiān? Nà hǎo ba.",
-    "es": "¿Hoy no tienes tiempo? Bueno, vale.",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -11103,6 +11193,35 @@
   "unidad": "hsk1-u36"
  },
  {
+  "id": "w257",
+  "tipo": "palabra",
+  "hanzi": "一下",
+  "pinyin": "yíxià",
+  "pinyin_habla": "yíxia",
+  "es": "un momento; un poco (suaviza la acción)",
+  "literal": "uno + abajo",
+  "nivel": 1,
+  "registro": "neutro",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Tras el verbo suaviza: 等一下 «espera un momento», 看一下 «echa un vistazo».",
+  "libro": "",
+  "estado": "borrador-ia",
+  "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "现在休息一下。",
+    "pinyin": "Xiànzài xiūxi yíxià.",
+    "pinyin_habla": "Xiànzài xiūxi yíxia.",
+    "es": "Vamos a descansar ahora un rato.",
+    "fuente": "Tatoeba #333585 (es #754396)",
+    "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u36"
+ },
+ {
   "id": "w256",
   "tipo": "palabra",
   "hanzi": "一点儿",
@@ -11130,35 +11249,6 @@
    }
   ],
   "duda": "El ejemplo usa palabras por encima del nivel 2: 讲 (3).",
-  "unidad": "hsk1-u36"
- },
- {
-  "id": "w257",
-  "tipo": "palabra",
-  "hanzi": "一下",
-  "pinyin": "yíxià",
-  "pinyin_habla": "yíxia",
-  "es": "un momento; un poco (suaviza la acción)",
-  "literal": "uno + abajo",
-  "nivel": 1,
-  "registro": "neutro",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Tras el verbo suaviza: 等一下 «espera un momento», 看一下 «echa un vistazo».",
-  "libro": "",
-  "estado": "borrador-ia",
-  "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "现在休息一下。",
-    "pinyin": "Xiànzài xiūxi yíxià.",
-    "pinyin_habla": "Xiànzài xiūxi yíxia.",
-    "es": "Vamos a descansar ahora un rato.",
-    "fuente": "Tatoeba #333585 (es #754396)",
-    "licencia": "CC BY 2.0 FR"
-   }
-  ],
   "unidad": "hsk1-u36"
  },
  {
@@ -11220,35 +11310,6 @@
   "unidad": "hsk1-u36"
  },
  {
-  "id": "w265",
-  "tipo": "palabra",
-  "hanzi": "有点儿",
-  "pinyin": "yǒudiǎnr",
-  "pinyin_habla": "yóudiǎnr",
-  "es": "un poco (algo negativo)",
-  "literal": "tener + un poco",
-  "nivel": 1,
-  "registro": "coloquial",
-  "region": "norte",
-  "vigencia": "estable",
-  "uso": "Delante de adjetivos, casi siempre con sentido negativo: 有点儿贵 «algo caro».",
-  "libro": "",
-  "estado": "borrador-ia",
-  "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "今天有点儿冷。",
-    "pinyin": "Jīntiān yǒudiǎnr lěng.",
-    "pinyin_habla": "Jīntiān yóudiǎnr lěng.",
-    "es": "Hoy hace un poco de frío.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u36"
- },
- {
   "id": "w266",
   "tipo": "palabra",
   "hanzi": "有些",
@@ -11278,29 +11339,28 @@
   "unidad": "hsk1-u36"
  },
  {
-  "id": "c188",
-  "hanzi": "要不要",
-  "es": "¿Quieres…?",
-  "literal": "querer no querer",
-  "funcion": "particula",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Ofrecer algo: 要不要喝茶？ Más natural que 你要…吗？.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
+  "id": "w265",
+  "tipo": "palabra",
+  "hanzi": "有点儿",
+  "pinyin": "yǒudiǎnr",
+  "pinyin_habla": "yóudiǎnr",
+  "es": "un poco (algo negativo)",
+  "literal": "tener + un poco",
   "nivel": 1,
-  "pinyin": "yào búyào",
-  "pinyin_habla": "yào búyào",
+  "registro": "coloquial",
+  "region": "norte",
+  "vigencia": "estable",
+  "uso": "Delante de adjetivos, casi siempre con sentido negativo: 有点儿贵 «algo caro».",
+  "libro": "",
   "estado": "borrador-ia",
+  "fuente": "Temario HSK 2025 (ofou/hsk) + borrador IA",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
-    "hanzi": "要不要喝点儿水？",
-    "pinyin": "Yào búyào hē diǎnr shuǐ?",
-    "pinyin_habla": "Yào búyào hē diǎnr shuǐ?",
-    "es": "¿Quieres un poco de agua?",
+    "hanzi": "今天有点儿冷。",
+    "pinyin": "Jīntiān yǒudiǎnr lěng.",
+    "pinyin_habla": "Jīntiān yóudiǎnr lěng.",
+    "es": "Hoy hace un poco de frío.",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -11332,66 +11392,6 @@
     "pinyin": "Zǒu ba, wǒmen qù chī fàn.",
     "pinyin_habla": "Zǒu ba, wǒmen qù chī fàn.",
     "es": "Vamos, vamos a comer.",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u36"
- },
- {
-  "id": "c134",
-  "hanzi": "去吧",
-  "es": "Anda, ve",
-  "literal": "ir + partícula",
-  "funcion": "particula",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Anima a alguien a ir, o le da permiso.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "qù ba",
-  "pinyin_habla": "qù ba",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "你想去？去吧！",
-    "pinyin": "Nǐ xiǎng qù? Qù ba!",
-    "pinyin_habla": "Ní xiǎng qù? Qù ba!",
-    "es": "¿Quieres ir? ¡Anda, ve!",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u36"
- },
- {
-  "id": "c137",
-  "hanzi": "好不好",
-  "es": "¿Vale? / ¿Sí?",
-  "literal": "bueno no bueno",
-  "funcion": "particula",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Al final de una propuesta para pedir acuerdo con cariño.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "hǎo bù hǎo",
-  "pinyin_habla": "hǎo bù hǎo",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "我们去吃饺子，好不好？",
-    "pinyin": "Wǒmen qù chī jiǎozi, hǎo bù hǎo?",
-    "pinyin_habla": "Wǒmen qù chī jiǎozi, hǎo bù hǎo?",
-    "es": "Vamos a comer jiaozi, ¿vale?",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }
@@ -11452,6 +11452,36 @@
     "es": "La niña bebe el té.",
     "fuente": "Tatoeba #1130853 (es #1131474)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u37"
+ },
+ {
+  "id": "c162",
+  "hanzi": "我请你",
+  "es": "Yo invito",
+  "literal": "yo invitar tú",
+  "funcion": "situacional",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "En China suele pagar uno solo; los demás invitan la próxima vez.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "wǒ qǐng nǐ",
+  "pinyin_habla": "wó qíng nǐ",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "今天我请你吃饭！",
+    "pinyin": "Jīntiān wǒ qǐng nǐ chī fàn!",
+    "pinyin_habla": "Jīntiān wó qíng nǐ chī fàn!",
+    "es": "¡Hoy te invito a comer!",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u37"
@@ -11573,6 +11603,36 @@
   "unidad": "hsk1-u37"
  },
  {
+  "id": "c174",
+  "hanzi": "吃什么",
+  "es": "¿Qué comemos?",
+  "literal": "comer qué",
+  "funcion": "situacional",
+  "registro": "coloquial",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "La gran pregunta de cada día. También 中午吃什么？.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "chī shénme",
+  "pinyin_habla": "chī shénme",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "我们中午吃什么？",
+    "pinyin": "Wǒmen zhōngwǔ chī shénme?",
+    "pinyin_habla": "Wǒmen zhōngwǔ chī shénme?",
+    "es": "¿Qué comemos al mediodía?",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u37"
+ },
+ {
   "id": "w276",
   "tipo": "palabra",
   "hanzi": "怎么",
@@ -11631,96 +11691,6 @@
   "unidad": "hsk1-u37"
  },
  {
-  "id": "c107",
-  "hanzi": "不会吧",
-  "es": "¡No puede ser!",
-  "literal": "no + poder + partícula",
-  "funcion": "reaccion",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Incredulidad ante algo inesperado, normalmente malo.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "bú huì ba",
-  "pinyin_habla": "bú huì ba",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "不会吧，他没来？",
-    "pinyin": "Bú huì ba, tā méi lái?",
-    "pinyin_habla": "Bú huì ba, tā méi lái?",
-    "es": "¡No puede ser! ¿No vino?",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u37"
- },
- {
-  "id": "c108",
-  "hanzi": "不是吧",
-  "es": "¿En serio? / ¡No me digas!",
-  "literal": "no ser + partícula",
-  "funcion": "reaccion",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Parecida a 不会吧; suena más a queja o asombro.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "bú shì ba",
-  "pinyin_habla": "bú shì ba",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "不是吧，他是你哥哥？",
-    "pinyin": "Bú shì ba, tā shì nǐ gēge?",
-    "pinyin_habla": "Bú shì ba, tā shì nǐ gēge?",
-    "es": "¿En serio? ¿Él es tu hermano mayor?",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u37"
- },
- {
-  "id": "c162",
-  "hanzi": "我请你",
-  "es": "Yo invito",
-  "literal": "yo invitar tú",
-  "funcion": "situacional",
-  "registro": "coloquial",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "En China suele pagar uno solo; los demás invitan la próxima vez.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "nivel": 1,
-  "pinyin": "wǒ qǐng nǐ",
-  "pinyin_habla": "wó qíng nǐ",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "今天我请你吃饭！",
-    "pinyin": "Jīntiān wǒ qǐng nǐ chī fàn!",
-    "pinyin_habla": "Jīntiān wó qíng nǐ chī fàn!",
-    "es": "¡Hoy te invito a comer!",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u37"
- },
- {
   "id": "w181",
   "tipo": "palabra",
   "hanzi": "谁",
@@ -11774,6 +11744,37 @@
     "es": "¿Puedo hablar con el profesor?",
     "fuente": "Tatoeba #346055 (es #799193)",
     "licencia": "CC BY 2.0 FR"
+   }
+  ],
+  "unidad": "hsk1-u38"
+ },
+ {
+  "id": "c197",
+  "hanzi": "好的呢",
+  "es": "¡Vale! (tono amable)",
+  "literal": "bien + partícula + partícula",
+  "funcion": "acuerdo",
+  "registro": "internet",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Estilo de chat y atención al cliente: suena dulce y servicial. En persona es raro.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "revisado_en": "2026-12",
+  "nivel": 1,
+  "pinyin": "hǎo de ne",
+  "pinyin_habla": "hǎo de ne",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "好的呢，明天见！",
+    "pinyin": "Hǎo de ne, míngtiān jiàn!",
+    "pinyin_habla": "Hǎo de ne, míngtiān jiàn!",
+    "es": "¡Vale! ¡Hasta mañana!",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
    }
   ],
   "unidad": "hsk1-u38"
@@ -11869,37 +11870,6 @@
   "unidad": "hsk1-u38"
  },
  {
-  "id": "c197",
-  "hanzi": "好的呢",
-  "es": "¡Vale! (tono amable)",
-  "literal": "bien + partícula + partícula",
-  "funcion": "acuerdo",
-  "registro": "internet",
-  "region": "general",
-  "vigencia": "estable",
-  "uso": "Estilo de chat y atención al cliente: suena dulce y servicial. En persona es raro.",
-  "libro": "",
-  "fuente": "borrador IA",
-  "tipo": "chunk",
-  "revisado_en": "2026-12",
-  "nivel": 1,
-  "pinyin": "hǎo de ne",
-  "pinyin_habla": "hǎo de ne",
-  "estado": "borrador-ia",
-  "licencia": "CC BY-SA 4.0",
-  "ejemplos": [
-   {
-    "hanzi": "好的呢，明天见！",
-    "pinyin": "Hǎo de ne, míngtiān jiàn!",
-    "pinyin_habla": "Hǎo de ne, míngtiān jiàn!",
-    "es": "¡Vale! ¡Hasta mañana!",
-    "fuente": "borrador IA",
-    "licencia": "CC BY-SA 4.0"
-   }
-  ],
-  "unidad": "hsk1-u38"
- },
- {
   "id": "c194",
   "hanzi": "不要这个",
   "es": "Este no",
@@ -11930,29 +11900,59 @@
   "unidad": "hsk1-u38"
  },
  {
-  "id": "c169",
-  "hanzi": "你去哪儿",
-  "es": "¿A dónde vas?",
-  "literal": "tú ir dónde",
-  "funcion": "situacional",
-  "registro": "coloquial",
-  "region": "norte",
+  "id": "c184",
+  "hanzi": "你好吗",
+  "es": "¿Cómo estás?",
+  "literal": "tú bien + pregunta",
+  "funcion": "cortesia",
+  "registro": "estandar",
+  "region": "general",
   "vigencia": "estable",
-  "uso": "Saludo de paso entre conocidos; no es indiscreto.",
+  "uso": "Muy de libro: los chinos rara vez lo usan como saludo; prefieren 最近怎么样？ o 吃了吗？.",
   "libro": "",
   "fuente": "borrador IA",
   "tipo": "chunk",
   "nivel": 1,
-  "pinyin": "nǐ qù nǎr",
-  "pinyin_habla": "nǐ qù nǎr",
+  "pinyin": "nǐ hǎo ma",
+  "pinyin_habla": "ní hǎo ma",
   "estado": "borrador-ia",
   "licencia": "CC BY-SA 4.0",
   "ejemplos": [
    {
-    "hanzi": "你去哪儿？——我去超市。",
-    "pinyin": "Nǐ qù nǎr? - Wǒ qù chāoshì.",
-    "pinyin_habla": "Nǐ qù nǎr? - Wǒ qù chāoshì.",
-    "es": "¿A dónde vas? —Al súper.",
+    "hanzi": "你好吗？——我很好，谢谢。",
+    "pinyin": "Nǐ hǎo ma? - Wǒ hěn hǎo, xièxie.",
+    "pinyin_habla": "Ní hǎo ma? - Wó hén hǎo, xièxie.",
+    "es": "¿Cómo estás? —Muy bien, gracias.",
+    "fuente": "borrador IA",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "unidad": "hsk1-u38"
+ },
+ {
+  "id": "c160",
+  "hanzi": "明天见",
+  "es": "Hasta mañana",
+  "literal": "mañana ver",
+  "funcion": "cortesia",
+  "registro": "neutro",
+  "region": "general",
+  "vigencia": "estable",
+  "uso": "Despedida de compañeros que se verán al día siguiente.",
+  "libro": "",
+  "fuente": "borrador IA",
+  "tipo": "chunk",
+  "nivel": 1,
+  "pinyin": "míngtiān jiàn",
+  "pinyin_habla": "míngtiān jiàn",
+  "estado": "borrador-ia",
+  "licencia": "CC BY-SA 4.0",
+  "ejemplos": [
+   {
+    "hanzi": "下课了，明天见！",
+    "pinyin": "Xiàkè le, míngtiān jiàn!",
+    "pinyin_habla": "Xiàkè le, míngtiān jiàn!",
+    "es": "Se acabó la clase, ¡hasta mañana!",
     "fuente": "borrador IA",
     "licencia": "CC BY-SA 4.0"
    }

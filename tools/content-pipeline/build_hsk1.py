@@ -382,6 +382,17 @@ class UnitDraft:
     items: list[str]
 
 
+def interleave(ids: list[str], colloquial) -> list[str]:
+    """Reparte los ítems coloquiales a intervalos regulares, sin cambiar el orden de cada grupo."""
+    marked = [i for i in ids if colloquial(i)]
+    rest = [i for i in ids if not colloquial(i)]
+    if not marked:
+        return list(ids)
+    slots = {int((k + 0.5) * len(ids) / len(marked)) for k in range(len(marked))}
+    marked_iter, rest_iter = iter(marked), iter(rest)
+    return [next(marked_iter) if position in slots else next(rest_iter) for position in range(len(ids))]
+
+
 def parse_units(text: str) -> list[UnitDraft]:
     units = []
     for line in _lines(text):
@@ -524,6 +535,7 @@ def build(words: list[HskWord], lexicon: Lexicon, glossary: dict[int, dict], chu
     items, out_units = [], []
     for order, unit in enumerate(units, start=1):
         unit_id = f"hsk1-u{order:02d}"
+        unit.items = interleave(unit.items, lambda i: i in by_id and by_id[i]["registro"] in ("coloquial", "internet"))
         for item_id in unit.items:
             if item_id not in by_id:
                 report.errors.append(f"{unit_id}: el ítem {item_id} no existe")
