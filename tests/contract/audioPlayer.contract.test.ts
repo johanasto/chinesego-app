@@ -30,6 +30,11 @@ const contract = (name: string, make: () => AudioPlayerPort) =>
       expect(await audio.play(ref('falta.opus'), { rate: 1 })).toEqual({ ok: false, error: 'missing_audio' });
       expect(audio.isPlaying()).toBe(false);
     });
+    it('reproduce la grabación del estudiante (RF-07a)', async () => {
+      const audio = make();
+      expect(await audio.playRecording('file:///cache/grabacion-1.m4a')).toEqual({ ok: true, value: undefined });
+      expect(audio.isPlaying()).toBe(true);
+    });
     it('parar sin nada sonando no falla', () => {
       expect(() => make().stop()).not.toThrow();
     });
@@ -53,5 +58,10 @@ describe('expo-audio · detalles', () => {
     expect(players[1]?.setPlaybackRate).toHaveBeenCalledWith(0.5);
     audio.stop();
     expect(players[1]?.remove).toHaveBeenCalled();
+  });
+
+  it('la grabación siempre suena a velocidad normal', async () => {
+    await createExpoAudioPlayer(() => null).playRecording('file:///cache/grabacion-1.m4a');
+    expect(players[0]?.setPlaybackRate).toHaveBeenCalledWith(1);
   });
 });

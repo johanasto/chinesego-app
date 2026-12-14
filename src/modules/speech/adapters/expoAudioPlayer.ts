@@ -14,21 +14,24 @@ export const createExpoAudioPlayer = (resolve: AudioResolver): AudioPlayerPort =
     current?.remove();
     current = null;
   };
+  const start = (source: AudioSource, rate: number) => {
+    try {
+      stop();
+      current = createAudioPlayer(source);
+      current.setPlaybackRate(clampRate(rate));
+      current.play();
+      return ok(undefined);
+    } catch {
+      stop();
+      return err('playback_failed' as const);
+    }
+  };
   return {
     play: async (ref, { rate }) => {
       const source = resolve(ref.file);
-      if (!source) return err('missing_audio');
-      try {
-        stop();
-        current = createAudioPlayer(source);
-        current.setPlaybackRate(clampRate(rate));
-        current.play();
-        return ok(undefined);
-      } catch {
-        stop();
-        return err('playback_failed');
-      }
+      return source ? start(source, rate) : err('missing_audio');
     },
+    playRecording: async (uri) => start({ uri }, 1),
     stop,
     isPlaying: () => current?.playing ?? false,
   };

@@ -129,8 +129,8 @@ anotada en la bitácora.
 **Prueba independiente:** grabar, escuchar y comparar; negar el micrófono y seguir
 (quickstart §2.4).
 
-- [ ] T050 [P] [US5] Pruebas de transición de estados de la grabación (`idle → recording → recorded → playing ⇄ recorded → discarded`; interrupción → `idle`; permiso negado → `unavailable`), en `src/modules/speech/domain/recording.test.ts`
-- [ ] T051 [US5] Máquina de estados de la grabación en `src/modules/speech/domain/recording.ts` y `RecorderPort` con expo-audio, más su doble y prueba de contrato, en `src/modules/speech/adapters/`
+- [x] T050 [P] [US5] Pruebas de transición de estados de la grabación (`idle → recording → recorded → playing ⇄ recorded → discarded`; interrupción → `idle`; permiso negado → `unavailable`), en `src/modules/speech/domain/recording.test.ts`
+- [x] T051 [US5] Máquina de estados de la grabación en `src/modules/speech/domain/recording.ts` y `RecorderPort` con expo-audio, más su doble y prueba de contrato, en `src/modules/speech/adapters/`
 - [ ] T052 [US5] Añadir la grabación al ejercicio "significado → decirlo", con descarte al terminar (Settings.keepRecordings = false por defecto) y degradación sin micrófono, en `src/modules/learner-pace/ui/exercises/SayIt.tsx` (RF-07a, RF-07a.1, RF-07a.2)
 
 ---

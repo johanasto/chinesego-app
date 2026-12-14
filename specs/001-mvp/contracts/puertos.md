@@ -52,6 +52,7 @@ interface ProgressRepository {
 // speech
 interface AudioPlayerPort {                            // AudioError: missing_audio | playback_failed
   play(ref: AudioRef, opts: { rate: number }): Promise<Result<void, AudioError>>
+  playRecording(uri: string): Promise<Result<void, AudioError>>  // la voz del estudiante, a velocidad 1 (RF-07a)
   stop(): void
   isPlaying(): boolean
 }
@@ -61,7 +62,9 @@ interface RecorderPort {
   stop(): Promise<Result<Recording, RecorderError>>
   isRecording(): boolean
   onInterrupted(cb: () => void): Unsubscribe
+  discard(recording: Recording): Promise<void>      // RF-07a.1: borra archivo o blob; nunca falla
 }
+// Recording = { uri: string; durationMs: number }  (temporal, sin base de datos)
 
 // design-system (feedback de interfaz)
 interface FeedbackPort {                              // consulta AudioPlayerPort y RecorderPort

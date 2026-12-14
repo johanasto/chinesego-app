@@ -12,6 +12,11 @@ export const createFakeAudioPlayer = (available: (file: string) => boolean = () 
       played.push({ file: ref.file, rate: clampRate(rate) });
       return ok(undefined);
     },
+    playRecording: async (uri) => {
+      playing = true;
+      played.push({ file: uri, rate: 1 });
+      return ok(undefined);
+    },
     stop: () => {
       playing = false;
     },
