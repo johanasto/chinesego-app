@@ -7,20 +7,11 @@ import pathlib
 import subprocess
 
 
-# Recorta el silencio del principio (deja 80 ms) y del final (deja 150 ms). Kokoro v1.0 deja
-# ~0,4 s delante y ~1 s detrás: con ese silencio el audio tarda en empezar (RNF-03).
-TRIM = (
-    "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08,"
-    "areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.15,areverse,"
-)
-
-
-def to_opus(wav: pathlib.Path, out: pathlib.Path, trim: bool = False) -> int:
+def to_opus(wav: pathlib.Path, out: pathlib.Path) -> int:
     """Convierte y devuelve la duración en milisegundos."""
     out.parent.mkdir(parents=True, exist_ok=True)
-    filters = (TRIM if trim else "") + "loudnorm=I=-18:TP=-1.5:LRA=11"
     subprocess.run(
-        ["ffmpeg", "-loglevel", "error", "-y", "-i", str(wav), "-af", filters,
+        ["ffmpeg", "-loglevel", "error", "-y", "-i", str(wav), "-af", "loudnorm=I=-18:TP=-1.5:LRA=11",
          "-ac", "1", "-ar", "48000", "-c:a", "libopus", "-b:a", "40k", str(out)],
         check=True,
     )

@@ -18,20 +18,20 @@
   "por_defecto": false
  },
  {
-  "id": "kokoro-zm010",
+  "id": "kokoro-yunxi",
   "nombre": "Hombre 1",
   "genero": "hombre",
-  "motor": "Kokoro-82M v1.1-zh",
-  "voz_motor": "zm_010",
+  "motor": "Kokoro-82M v1.0",
+  "voz_motor": "zm_yunxi",
   "licencia": "Apache-2.0",
   "por_defecto": false
  },
  {
-  "id": "kokoro-zm014",
+  "id": "kokoro-yunjian",
   "nombre": "Hombre 2",
   "genero": "hombre",
-  "motor": "Kokoro-82M v1.1-zh",
-  "voz_motor": "zm_014",
+  "motor": "Kokoro-82M v1.0",
+  "voz_motor": "zm_yunjian",
   "licencia": "Apache-2.0",
   "por_defecto": false
  }

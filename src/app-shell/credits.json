@@ -49,12 +49,12 @@
     },
     {
       "name": "Hombre 1",
-      "engine": "Kokoro-82M v1.1-zh",
+      "engine": "Kokoro-82M v1.0",
       "license": "Apache-2.0"
     },
     {
       "name": "Hombre 2",
-      "engine": "Kokoro-82M v1.1-zh",
+      "engine": "Kokoro-82M v1.0",
       "license": "Apache-2.0"
     }
   ],

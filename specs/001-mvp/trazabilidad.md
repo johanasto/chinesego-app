@@ -38,7 +38,7 @@ verde y 1 saltada a propósito (solo corre en el proyecto claro).
 | RF-10 | Progreso informativo, sin XP | US6 | T057 | sistema + revisión | I `tests/integration/progress.test.ts` · S `tests/e2e/us6-progress.spec.ts` | ✅ |
 | RF-11 | Ajustes: ritmo, jerga (suspende sin borrar), pinyin, velocidad… | US7 | T061 | pares | U `src/modules/learner-pace/domain/settings.test.ts`, `composeSession.test.ts` · C `reviewCardRepository.contract.test.ts`, `settingsRepository.contract.test.ts` · I `tests/integration/settings.test.ts` · S `us7-settings-pairwise.spec.ts` (9 casos por pares) | ✅ |
 | RF-11.1 | Sonidos y vibración según la tabla de decisión | US7 | T060 | tabla de decisión | U `src/modules/design-system/feedback/feedback.test.ts` · C `tests/contract/feedback.contract.test.ts` | ✅ |
-| RF-11.2 | 4 voces (2 de mujer, 2 de hombre), con muestra; la de por defecto como respaldo | US7 | T075, T076, T076a, T076b | particiones (voz válida, desconocida, nula) | U `src/modules/speech/domain/voice.test.ts`, `src/modules/speech/ui/VoicePicker.test.tsx`, `settings.test.ts`, `credits.test.ts` · C `audioPlayer.contract.test.ts`, `contentRepository.contract.test.ts` · I `settings.test.ts` · P `test_validate.py`, `test_build_hsk1.py`, `test_audio_tones.py` · S `tests/e2e/us7-voice.spec.ts` | ◐ falta que el usuario escuche las voces en el teléfono y elija la que prefiere |
+| RF-11.2 | 4 voces (2 de mujer, 2 de hombre), con muestra; la de por defecto como respaldo | US7 | T075, T076, T076a, T076b | particiones (voz válida, desconocida, nula) | U `src/modules/speech/domain/voice.test.ts`, `src/modules/speech/ui/VoicePicker.test.tsx`, `settings.test.ts`, `credits.test.ts` · C `audioPlayer.contract.test.ts`, `contentRepository.contract.test.ts` · I `settings.test.ts` · P `test_validate.py`, `test_build_hsk1.py`, `test_audio_tones.py` · S `tests/e2e/us7-voice.spec.ts` | ✅ voces de hombre elegidas por el usuario: las más citadas (zm_yunxi, zm_yunjian) |
 | RF-12 | Exportar e importar todo el progreso en un archivo | US8 | T065, T066 | fuzzing, valores límite | U `src/modules/platform/domain/backup.test.ts` · C `tests/contract/backup.contract.test.ts` · I `tests/integration/backup-roundtrip.test.ts` · S `tests/e2e/us8-backup.spec.ts` | ✅ (Android: T084, paso 6) |
 | RF-14 | Unidades de 8–12 ítems; sello al 80 % recordado | US6 | T055, T056, T058 | transición de estados, valores límite 8–12 | U `src/modules/progress/domain/seals.test.ts`, `src/modules/design-system/components/components.test.tsx` · P `test_validate.py` (valores límite 8–12) · I `progress.test.ts` | ✅ |
 | RF-15 | Semanas constantes (≥ N días de lunes a domingo) | US6 | T055, T057 | valores límite (domingo/lunes, N) | U `src/modules/progress/domain/weeks.test.ts` · I `progress.test.ts` · S `us6-progress.spec.ts` | ✅ |
@@ -88,5 +88,5 @@ verde y 1 saltada a propósito (solo corre en el proyecto claro).
    (RF-18.1), la letra grande de Android (RNF-13) y el tiempo real de la sesión (RF-06.1
    y SC-001).
 2. **Fuentes chinas** (T019, aplazada): RNF-02 y RNF-06 quedan en parte hasta incluirlas.
-3. **Elección de voz** (RF-11.2): el usuario debe escuchar las 4 voces y decir cuál
-   prefiere como voz por defecto.
+3. **Voces** (RF-11.2): el usuario pidió las 2 voces de hombre más usadas, en lugar de
+   escucharlas una a una. La voz por defecto sigue siendo Mujer 1.

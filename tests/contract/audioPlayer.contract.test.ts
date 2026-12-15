@@ -57,7 +57,7 @@ describe('voz elegida (RF-11.2)', () => {
     const resolve = jest.fn((file: string, voice: string) => ({ uri: `${voice}/${file}` }));
     const audio = createExpoAudioPlayer(resolve, DEFAULT_VOICE);
     await audio.play(ref('audio/w0001.opus'), { rate: 1, voice: 'melo-zh' });
-    await audio.play(ref('audio/w0002.opus'), { rate: 1, voice: 'kokoro-zm014' });
+    await audio.play(ref('audio/w0002.opus'), { rate: 1, voice: 'kokoro-yunjian' });
     await audio.play(ref('audio/w0003.opus'), { rate: 1, voice: null });
     expect(resolve.mock.calls).toEqual([
       ['audio/w0001.opus', 'melo-zh'],

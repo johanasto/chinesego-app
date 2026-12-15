@@ -7,7 +7,7 @@ import { VoicePicker } from './VoicePicker';
 const voice = (id: string, name: string, gender: Voice['gender'], isDefault = false): Voice => ({
   id, name, gender, engine: 'motor', license: 'MIT', isDefault,
 });
-const VOICES = [voice('kokoro-zf001', 'Mujer 1', 'mujer', true), voice('melo-zh', 'Mujer 2', 'mujer'), voice('kokoro-zm010', 'Hombre 1', 'hombre')];
+const VOICES = [voice('kokoro-zf001', 'Mujer 1', 'mujer', true), voice('melo-zh', 'Mujer 2', 'mujer'), voice('kokoro-yunxi', 'Hombre 1', 'hombre')];
 
 const show = async (props: Partial<Parameters<typeof VoicePicker>[0]> = {}) => {
   const onChange = jest.fn();
@@ -32,7 +32,7 @@ describe('VoicePicker (RF-11.2)', () => {
     const { onChange } = await show({ value: 'melo-zh' });
     await fireEvent.press(screen.getByRole('radio', { name: 'Hombre 1' }));
     await fireEvent.press(screen.getByRole('radio', { name: /^Mujer 1 \(por defecto\)/ }));
-    expect(onChange.mock.calls).toEqual([['kokoro-zm010'], [null]]);
+    expect(onChange.mock.calls).toEqual([['kokoro-yunxi'], [null]]);
   });
 
   it('una voz guardada que ya no existe se muestra como la de por defecto', async () => {

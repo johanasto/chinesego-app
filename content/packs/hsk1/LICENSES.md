@@ -23,5 +23,5 @@ El audio es voz sintética, generada una vez con TTS locales y libres (`tools/co
 
 - **Mujer 1** (por defecto): Kokoro-82M v1.1-zh (`zf_001`), Apache-2.0.
 - **Mujer 2**: MeloTTS-Chinese (`ZH`), MIT.
-- **Hombre 1**: Kokoro-82M v1.1-zh (`zm_010`), Apache-2.0.
-- **Hombre 2**: Kokoro-82M v1.1-zh (`zm_014`), Apache-2.0.
+- **Hombre 1**: Kokoro-82M v1.0 (`zm_yunxi`), Apache-2.0.
+- **Hombre 2**: Kokoro-82M v1.0 (`zm_yunjian`), Apache-2.0.

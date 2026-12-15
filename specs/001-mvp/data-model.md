@@ -63,8 +63,8 @@ Tipos base:
 |---|---|---|---|
 | `kokoro-zf001` | Mujer 1 (por defecto) | Kokoro-82M v1.1-zh, `zf_001` | Apache-2.0 |
 | `melo-zh` | Mujer 2 | MeloTTS-Chinese (única voz china) | MIT |
-| `kokoro-zm010` | Hombre 1 | Kokoro-82M v1.1-zh, `zm_010` | Apache-2.0 |
-| `kokoro-zm014` | Hombre 2 | Kokoro-82M v1.1-zh, `zm_014` | Apache-2.0 |
+| `kokoro-yunxi` | Hombre 1 | Kokoro-82M v1.0, `zm_yunxi` | Apache-2.0 |
+| `kokoro-yunjian` | Hombre 2 | Kokoro-82M v1.0, `zm_yunjian` | Apache-2.0 |
 
 La lista vive en `content/packs/<paquete>/voces.json`.
 

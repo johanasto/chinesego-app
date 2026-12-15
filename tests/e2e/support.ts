@@ -39,3 +39,10 @@ export const answerOne = async (page: Page) => {
   };
   await expect.poll(current, { timeout: 10_000 }).toBeGreaterThan(before);
 };
+
+/** Espera a que el service worker controle la página (tras la primera visita, al recargar). */
+export const controlled = async (page: Page) => {
+  await page.evaluate(() => navigator.serviceWorker.ready);
+  await page.reload();
+  await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller)).toBe(true);
+};

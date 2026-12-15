@@ -1,6 +1,6 @@
 [
  {"id": "kokoro-zf001", "nombre": "Mujer 1", "genero": "mujer", "motor": "Kokoro-82M v1.1-zh", "voz_motor": "zf_001", "licencia": "Apache-2.0", "por_defecto": true},
  {"id": "melo-zh", "nombre": "Mujer 2", "genero": "mujer", "motor": "MeloTTS-Chinese", "voz_motor": "ZH", "licencia": "MIT", "por_defecto": false},
- {"id": "kokoro-zm010", "nombre": "Hombre 1", "genero": "hombre", "motor": "Kokoro-82M v1.1-zh", "voz_motor": "zm_010", "licencia": "Apache-2.0", "por_defecto": false},
- {"id": "kokoro-zm014", "nombre": "Hombre 2", "genero": "hombre", "motor": "Kokoro-82M v1.1-zh", "voz_motor": "zm_014", "licencia": "Apache-2.0", "por_defecto": false}
+ {"id": "kokoro-yunxi", "nombre": "Hombre 1", "genero": "hombre", "motor": "Kokoro-82M v1.0", "voz_motor": "zm_yunxi", "licencia": "Apache-2.0", "por_defecto": false},
+ {"id": "kokoro-yunjian", "nombre": "Hombre 2", "genero": "hombre", "motor": "Kokoro-82M v1.0", "voz_motor": "zm_yunjian", "licencia": "Apache-2.0", "por_defecto": false}
 ]

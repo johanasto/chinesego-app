@@ -72,8 +72,8 @@ describe('Ajustes (US7)', () => {
   it('guarda la voz elegida y vuelve a la de por defecto con null (RF-11.2)', async () => {
     const w = await world();
     expect((await w.service.get(L)).voice).toBeNull();
-    expect(isOk(await w.service.update(L, { voice: 'kokoro-zm014' }))).toBe(true);
-    expect((await w.service.get(L)).voice).toBe('kokoro-zm014');
+    expect(isOk(await w.service.update(L, { voice: 'kokoro-yunjian' }))).toBe(true);
+    expect((await w.service.get(L)).voice).toBe('kokoro-yunjian');
     expect(await w.service.update(L, { voice: 'Voz Rara' })).toEqual({ ok: false, error: { kind: 'invalid', fields: ['voice'] } });
     expect(isOk(await w.service.update(L, { voice: null }))).toBe(true);
     expect((await w.service.get(L)).voice).toBeNull();

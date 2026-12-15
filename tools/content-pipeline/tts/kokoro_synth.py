@@ -52,6 +52,38 @@ def v10_phonemes(text: str, syllables: list[str], tones: list[int]) -> str:
     return out.replace(chr(815), "")
 
 
+def trim_silence(audio, rate: int = 24000):
+    """Kokoro v1.0 deja ~0,4 s delante (a veces con un ruido corto) y ~1 s detrás: con ese
+    silencio el audio tarda en empezar (RNF-03). Se busca la voz (tramos de 10 ms a menos de
+    40 dB del pico), se descartan los ruidos cortos y flojos de los extremos y se amplía el
+    corte mientras quede sonido a menos de 55 dB del pico, para no comerse el arranque de
+    las fricativas (la «sh» de 十). Deja 80 ms delante y 150 ms detrás."""
+    import numpy as np
+
+    frame = rate // 100
+    n = len(audio) // frame
+    if n == 0:
+        return audio
+    rms = np.sqrt(np.mean(audio[: n * frame].reshape(n, frame) ** 2, axis=1))
+    db = 20 * np.log10(np.maximum(rms, 1e-9))
+    peak = db.max()
+    active = np.flatnonzero(db > peak - 40)
+    segments = np.split(active, np.flatnonzero(np.diff(active) > 15) + 1)  # pausas > 150 ms
+    loud = lambda seg: len(seg) >= 8 or db[seg].max() > peak - 15  # noqa: E731
+    while len(segments) > 1 and not loud(segments[0]):
+        segments.pop(0)
+    while len(segments) > 1 and not loud(segments[-1]):
+        segments.pop()
+    first, last = segments[0][0], segments[-1][-1]
+    while first > 0 and db[first - 1] > peak - 55:
+        first -= 1
+    while last < n - 1 and db[last + 1] > peak - 55:
+        last += 1
+    start = max(0, first * frame - rate * 80 // 1000)
+    end = min(len(audio), (last + 1) * frame + rate * 150 // 1000)
+    return audio[start:end]
+
+
 def main(plan_file: str, audio_dir: str, voice_id: str, voice: str, repo: str = REPO) -> int:
     plan = json.loads(pathlib.Path(plan_file).read_text(encoding="utf-8"))
     out_dir = pathlib.Path(audio_dir) / voice_id
@@ -72,8 +104,9 @@ def main(plan_file: str, audio_dir: str, voice_id: str, voice: str, repo: str = 
                 phonemes = "".join(r.phonemes for r in g2p(entry["text"]))
             audio = [r.audio.numpy() for r in tts.generate_from_tokens(phonemes, voice=voice, speed=1.0)]
             wav = pathlib.Path(tmp) / f"{entry['key']}.wav"
-            sf.write(wav, audio[0] if len(audio) == 1 else __import__("numpy").concatenate(audio), 24000)
-            durations[entry["key"]] = to_opus(wav, out_dir / f"{entry['key']}.opus", trim=repo == REPO_V10)
+            samples = audio[0] if len(audio) == 1 else __import__("numpy").concatenate(audio)
+            sf.write(wav, trim_silence(samples) if repo == REPO_V10 else samples, 24000)
+            durations[entry["key"]] = to_opus(wav, out_dir / f"{entry['key']}.opus")
             if len(durations) % 10 == 0:
                 save_durations(out_dir, durations, warnings)
     save_durations(out_dir, durations, warnings, final=True)

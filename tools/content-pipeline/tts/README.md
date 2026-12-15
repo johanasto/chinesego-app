@@ -6,7 +6,8 @@ cada motor, que a veces se equivoca (只 «zhǐ», 喂 «wèi»…).
 
 | Voz | Motor | Licencia |
 |---|---|---|
-| `kokoro-zf001`, `kokoro-zm010`, `kokoro-zm014` | Kokoro-82M v1.1-zh (`hexgrad/Kokoro-82M-v1.1-zh`) | Apache-2.0 |
+| `kokoro-zf001` | Kokoro-82M v1.1-zh (`hexgrad/Kokoro-82M-v1.1-zh`) | Apache-2.0 |
+| `kokoro-yunxi`, `kokoro-yunjian` | Kokoro-82M v1.0 (`hexgrad/Kokoro-82M`) | Apache-2.0 |
 | `melo-zh` | MeloTTS-Chinese (`myshell-ai/MeloTTS`) | MIT |
 
 ## Qué hace falta
@@ -42,8 +43,8 @@ Desde `tools/content-pipeline/`:
 export HF_HUB_DISABLE_XET=1 OMP_NUM_THREADS=1
 A=../../content/packs/hsk1/audio
 kokoro-venv/bin/python -I tts/kokoro_synth.py /tmp/plan.json $A kokoro-zf001 zf_001 &
-kokoro-venv/bin/python -I tts/kokoro_synth.py /tmp/plan.json $A kokoro-zm010 zm_010 &
-kokoro-venv/bin/python -I tts/kokoro_synth.py /tmp/plan.json $A kokoro-zm014 zm_014 &
+kokoro-venv/bin/python -I tts/kokoro_synth.py /tmp/plan.json $A kokoro-yunxi zm_yunxi hexgrad/Kokoro-82M &
+kokoro-venv/bin/python -I tts/kokoro_synth.py /tmp/plan.json $A kokoro-yunjian zm_yunjian hexgrad/Kokoro-82M &
 melo-venv/bin/python -I tts/melo_synth.py /tmp/plan.json $A melo-zh &
 wait
 .venv/bin/python -I -c "import sys; sys.path.insert(0,'.'); import build_hsk1; sys.exit(build_hsk1.main())"
@@ -56,6 +57,7 @@ wait
   forma. En esos se usan los tonos del propio motor.
 - `build_hsk1.py` pone las duraciones en `items.json`, copia `voces.json` y añade las voces a
   `LICENSES.md`.
+- Las voces de hombre usan Kokoro v1.0: son las voces chinas de hombre más citadas de Kokoro (zm_yunxi y zm_yunjian), y v1.1-zh no las trae. v1.0 lee el pinyin del diccionario, sin cambios de tono, así que `kokoro_synth.py` escribe sus fonemas a partir de las sílabas y los tonos del plan (`hanzi_plan` en `../audio_tones.py`).
 - Un proceso por voz y un hilo por proceso (`OMP_NUM_THREADS=1`) es más rápido que dejar que
   los procesos compitan por los núcleos.
 - MeloTTS tiene azar: se fija la semilla en cada texto para que el audio salga igual.

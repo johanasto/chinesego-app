@@ -15,7 +15,7 @@ headless con la emulación de Pixel 7 (412 × 915), en tema claro y oscuro, rama
 | D-04 | Créditos llamaba "frases" a las palabras | baja | media | RF-03.3 | corregido |
 | D-05 | El botón "Prueba técnica (T003)" sale en Hoy | media | alta | Supuestos de la spec | nuevo: decide el usuario |
 | D-06 | Los enlaces directos abren pantallas sin pasar la bienvenida | baja | baja | RF-01 | nuevo |
-| D-07 | La prueba e2e "sin conexión" de US9 falló una vez con carga | baja | media | RF-17c | en análisis |
+| D-07 | Pruebas e2e intermitentes al correr todas juntas | baja | media | RF-17c, RF-11 | corregido |
 
 ## Detalle
 
@@ -74,10 +74,19 @@ headless con la emulación de Pixel 7 (412 × 915), en tema claro y oscuro, rama
 - **Impacto:** bajo. La app instalada siempre abre en `/`, y en Android no hay barra de
   direcciones. Queda abierto. Si se corrige, la solución es una guarda en `_layout.tsx`.
 
-### D-07 — Prueba intermitente
-- **Pasos:** `npm run test:e2e` completo, con las 64 pruebas en paralelo.
-- **Obtenido:** "sin conexión: la app abre y se puede estudiar" falló 1 vez en 4 pasadas
-  completas. Sola pasó 6 de 6 veces.
-- **Análisis:** la falla sale con carga alta. Es un fallo de la prueba, no del producto,
-  y se vigila. Si se repite, se le dará más tiempo de espera al registro del service
-  worker.
+### D-07 — Pruebas intermitentes
+- **Pasos:** `npm run test:e2e` completo, con las pruebas en paralelo.
+- **Obtenido:** fallos que no se repiten al correr cada prueba sola:
+  - "sin conexión" (US9) veía "Nueva versión lista" en lugar de "Al día.";
+  - un caso de ajustes por pares (US7) pasó de 30 s, cuando solo tarda unos 6 s.
+- **Causa:**
+  1. La prueba "versión nueva" cambia `dist/sw.js`, que comparten todas las pruebas: si
+     corría a la vez, las demás veían una versión nueva.
+  2. Cada contexto del navegador precarga unos 30 MB de audio en el service worker. Con
+     todas las pruebas a la vez, alguna pasaba de los 30 s.
+- **Corrección:**
+  1. "versión nueva" está ahora en `tests/e2e/us9-nueva-version.spec.ts` y corre sola, en
+     su propio proyecto de `playwright.config.ts` (`chromium-actualizacion`), después de
+     las demás.
+  2. El tiempo máximo por prueba pasa a 60 s.
+- **Prueba:** dos pasadas completas seguidas, con 65 de 65 pruebas en verde.

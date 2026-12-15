@@ -31,7 +31,7 @@ describe('parseSettings', () => {
     ['pace', 'turbo', 'estandar'],
     // Voz (RF-11.2): null = la voz por defecto del paquete.
     ['voice', 'melo-zh', 'melo-zh'],
-    ['voice', 'kokoro-zm014', 'kokoro-zm014'],
+    ['voice', 'kokoro-yunjian', 'kokoro-yunjian'],
     ['voice', null, null],
     ['voice', '', null],
     ['voice', 'Voz Rara', null],

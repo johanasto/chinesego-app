@@ -25,7 +25,7 @@ test('elegir "Hombre 2", escuchar la muestra y que se recuerde', async ({ page }
   await voices.getByRole('radio', { name: /^Hombre 2/ }).click();
   await expect(page.getByText('Voz guardada. Suena así desde el siguiente audio.')).toBeVisible();
   await page.getByRole('button', { name: 'Escuchar esta voz' }).click();
-  await expect.poll(() => audioRequests.some((url) => url.includes('kokoro-zm014'))).toBe(true);
+  await expect.poll(() => audioRequests.some((url) => url.includes('kokoro-yunjian'))).toBe(true);
   await expect(page.getByText('Este audio no está en el teléfono.')).toHaveCount(0);
 
   await page.reload();
@@ -34,5 +34,5 @@ test('elegir "Hombre 2", escuchar la muestra y que se recuerde', async ({ page }
   // La ficha suena con la voz elegida.
   await page.goto('/item/w147');
   await page.getByRole('button', { name: /Escuchar/ }).first().click();
-  await expect.poll(() => audioRequests.filter((url) => url.includes('kokoro-zm014')).length).toBeGreaterThan(1);
+  await expect.poll(() => audioRequests.filter((url) => url.includes('kokoro-yunjian')).length).toBeGreaterThan(1);
 });

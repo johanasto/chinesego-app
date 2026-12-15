@@ -7,7 +7,7 @@ describe('paquete HSK 1 incluido (T076b)', () => {
     expect(result.ok).toBe(true);
     if (!result.ok) return;
     const voices = await result.value.listVoices();
-    expect(voices.map((v) => v.id)).toEqual(['kokoro-zf001', 'melo-zh', 'kokoro-zm010', 'kokoro-zm014']);
+    expect(voices.map((v) => v.id)).toEqual(['kokoro-zf001', 'melo-zh', 'kokoro-yunxi', 'kokoro-yunjian']);
     expect(HSK1_DEFAULT_VOICE).toBe('kokoro-zf001');
     expect((await result.value.listItems(1)).length).toBeGreaterThan(300);
   });
@@ -16,7 +16,7 @@ describe('paquete HSK 1 incluido (T076b)', () => {
     const map = { 'melo-zh/w147.opus': 7, 'kokoro-zf001/w147-e1.opus': 8 };
     expect(resolveHsk1Audio('audio/w147.opus', 'melo-zh', map)).toBe(7);
     expect(resolveHsk1Audio('audio/w147-e1.opus', 'kokoro-zf001', map)).toBe(8);
-    expect(resolveHsk1Audio('audio/w147.opus', 'kokoro-zm014', map)).toBeNull();
+    expect(resolveHsk1Audio('audio/w147.opus', 'kokoro-yunjian', map)).toBeNull();
   });
 
   it('cada audio de la voz por defecto que pide el paquete está en el mapa', async () => {
