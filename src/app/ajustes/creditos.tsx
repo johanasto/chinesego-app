@@ -20,10 +20,15 @@ export default function CreditsScreen() {
         <AppText variant="title" accessibilityRole="header">
           Voz
         </AppText>
-        {credits.voice ? (
-          <AppText>
-            El audio de estudio es una voz sintética ({credits.voice.name}, {credits.voice.license}), no una persona.
-          </AppText>
+        {credits.voices.length > 0 ? (
+          <>
+            <AppText>El audio de estudio es una voz sintética, no una persona. Puedes elegirla en Ajustes.</AppText>
+            {credits.voices.map((v) => (
+              <AppText key={v.name}>
+                {v.name}: {v.engine}, licencia {v.license}.
+              </AppText>
+            ))}
+          </>
         ) : (
           <AppText>Por ahora la app no tiene audio de estudio. Cuando lo tenga será una voz sintética, y lo diremos aquí.</AppText>
         )}

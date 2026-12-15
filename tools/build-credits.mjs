@@ -1,5 +1,6 @@
 // Créditos y licencias (T062, RF-03.3) a partir de datos reales, sin escribir nada a mano:
-// - contenido: la fuente y la licencia de cada ítem del paquete que lleva la app;
+// - contenido: la fuente y la licencia de cada ítem y ejemplo del paquete que lleva la app;
+// - voces: content/packs/hsk1/voces.json (RF-11.2);
 // - sonidos: assets/sounds/LICENSES.md;
 // - bibliotecas: las dependencias directas que van dentro de la app, con la licencia que
 //   declara su package.json en node_modules (se excluyen las de pruebas y lint).
@@ -12,11 +13,18 @@ import { fileURLToPath } from 'node:url';
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const read = (file) => fs.readFileSync(path.join(root, file), 'utf8');
 
-const pack = JSON.parse(read('content/packs/dev/pack.json'));
+const PACK = 'content/packs/hsk1';
+const items = JSON.parse(read(`${PACK}/items.json`));
 const groups = new Map();
-for (const item of pack.items) {
-  const key = `${item.fuente}\u0000${item.licencia}`;
+const count = (source, license) => {
+  const key = `${source}\u0000${license}`;
   groups.set(key, (groups.get(key) ?? 0) + 1);
+};
+for (const item of items) {
+  count(item.fuente, item.licencia);
+  for (const example of item.ejemplos) {
+    count(example.fuente.startsWith('Tatoeba') ? 'Tatoeba (ejemplos)' : `${example.fuente} (ejemplos)`, example.licencia);
+  }
 }
 const content = [...groups.entries()]
   .map(([key, items]) => {
@@ -47,7 +55,7 @@ const credits = {
   content,
   sounds,
   fonts: 'La app usa las letras del sistema del dispositivo; no incluye archivos de fuentes propios.',
-  voice: null, // Aún no hay voz: el audio de estudio llegará con T075 y se nombrará aquí.
+  voices: JSON.parse(read(`${PACK}/voces.json`)).map((v) => ({ name: v.nombre, engine: v.motor, license: v.licencia })),
   libraries,
 };
 fs.writeFileSync(path.join(root, 'src/app-shell/credits.json'), `${JSON.stringify(credits, null, 2)}\n`);
@@ -55,10 +63,10 @@ fs.writeFileSync(path.join(root, 'src/app-shell/credits.json'), `${JSON.stringif
 const md = [
   '# Licencias del contenido',
   '',
-  'Generado por `tools/build-credits.mjs` a partir del paquete `content/packs/dev/pack.json`.',
+  `Generado por \`tools/build-credits.mjs\` a partir del paquete \`${PACK}\` (detalle en su LICENSES.md).`,
   'No se edita a mano.',
   '',
-  '| Fuente | Licencia | Ítems |',
+  '| Fuente | Licencia | Textos |',
   '|---|---|---|',
   ...content.map((c) => `| ${c.source} | ${c.license} | ${c.items} |`),
   '',

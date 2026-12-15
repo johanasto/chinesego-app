@@ -1,6 +1,8 @@
 // Integración de la US6 (T055-T056): sesiones reales sobre SQLite (sql.js) con el paquete de
 // desarrollo. Simula varios días y comprueba constancia, progreso informativo y el sello.
-import { composeServices, loadBundledContent, type AppServices } from '../../src/app-shell/composition';
+import devPack from '../../content/packs/dev/pack.json';
+import { composeServices, type AppServices } from '../../src/app-shell/composition';
+import { loadJsonContentRepository, type ContentPackData } from '../../src/modules/curriculum/adapters/jsonContentRepository';
 import { DEFAULT_SETTINGS } from '../../src/modules/learner-pace';
 import { createFakeBackup } from '../../src/modules/platform/adapters/backup/fakeBackup';
 import { createInstall } from '../../src/modules/platform/adapters/persistence';
@@ -26,6 +28,13 @@ jest.mock('expo-sharing', () => ({}));
 jest.mock('expo-document-picker', () => ({}));
 jest.mock('expo-updates', () => ({}));
 
+// El paquete de desarrollo (11 ítems, 1 unidad) hace las cuentas fáciles de seguir.
+const devContent = () => {
+  const result = loadJsonContentRepository(devPack as ContentPackData);
+  if (!isOk(result)) throw new Error('paquete de desarrollo');
+  return result.value;
+};
+
 // Lunes 14 de diciembre de 2026, 19:00.
 const DAY_MS = 86_400_000;
 const START = new Date(2026, 11, 14, 19, 0).getTime();
@@ -40,7 +49,7 @@ const world = async (): Promise<World> => {
     db,
     clock,
     ids: createSequentialIds('id'),
-    content: loadBundledContent(),
+    content: devContent(),
     audio: createFakeAudioPlayer().player,
     recorder: createFakeRecorder().recorder,
     feedback: createFakeFeedback().feedback,

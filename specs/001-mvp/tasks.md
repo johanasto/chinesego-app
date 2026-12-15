@@ -192,9 +192,9 @@ nada (quickstart §2.8).
 - [x] T073 Generar el borrador de HSK 1: 300 palabras y ≈ 100 chunks, con traducción, nota, ejemplo de Tatoeba y unidades de 8–12 ítems, en `content/packs/hsk1/items.json` y `units.json` (RF-03.1)
 - [x] T074 Revisión por un segundo modelo, marcado como `revisado-ia` y validación al 100 % (SC-007), con un informe en `content/packs/hsk1/REVISION.md`
 - [x] T075 Escucha de muestra: generar 20 ítems con MeloTTS y con Kokoro; el usuario elige la voz (requiere el OK del usuario para instalar Docker o WSL2 si se elige MeloTTS); anotar la elección en `docs/bitacora.md` (hecho en la nube, sin Docker: el usuario pidió dejar 4 voces para probarlas en la app, RF-11.2)
-- [ ] T076 Sintetizar todo el audio (≈ 816 archivos por voz × 4 voces, Opus de 40 kbps) con los tonos de `pinyin_habla`, en `content/packs/hsk1/audio/<voz>/`, `voces.json` y `LICENSES.md`
-- [ ] T076a Voz en Ajustes (RF-11.2): `Settings.voice`, selector con muestra y reproducción con la voz elegida (si falta, la voz por defecto), con pruebas
-- [ ] T076b Conectar el audio y el paquete HSK 1 a la app: mapa de archivos de audio generado, Opus en Metro, el paquete HSK 1 en lugar del de desarrollo y validación del paquete con audio
+- [x] T076 Sintetizar todo el audio (≈ 816 archivos por voz × 4 voces, Opus de 40 kbps) con los tonos de `pinyin_habla`, en `content/packs/hsk1/audio/<voz>/`, `voces.json` y `LICENSES.md`
+- [x] T076a Voz en Ajustes (RF-11.2): `Settings.voice`, selector con muestra y reproducción con la voz elegida (si falta, la voz por defecto), con pruebas
+- [x] T076b Conectar el audio y el paquete HSK 1 a la app: mapa de archivos de audio generado, Opus en Metro, el paquete HSK 1 en lugar del de desarrollo y validación del paquete con audio
 - [x] T077 Comprobar la proporción estándar/coloquial de 75/25 en 7 días simulados (± 10 %) en `tests/integration/exposure-ratio.test.ts` (RF-03.1)
 
 ---

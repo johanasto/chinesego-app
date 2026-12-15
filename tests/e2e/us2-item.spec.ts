@@ -9,7 +9,7 @@ const serious = async (page: Page) =>
 
 test('ficha de un ítem coloquial: etiquetas, aviso de estado y "de libro"', async ({ page }) => {
   await page.goto('/item/c001');
-  await expect(page.getByText('⚠ Borrador de IA, sin revisar')).toBeVisible();
+  await expect(page.getByText('⚠ Revisado por IA, pendiente de nativo')).toBeVisible();
   await expect(page.getByLabel('Registro: Coloquial')).toBeVisible();
   await expect(page.getByLabel('Región: Norte')).toBeVisible();
   await expect(page.getByText('De libro: 没关系')).toBeVisible();

@@ -24,5 +24,7 @@ module.exports = {
     '!src/**/index.ts',
   ],
   coverageThreshold,
+  // Metro convierte cada audio en un número; en Jest basta un sustituto.
+  moduleNameMapper: { '\\.opus$': '<rootDir>/tests/support/assetStub.js' },
   clearMocks: true,
 };

@@ -1,9 +1,9 @@
 // Raíz de composición (ADR 0006): el único lugar que conoce los adaptadores concretos.
 // Las pantallas reciben los servicios por contexto; las pruebas pasan dobles.
 import appConfig from '../../app.json';
-import devPack from '../../content/packs/dev/pack.json';
 import type { ContentRepository } from '../modules/curriculum';
-import { loadJsonContentRepository, type ContentPackData } from '../modules/curriculum/adapters/jsonContentRepository';
+import { loadJsonContentRepository } from '../modules/curriculum/adapters/jsonContentRepository';
+import { HSK1_DEFAULT_VOICE, HSK1_PACK, resolveHsk1Audio } from './hsk1Content';
 import {
   createItemQuery,
   createOnboardingService,
@@ -154,18 +154,15 @@ export const composeServices = (infra: Infrastructure): AppServices => {
   };
 };
 
-/**
- * Contenido de la v0.1 en desarrollo: el paquete generado desde la semilla (sin audio).
- * Se sustituirá por el paquete real de HSK 1 cuando exista (Fase 4).
- */
 /** Versión de la app (app.json). */
 export const APP_VERSION: string = appConfig.expo.version;
 
 /** Versión del paquete de contenido incluido en la app. */
-export const BUNDLED_CONTENT_VERSION: string = devPack.version;
+export const BUNDLED_CONTENT_VERSION: string = HSK1_PACK.version;
 
+/** Contenido de la v0.1: el paquete HSK 1 con su audio en 4 voces (T076b, RF-11.2). */
 export const loadBundledContent = (): ContentRepository => {
-  const result = loadJsonContentRepository(devPack as ContentPackData);
+  const result = loadJsonContentRepository(HSK1_PACK);
   if (!result.ok) throw new Error(`El contenido incluido no es válido: ${JSON.stringify(result.error)}`);
   return result.value;
 };
@@ -176,8 +173,8 @@ export const createProductionServices = async (): Promise<AppServices> => {
   await migrate(db);
   // RNF-07: en la web, que el navegador no borre los datos por falta de espacio.
   void createPersistence().requestPersistent();
-  // Aún no hay archivos de audio empaquetados: el reproductor responde "missing_audio".
-  const audio = createExpoAudioPlayer(() => null, 'kokoro-zf001');
+  // Audio de HSK 1 empaquetado; si falta en la voz elegida, suena la de por defecto (RF-11.2).
+  const audio = createExpoAudioPlayer((file, voice) => resolveHsk1Audio(file, voice), HSK1_DEFAULT_VOICE);
   const recorder = createExpoRecorder();
   // RNF-09: la interfaz calla mientras se graba o suena el estudio. El modo silencio del
   // teléfono no se puede leer con Expo: se controla con el interruptor "Sonidos" (bitácora).

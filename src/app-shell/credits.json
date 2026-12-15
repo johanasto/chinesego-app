@@ -1,9 +1,29 @@
 {
   "content": [
     {
+      "source": "Temario HSK 2025 (ofou/hsk) + borrador IA",
+      "license": "CC BY-SA 4.0",
+      "items": 300
+    },
+    {
+      "source": "Tatoeba (ejemplos)",
+      "license": "CC BY 2.0 FR",
+      "items": 265
+    },
+    {
+      "source": "borrador IA (ejemplos)",
+      "license": "CC BY-SA 4.0",
+      "items": 143
+    },
+    {
+      "source": "borrador IA",
+      "license": "CC BY-SA 4.0",
+      "items": 99
+    },
+    {
       "source": "semilla del autor",
       "license": "CC BY-SA 4.0",
-      "items": 27
+      "items": 9
     }
   ],
   "sounds": {
@@ -16,7 +36,28 @@
     "origin": "Generados por código (tools/generate-sounds.mjs), sin muestras ni grabaciones de terceros."
   },
   "fonts": "La app usa las letras del sistema del dispositivo; no incluye archivos de fuentes propios.",
-  "voice": null,
+  "voices": [
+    {
+      "name": "Mujer 1",
+      "engine": "Kokoro-82M v1.1-zh",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "Mujer 2",
+      "engine": "MeloTTS-Chinese",
+      "license": "MIT"
+    },
+    {
+      "name": "Hombre 1",
+      "engine": "Kokoro-82M v1.1-zh",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "Hombre 2",
+      "engine": "Kokoro-82M v1.1-zh",
+      "license": "Apache-2.0"
+    }
+  ],
   "libraries": [
     {
       "name": "@expo/metro-runtime",

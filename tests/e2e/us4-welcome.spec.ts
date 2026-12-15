@@ -2,6 +2,13 @@
 import { AxeBuilder } from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 
+import items from '../../content/packs/hsk1/items.json';
+import units from '../../content/packs/hsk1/units.json';
+
+// La prueba de nivel empieza por el primer ítem en orden de estudio del paquete incluido.
+const firstUnit = [...units].sort((a, b) => a.orden - b.orden)[0]!;
+const first = items.find((item) => item.id === firstUnit.items[0])!;
+
 const serious = async (page: Page) =>
   (await new AxeBuilder({ page }).analyze()).violations.filter((v) => v.impact === 'serious' || v.impact === 'critical');
 
@@ -14,11 +21,11 @@ test('"ya sé algo": prueba de nivel, plan y ritmo; lo acertado no sale como nue
   await page.getByRole('button', { name: 'Ya sé algo' }).click();
   await page.getByRole('button', { name: 'Hacer la prueba' }).click();
 
-  // Acierta la primera (没事儿 = "Tranqui, no pasa nada") y responde "No lo sé" al resto.
+  // Acierta la primera y responde "No lo sé" al resto.
   await expect(page.getByText(/^1 de \d+$/)).toBeVisible();
   const total = Number((await page.getByText(/^1 de \d+$/).textContent())?.split(' de ')[1]);
   expect(await serious(page)).toEqual([]);
-  await page.getByRole('button', { name: 'Tranqui, no pasa nada' }).click();
+  await page.getByRole('button', { name: first.es, exact: true }).click();
   for (let i = 1; i < total; i++) await page.getByRole('button', { name: 'No lo sé' }).click();
   await expect(page.getByRole('heading', { name: `Conocías 1 de ${total}` })).toBeVisible();
   await page.getByRole('button', { name: 'Seguir' }).click();
@@ -41,7 +48,7 @@ test('"ya sé algo": prueba de nivel, plan y ritmo; lo acertado no sale como nue
   await page.getByRole('button', { name: 'Ir a Hoy' }).click();
 
   await expect(page.getByText('Tu plan: después de almorzar, en la cocina, a las 14:00.')).toBeVisible();
-  await expect(page.getByText(/· 5 nuevos ·/)).toBeVisible(); // Relajado, y 没事儿 ya no es nuevo
+  await expect(page.getByText(/· 5 nuevos ·/)).toBeVisible(); // Relajado, y el acertado ya no es nuevo
 
   // La bienvenida no vuelve a salir.
   await page.reload();
