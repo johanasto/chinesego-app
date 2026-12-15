@@ -29,6 +29,8 @@ GOLDEN = [
     ("一千", "yì qiān", "yì qiān"),
     ("一万", "yí wàn", "yí wàn"),
     ("二零一一年", "èr líng yī yī nián", "èr líng yī yī nián"),
+    ("一年", "yì nián", "yì nián"),
+    ("一年级", "yī nián jí", "yī nián jí"),
     # 不
     ("不是", "bú shì", "bú shì"),
     ("不好", "bù hǎo", "bù hǎo"),

@@ -30,7 +30,10 @@ NUMERALS = set("零一二三四五六七八九十百千万两")
 # 一 conserva el tono 1 en ordinales y fechas: 第一, 一月, 十一, 一号…
 YI_KEEPS_TONE1_AFTER = NUMERALS | {"第"}
 # …pero 一百, 一千, 一万 cambian (yìbǎi, yìqiān, yíwàn): ahí 一 es una cantidad, no un dígito suelto.
-YI_KEEPS_TONE1_BEFORE = (NUMERALS - set("百千万")) | set("月号日楼层年级")
+# 年 no está: 一年 es «un año» (yì nián). Los años escritos con dígitos (二零一一年) ya
+# conservan el tono por el numeral anterior; 一年级 (primer grado) va aparte.
+YI_KEEPS_TONE1_BEFORE = (NUMERALS - set("百千万")) | set("月号日楼层")
+YI_KEEPS_TONE1_WORDS = ("一年级",)
 # 儿 silábico (no es erhua): 儿子, 女儿…
 SYLLABIC_ER_WORDS = ("儿子", "儿童", "女儿", "婴儿", "幼儿", "孤儿", "健儿", "胎儿", "儿女", "儿科")
 
@@ -115,8 +118,11 @@ def apply_yi_bu(syllables: list[Syllable]) -> None:
         nxt = syllables[index + 1] if index + 1 < len(syllables) else None
         prev = syllables[index - 1] if index > 0 else None
         if syllable.char == "一":
-            ordinal = (prev is not None and prev.char in YI_KEEPS_TONE1_AFTER) or (
-                nxt is not None and nxt.char in YI_KEEPS_TONE1_BEFORE
+            following = "".join(s.char for s in syllables[index : index + 3])
+            ordinal = (
+                (prev is not None and prev.char in YI_KEEPS_TONE1_AFTER)
+                or (nxt is not None and nxt.char in YI_KEEPS_TONE1_BEFORE)
+                or following.startswith(YI_KEEPS_TONE1_WORDS)
             )
             if nxt is None or ordinal:
                 syllable.tone = 1  # final, ordinal o fecha (pypinyin a veces ya lo cambió)
