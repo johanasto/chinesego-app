@@ -201,6 +201,8 @@ nada (quickstart §2.8).
 
 ## Fase 13: Pulido, sistema y aceptación
 
+> **Estado (2026-12-15):** cerrada en lo que no necesita al usuario (T078, T079, T080 y la sesión 1 de T083). Quedan pendientes del usuario T081, T082, la sesión 2 de T083 y T084: necesitan su teléfono o sus cuentas gratuitas de Expo y Cloudflare.
+
 - [x] T078 Matriz de trazabilidad completa (cada RF y RNF con su prueba) en `specs/001-mvp/trazabilidad.md` (RNF-14)
 - [x] T079 [P] Pruebas de sistema web con axe en todas las pantallas, en claro y oscuro, con reducir movimiento y letra al 200 %, en `tests/e2e/a11y.spec.ts` (RNF-10, RNF-13, SC-005)
 - [x] T080 [P] Comprobar que no hay secretos (búsqueda de claves y tokens en el bundle y el repo) en `tools/check-secrets.mjs` (RNF-05)
