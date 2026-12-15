@@ -128,6 +128,27 @@ def kokoro_with_tones(phonemes: str, tones: list[int]) -> str:
     return re.sub(r"[1-5]", lambda _: str(next(it)), phonemes)
 
 
+def hanzi_plan(text: str, syllables: list[str], tones: list[int]) -> list[tuple[str, int] | None]:
+    """Kokoro v1.0 lee hanzi por hanzi: a cada uno le toca su sílaba del plan. El 儿 de un
+    erhua («nǎr» = 哪儿) no tiene sílaba propia: le toca None."""
+    chars = [c for c in text if "\u4e00" <= c <= "\u9fff"]
+    out: list[tuple[str, int] | None] = []
+    k = i = 0
+    while i < len(chars):
+        if k >= len(syllables):
+            raise ToneMismatch(f"{len(chars)} hanzi en {text!r}, {len(syllables)} sílabas en el pinyin")
+        syllable = syllables[k]
+        out.append((syllable, tones[k]))
+        i += 1
+        k += 1
+        if syllable.endswith("r") and syllable != "er" and i < len(chars) and chars[i] == "儿":
+            out.append(None)
+            i += 1
+    if k != len(syllables):
+        raise ToneMismatch(f"{len(chars)} hanzi en {text!r}, {len(syllables)} sílabas en el pinyin")
+    return out
+
+
 def melo_take(phones: list[str], tones: list[int], plan: list[int], syllables: list[str]) -> tuple[list[int], int]:
     """MeloTTS da cada sílaba como un par (inicial, final) con el mismo tono; la puntuación
     lleva tono 0. El erhua sale como un par «EE er» aparte, que toma el tono de su sílaba.

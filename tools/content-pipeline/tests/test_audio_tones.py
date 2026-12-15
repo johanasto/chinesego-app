@@ -5,6 +5,7 @@ import pytest
 from audio_tones import (
     SYLLABLES,
     ToneMismatch,
+    hanzi_plan,
     kokoro_with_tones,
     melo_take,
     melo_with_tones,
@@ -111,3 +112,25 @@ def test_melo_take_uses_only_the_syllables_of_this_sentence():
 def test_melo_take_refuses_more_syllables_than_the_plan():
     with pytest.raises(ToneMismatch):
         melo_take(["_", "n", "i", "h", "ao", "_"], [0, 3, 3, 3, 3, 0], [2], ["ni"])
+
+
+# --- Kokoro v1.0 (zm_yunxi, zm_yunjian): cada hanzi toma su sílaba del plan ---
+
+
+def test_hanzi_plan_one_syllable_per_hanzi_ignoring_punctuation():
+    assert hanzi_plan("你好！", ["ni", "hao"], [2, 3]) == [("ni", 2), ("hao", 3)]
+
+
+def test_hanzi_plan_erhua_absorbs_er_hanzi():
+    assert hanzi_plan("哪儿？", ["nar"], [3]) == [("nar", 3), None]
+    assert hanzi_plan("一点儿", ["yi", "dianr"], [4, 3]) == [("yi", 4), ("dianr", 3), None]
+
+
+def test_hanzi_plan_er_as_its_own_syllable():
+    assert hanzi_plan("女儿", ["nü", "er"], [3, 2]) == [("nü", 3), ("er", 2)]
+
+
+@pytest.mark.parametrize(("text", "syllables"), [("你好", ["ni"]), ("你", ["ni", "hao"])])
+def test_hanzi_plan_mismatch(text, syllables):
+    with pytest.raises(ToneMismatch):
+        hanzi_plan(text, syllables, [3] * len(syllables))
