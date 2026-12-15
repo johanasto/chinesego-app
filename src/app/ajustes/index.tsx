@@ -1,6 +1,6 @@
 // Pantalla "Ajustes" (US7, RF-11, contracts/pantallas.md): todos los campos de Settings.
 // Cada cambio se guarda al momento y se confirma con texto; el tema cambia al instante (RF-16).
-import { Link, useRouter } from 'expo-router';
+import { useRouter } from 'expo-router';
 import { useCallback, useEffect, useState, useSyncExternalStore, type ReactNode } from 'react';
 import { ScrollView, View } from 'react-native';
 
@@ -285,9 +285,9 @@ export default function SettingsScreen() {
 
       <AppSection />
 
-      <Link href="/ajustes/creditos" asChild>
-        <Button label="Créditos y licencias" variant="secondary" />
-      </Link>
+      {/* Botón que navega (no Link asChild): en la web, Link reemplaza el estilo y el
+          botón perdía la altura mínima de 48 px (lo detectó tests/e2e/a11y.spec.ts). */}
+      <Button label="Créditos y licencias" variant="secondary" onPress={() => router.push('/ajustes/creditos')} />
     </ScrollView>
   );
 }

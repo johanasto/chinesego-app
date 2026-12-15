@@ -93,7 +93,7 @@ for (const [index, c] of CASES.entries()) {
 test('créditos y licencias: contenido, sonidos, letras, bibliotecas y aviso de voz (RF-03.3)', async ({ page }) => {
   await skipWelcome(page);
   await page.getByRole('button', { name: 'Ajustes', exact: true }).click();
-  await page.getByRole('link', { name: 'Créditos y licencias' }).click();
+  await page.getByRole('button', { name: 'Créditos y licencias' }).click();
   await expect(page.getByRole('heading', { name: 'Créditos y licencias' })).toBeVisible();
   await expect(page.getByText(/semilla del autor: \d+ frases, licencia CC BY-SA 4\.0/)).toBeVisible();
   await expect(page.getByText(/Licencia CC0 1\.0/)).toBeVisible();

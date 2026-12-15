@@ -202,7 +202,7 @@ nada (quickstart §2.8).
 ## Fase 13: Pulido, sistema y aceptación
 
 - [ ] T078 Matriz de trazabilidad completa (cada RF y RNF con su prueba) en `specs/001-mvp/trazabilidad.md` (RNF-14)
-- [ ] T079 [P] Pruebas de sistema web con axe en todas las pantallas, en claro y oscuro, con reducir movimiento y letra al 200 %, en `tests/e2e/a11y.spec.ts` (RNF-10, RNF-13, SC-005)
+- [x] T079 [P] Pruebas de sistema web con axe en todas las pantallas, en claro y oscuro, con reducir movimiento y letra al 200 %, en `tests/e2e/a11y.spec.ts` (RNF-10, RNF-13, SC-005)
 - [x] T080 [P] Comprobar que no hay secretos (búsqueda de claves y tokens en el bundle y el repo) en `tools/check-secrets.mjs` (RNF-05)
 - [ ] T081 Medir en el teléfono: apertura < 2 s desde la segunda vez, audio < 0,5 s y fluidez, y anotarlo en `docs/mediciones-v0.1.md` (RNF-03)
 - [ ] T082 Build del APK con EAS y despliegue de la web en Cloudflare Pages (requiere las cuentas gratuitas del usuario); descargar la clave y respaldarla en 2 lugares (RNF-08)
