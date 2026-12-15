@@ -8,8 +8,16 @@ import pytest
 import validate
 
 
+VOICES = [
+    {"id": "mujer-1", "nombre": "Mujer 1", "genero": "mujer", "motor": "Kokoro-82M v1.1-zh", "voz_motor": "zf_001",
+     "licencia": "Apache-2.0", "por_defecto": True},
+    {"id": "hombre-1", "nombre": "Hombre 1", "genero": "hombre", "motor": "Kokoro-82M v1.1-zh", "voz_motor": "zm_010",
+     "licencia": "Apache-2.0", "por_defecto": False},
+]
+
+
 def audio(name: str) -> dict:
-    return {"archivo": f"audio/{name}.opus", "duracion_ms": 800, "voz": "prueba", "sintetica": True}
+    return {"archivo": f"audio/{name}.opus", "duracion_ms": {"mujer-1": 800, "hombre-1": 900}, "sintetica": True}
 
 
 def make_item(n: int, unit: str = "hsk1-u01", **overrides) -> dict:
@@ -25,12 +33,17 @@ def make_item(n: int, unit: str = "hsk1-u01", **overrides) -> dict:
     return item
 
 
-def write_pack(tmp_path: pathlib.Path, items: list[dict], units: list[dict], licenses: bool = True) -> pathlib.Path:
-    (tmp_path / "audio").mkdir()
+def write_pack(tmp_path: pathlib.Path, items: list[dict], units: list[dict], licenses: bool = True,
+               voices: list[dict] | None = VOICES) -> pathlib.Path:
     for item in items:
         for a in [item.get("audio")] + [e.get("audio") for e in item.get("ejemplos", [])]:
-            if a:
-                (tmp_path / a["archivo"]).write_bytes(b"x")
+            durations = (a or {}).get("duracion_ms", {})
+            for voice in durations if isinstance(durations, dict) else []:
+                path = tmp_path / "audio" / voice / a["archivo"].removeprefix("audio/")
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_bytes(b"x")
+    if voices is not None:
+        (tmp_path / "voces.json").write_text(json.dumps(voices, ensure_ascii=False), encoding="utf-8")
     (tmp_path / "items.json").write_text(json.dumps(items, ensure_ascii=False), encoding="utf-8")
     (tmp_path / "units.json").write_text(json.dumps(units, ensure_ascii=False), encoding="utf-8")
     if licenses:
@@ -99,8 +112,46 @@ def test_internet_slang_with_review_date_is_valid(tmp_path):
 def test_missing_audio_file_is_reported(tmp_path):
     items = [make_item(i) for i in range(1, 9)]
     pack = write_pack(tmp_path, items, [make_unit([i["id"] for i in items])])
-    (pack / "audio" / "w0001.opus").unlink()
-    assert any("falta el audio" in e for e in validate.validate_pack(pack).errors)
+    (pack / "audio" / "hombre-1" / "w0001.opus").unlink()
+    assert any("falta el audio audio/hombre-1/w0001.opus" in e for e in validate.validate_pack(pack).errors)
+
+
+# --- Voces (RF-11.2) ---------------------------------------------------------------------
+def _pack(tmp_path, items=None, **kwargs):
+    items = items or [make_item(i) for i in range(1, 9)]
+    return validate.validate_pack(write_pack(tmp_path, items, [make_unit([i["id"] for i in items])], **kwargs))
+
+
+def test_pack_with_voices_is_valid(tmp_path):
+    assert _pack(tmp_path).ok
+
+
+def test_missing_voices_file_is_reported(tmp_path):
+    assert any("falta voces.json" in e for e in _pack(tmp_path, voices=None).errors)
+
+
+def test_unknown_voice_is_reported(tmp_path):
+    items = [make_item(i) for i in range(1, 9)]
+    items[0]["audio"]["duracion_ms"]["robot"] = 700
+    assert any("voz desconocida robot" in e for e in _pack(tmp_path, items).errors)
+
+
+def test_audio_without_the_default_voice_is_reported(tmp_path):
+    items = [make_item(i) for i in range(1, 9)]
+    del items[0]["audio"]["duracion_ms"]["mujer-1"]
+    assert any("no tiene la voz por defecto" in e for e in _pack(tmp_path, items).errors)
+
+
+@pytest.mark.parametrize("defaults", [0, 2])
+def test_exactly_one_default_voice(tmp_path, defaults):
+    voices = [dict(v, por_defecto=i < defaults) for i, v in enumerate(VOICES)]
+    assert any("una sola voz por defecto" in e for e in _pack(tmp_path, voices=voices).errors)
+
+
+def test_old_single_voice_audio_is_rejected(tmp_path):
+    items = [make_item(i) for i in range(1, 9)]
+    items[0]["audio"] = {"archivo": "audio/w0001.opus", "duracion_ms": 800, "voz": "x", "sintetica": True}
+    assert not _pack(tmp_path, items).ok
 
 
 def test_missing_licenses_file_is_reported(tmp_path):
@@ -182,7 +233,7 @@ def test_draft_stage_keeps_every_other_rule(tmp_path, change, fragment):
 def test_draft_stage_does_not_look_for_audio_files(tmp_path):
     items = [make_item(i) for i in range(1, 9)]
     pack = write_pack(tmp_path, items, [make_unit([i["id"] for i in items])])
-    (pack / "audio" / "w0001.opus").unlink()
+    (pack / "audio" / "mujer-1" / "w0001.opus").unlink()
     assert validate.validate_pack(pack, audio=False).ok
 
 

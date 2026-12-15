@@ -166,6 +166,40 @@ def validate_units(units: list[dict], items: list[dict], report: Report) -> None
             report.add(item["id"], f"dice unidad {item.get('unidad')} pero está en {placed[item['id']]}")
 
 
+def load_voices(pack_dir: pathlib.Path, report: Report) -> tuple[set[str], str | None]:
+    """Voces del paquete (RF-11.2): ids y la voz por defecto."""
+    path = pack_dir / "voces.json"
+    if not path.is_file():
+        report.add(pack_dir.name, "falta voces.json (RF-11.2)")
+        return set(), None
+    voices = json.loads(path.read_text(encoding="utf-8"))
+    for error in Draft202012Validator(load_schema("voices")).iter_errors(voices):
+        report.add("voces.json", error.message)
+    if not isinstance(voices, list):
+        return set(), None
+    defaults = [v.get("id") for v in voices if isinstance(v, dict) and v.get("por_defecto") is True]
+    if len(defaults) != 1:
+        report.add("voces.json", f"debe haber una sola voz por defecto (hay {len(defaults)})")
+    return {v.get("id") for v in voices if isinstance(v, dict)}, defaults[0] if len(defaults) == 1 else None
+
+
+def validate_audio(pack_dir: pathlib.Path, items: list[dict], report: Report) -> None:
+    """Cada audio existe en cada voz que declara, y siempre en la voz por defecto."""
+    known, default = load_voices(pack_dir, report)
+    for item in items:
+        audios = [item.get("audio")] + [e.get("audio") for e in item.get("ejemplos", [])]
+        for audio in filter(None, audios):
+            name = audio.get("archivo", "").removeprefix("audio/")
+            voices = audio.get("duracion_ms", {}) if isinstance(audio.get("duracion_ms"), dict) else {}
+            if default and voices and default not in voices:
+                report.add(item.get("id", "?"), f"{audio['archivo']} no tiene la voz por defecto ({default})")
+            for voice in voices:
+                if known and voice not in known:
+                    report.add(item.get("id", "?"), f"voz desconocida {voice} en {audio['archivo']}")
+                if not (pack_dir / "audio" / voice / name).is_file():
+                    report.add(item.get("id", "?"), f"falta el audio audio/{voice}/{name}")
+
+
 def validate_pack(pack_dir: pathlib.Path, audio: bool = True) -> Report:
     """audio=False es la etapa "borrador sin audio": no exige el audio ni busca sus archivos."""
     report = Report()
@@ -173,11 +207,8 @@ def validate_pack(pack_dir: pathlib.Path, audio: bool = True) -> Report:
     units = json.loads((pack_dir / "units.json").read_text(encoding="utf-8"))
     validate_items(items, load_schema("item") if audio else without_audio_schema(), report)
     validate_units(units, items, report)
-    for item in items if audio else []:
-        audios = [item.get("audio")] + [e.get("audio") for e in item.get("ejemplos", [])]
-        for audio in filter(None, audios):
-            if not (pack_dir / audio["archivo"]).is_file():
-                report.add(item.get("id", "?"), f"falta el audio {audio['archivo']}")
+    if audio:
+        validate_audio(pack_dir, items, report)
     if not (pack_dir / "LICENSES.md").is_file():
         report.add(pack_dir.name, "falta LICENSES.md (principio XII)")
     return report

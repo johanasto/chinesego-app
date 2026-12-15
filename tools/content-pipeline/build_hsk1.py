@@ -31,6 +31,7 @@ ROOT = HERE.parents[1]
 DRAFTS = HERE / "drafts"
 SEED = ROOT / "content" / "seed" / "chunks-semilla.jsonl"
 OUT = ROOT / "content" / "packs" / "hsk1"
+VOICES_FILE = HERE / "voces.json"  # voces del paquete (RF-11.2); se copia a content/packs/hsk1/
 
 LEVEL_COST = 0.4  # coste extra por cada nivel por encima de 1 al segmentar
 UNKNOWN = 99  # carácter que no forma ninguna palabra del temario (nombres, palabras raras)
@@ -591,7 +592,33 @@ def build(words: list[HskWord], lexicon: Lexicon, glossary: dict[int, dict], chu
     return items, out_units, report
 
 
-def licenses_md(items: list[dict]) -> str:
+def attach_audio(items: list[dict], voices: list[dict], durations: dict[str, dict[str, int]]) -> list[str]:
+    """Pone en cada ítem y ejemplo su audio con la duración en cada voz (RF-11.2).
+
+    Sin el audio de la voz por defecto no se pone nada: la app siempre puede volver a ella.
+    Devuelve los audios que faltan, como «voz: clave»."""
+    default = next(v["id"] for v in voices if v["por_defecto"])
+    missing = []
+    for item in items:
+        targets = [(item["id"], item)] + [(f"{item['id']}-e{n}", ex) for n, ex in enumerate(item["ejemplos"], start=1)]
+        for key, target in targets:
+            found = {v["id"]: durations[v["id"]][key] for v in voices if key in durations.get(v["id"], {})}
+            missing += [f"{v['id']}: {key}" for v in voices if v["id"] not in found]
+            if default in found:
+                target["audio"] = {"archivo": f"audio/{key}.opus", "duracion_ms": found, "sintetica": True}
+    return missing
+
+
+def load_durations(audio_dir: pathlib.Path, voices: list[dict]) -> dict[str, dict[str, int]]:
+    out = {}
+    for voice in voices:
+        path = audio_dir / voice["id"] / "duraciones.json"
+        if path.is_file():
+            out[voice["id"]] = json.loads(path.read_text(encoding="utf-8"))
+    return out
+
+
+def licenses_md(items: list[dict], voices: list[dict] = ()) -> str:
     rows = Counter()
     for item in items:
         rows[(item["fuente"], item["licencia"])] += 1
@@ -613,6 +640,14 @@ def licenses_md(items: list[dict]) -> str:
               "- **Borrador IA**: traducciones, notas de uso, chunks y ejemplos propios, CC BY-SA 4.0. "
               f"Estado de los ítems: `{items[0]['estado'] if items else 'borrador-ia'}` (ver REVISION.md).",
               ""]
+    if voices:
+        lines += ["## Voces", "",
+                  "El audio es voz sintética, generada una vez con TTS locales y libres "
+                  "(`tools/content-pipeline/tts/`). Los tonos siguen el `pinyin_habla` de cada ítem. "
+                  "Cada voz está en `audio/<voz>/`.", ""]
+        lines += [f"- **{v['nombre']}**{' (por defecto)' if v['por_defecto'] else ''}: "
+                  f"{v['motor']} (`{v['voz_motor']}`), {v['licencia']}." for v in voices]
+        lines += [""]
     return "\n".join(lines)
 
 
@@ -646,7 +681,12 @@ def main(argv: list[str] | None = None) -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "items.json").write_text(json.dumps(items, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (OUT / "units.json").write_text(json.dumps(units, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    (OUT / "LICENSES.md").write_text(licenses_md(items), encoding="utf-8")
+    voices = json.loads(VOICES_FILE.read_text(encoding="utf-8"))
+    missing = attach_audio(items, voices, load_durations(OUT / "audio", voices))
+    if missing:
+        print(f"audios que faltan: {len(missing)} (por ejemplo, {missing[0]})")
+    (OUT / "voces.json").write_text(json.dumps(voices, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (OUT / "LICENSES.md").write_text(licenses_md(items, voices), encoding="utf-8")
     print(f"escrito en {OUT.relative_to(ROOT)}")
     return 0
 

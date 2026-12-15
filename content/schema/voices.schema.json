@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "voices.schema.json",
+  "title": "Voces del paquete (RF-11.2)",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$"
+      },
+      "nombre": {
+        "type": "string",
+        "minLength": 1
+      },
+      "genero": {
+        "enum": [
+          "mujer",
+          "hombre"
+        ]
+      },
+      "motor": {
+        "type": "string",
+        "minLength": 1
+      },
+      "voz_motor": {
+        "type": "string",
+        "minLength": 1
+      },
+      "licencia": {
+        "type": "string",
+        "minLength": 1
+      },
+      "por_defecto": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "id",
+      "nombre",
+      "genero",
+      "motor",
+      "voz_motor",
+      "licencia",
+      "por_defecto"
+    ]
+  }
+}

@@ -198,3 +198,37 @@ def test_glossary_reads_optional_doubt():
     assert "duda" not in glossary[1]
     assert glossary[2] == {"es": "ocho", "literal": "ocho", "uso": "uso", "registro": "coloquial", "region": "norte",
                            "duda": "¿Seguro?"}
+
+
+# --- Audio en varias voces (T076, RF-11.2) -----------------------------------------------
+VOICES = [
+    {"id": "kokoro-zf001", "nombre": "Mujer 1", "genero": "mujer", "motor": "Kokoro-82M v1.1-zh",
+     "voz_motor": "zf_001", "licencia": "Apache-2.0", "por_defecto": True},
+    {"id": "melo-zh", "nombre": "Mujer 2", "genero": "mujer", "motor": "MeloTTS-Chinese",
+     "voz_motor": "ZH", "licencia": "MIT", "por_defecto": False},
+]
+
+
+def test_attach_audio_adds_each_voice_duration():
+    items = [{"id": "w1", "ejemplos": [{"hanzi": "a"}, {"hanzi": "b"}]}]
+    durations = {"kokoro-zf001": {"w1": 900, "w1-e1": 2000, "w1-e2": 1500}, "melo-zh": {"w1": 800, "w1-e1": 2100}}
+    missing = b.attach_audio(items, VOICES, durations)
+    assert items[0]["audio"] == {"archivo": "audio/w1.opus", "duracion_ms": {"kokoro-zf001": 900, "melo-zh": 800}, "sintetica": True}
+    assert items[0]["ejemplos"][0]["audio"]["duracion_ms"] == {"kokoro-zf001": 2000, "melo-zh": 2100}
+    assert items[0]["ejemplos"][1]["audio"] == {"archivo": "audio/w1-e2.opus", "duracion_ms": {"kokoro-zf001": 1500}, "sintetica": True}
+    assert missing == ["melo-zh: w1-e2"]
+
+
+def test_attach_audio_leaves_items_without_default_voice_audio_unchanged():
+    items = [{"id": "w1", "ejemplos": [{"hanzi": "a"}]}]
+    missing = b.attach_audio(items, VOICES, {"melo-zh": {"w1": 800, "w1-e1": 900}})
+    assert "audio" not in items[0] and "audio" not in items[0]["ejemplos"][0]
+    assert missing == ["kokoro-zf001: w1", "kokoro-zf001: w1-e1"]
+
+
+def test_licenses_list_the_voices():
+    item = {"fuente": "borrador IA", "licencia": "CC BY-SA 4.0", "estado": "revisado-ia", "ejemplos": []}
+    text = b.licenses_md([item], VOICES)
+    assert "Mujer 1" in text and "Kokoro-82M v1.1-zh (`zf_001`), Apache-2.0" in text
+    assert "MeloTTS-Chinese (`ZH`), MIT" in text
+    assert "voz sintética" in text

@@ -201,18 +201,22 @@
     "audio": {
       "type": "object",
       "additionalProperties": false,
+      "description": "Audio sintético en varias voces (RF-11.2). El archivo de cada voz vive en audio/<voz>/<nombre>.",
       "properties": {
         "archivo": {
           "type": "string",
           "pattern": "^audio/[a-z0-9_-]+\\.(opus|m4a|mp3)$"
         },
         "duracion_ms": {
-          "type": "integer",
-          "minimum": 1
-        },
-        "voz": {
-          "type": "string",
-          "minLength": 1
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "patternProperties": {
+            "^[a-z0-9-]+$": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
         },
         "sintetica": {
           "const": true
@@ -221,7 +225,6 @@
       "required": [
         "archivo",
         "duracion_ms",
-        "voz",
         "sintetica"
       ]
     },
