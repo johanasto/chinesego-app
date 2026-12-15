@@ -177,7 +177,7 @@ export const createProductionServices = async (): Promise<AppServices> => {
   // RNF-07: en la web, que el navegador no borre los datos por falta de espacio.
   void createPersistence().requestPersistent();
   // Aún no hay archivos de audio empaquetados: el reproductor responde "missing_audio".
-  const audio = createExpoAudioPlayer(() => null);
+  const audio = createExpoAudioPlayer(() => null, 'kokoro-zf001');
   const recorder = createExpoRecorder();
   // RNF-09: la interfaz calla mientras se graba o suena el estudio. El modo silencio del
   // teléfono no se puede leer con Expo: se controla con el interruptor "Sonidos" (bitácora).

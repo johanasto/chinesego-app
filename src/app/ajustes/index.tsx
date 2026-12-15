@@ -20,7 +20,9 @@ import {
   type SettingsPatch,
   type StudyPlan,
 } from '../../modules/learner-pace';
+import type { AudioRef, Voice } from '../../modules/curriculum';
 import type { BackupFile, InstallHint } from '../../modules/platform';
+import { VoicePicker, type ListenResult } from '../../modules/speech';
 import { UPDATE_STATUS_TEXT, useUpdateStatus } from '../../modules/updates';
 import { toLocalDate } from '../../shared';
 
@@ -70,7 +72,9 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
 
 export default function SettingsScreen() {
   const router = useRouter();
-  const { auth, pace, onboarding } = useServices();
+  const { auth, pace, onboarding, content, audio } = useServices();
+  const [voices, setVoices] = useState<readonly Voice[]>([]);
+  const [sample, setSample] = useState<AudioRef | null>(null);
   const { settings, update, reload } = usePreferences();
   const [plan, setPlan] = useState<PacePlan | null>(null);
   const [studyPlan, setStudyPlan] = useState<StudyPlan | null>(null);
@@ -80,6 +84,21 @@ export default function SettingsScreen() {
   const [timeError, setTimeError] = useState<string | null>(null);
 
   const loadPlan = useCallback(async () => setPlan(await pace.plan(await auth.currentLearner())), [auth, pace]);
+
+  useEffect(() => {
+    (async () => {
+      setVoices(await content.listVoices());
+      // Muestra de voz (RF-11.2): 你好 si está; si no, el primer ítem con audio.
+      const withAudio = (await content.listItems(1)).filter((item) => item.audio !== null);
+      setSample((withAudio.find((item) => item.hanzi === '你好') ?? withAudio[0])?.audio ?? null);
+    })();
+  }, [content]);
+
+  const listen = async (voice: string): Promise<ListenResult> => {
+    if (!sample) return 'missing';
+    const result = await audio.play(sample, { rate: settings.audioRate, voice });
+    return result.ok ? 'ok' : result.error === 'missing_audio' ? 'missing' : 'failed';
+  };
 
   useEffect(() => {
     (async () => {
@@ -153,6 +172,13 @@ export default function SettingsScreen() {
           options={AUDIO_RATES}
           value={settings.audioRate}
           onChange={(audioRate) => save({ audioRate })}
+          disabled={busy}
+        />
+        <VoicePicker
+          voices={voices}
+          value={settings.voice}
+          onChange={(voice) => save({ voice }, 'Voz guardada. Suena así desde el siguiente audio.')}
+          onListen={listen}
           disabled={busy}
         />
         <ChoiceGroup

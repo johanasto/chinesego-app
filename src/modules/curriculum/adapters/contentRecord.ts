@@ -2,7 +2,7 @@
 // al modelo del dominio. El paquete ya se validó al generarse; aquí se comprueba lo mínimo
 // para no mostrar nunca un ítem roto (defensa en profundidad).
 import { asItemId, asUnitId, err, ok, type Result } from '../../../shared';
-import type { AudioRef, Example, Item, ItemKind, Level, Unit } from '../domain/item';
+import type { AudioRef, Example, Item, ItemKind, Level, Unit, Voice } from '../domain/item';
 
 type Raw = Record<string, unknown>;
 
@@ -21,10 +21,23 @@ const audioFrom = (value: unknown): AudioRef | null => {
   if (!value || typeof value !== 'object') return null;
   const raw = value as Raw;
   const file = str(raw, 'archivo');
-  const durationMs = raw.duracion_ms;
-  const voice = str(raw, 'voz');
-  if (!file || typeof durationMs !== 'number' || !voice) return null;
-  return { file, durationMs, voice, synthetic: true };
+  const durations = raw.duracion_ms;
+  if (!file || !durations || typeof durations !== 'object' || Array.isArray(durations)) return null;
+  const entries = Object.entries(durations as Raw);
+  const valid = entries.every(([, ms]) => typeof ms === 'number' && Number.isFinite(ms) && ms > 0);
+  if (entries.length === 0 || !valid) return null;
+  return { file, durationsMs: Object.fromEntries(entries) as Record<string, number>, synthetic: true };
+};
+
+const GENDERS = new Set(['mujer', 'hombre']);
+
+export const voiceFromRecord = (raw: Raw): Result<Voice, string> => {
+  const [id, name, gender, engine, license] = ['id', 'nombre', 'genero', 'motor', 'licencia'].map((k) => str(raw, k));
+  if (!id || !/^[a-z0-9-]+$/.test(id)) return err('voz sin id válido');
+  if (!name || !engine || !license) return err(`voz ${id}: faltan nombre, motor o licencia`);
+  if (!gender || !GENDERS.has(gender)) return err(`voz ${id}: género`);
+  if (typeof raw.por_defecto !== 'boolean') return err(`voz ${id}: por_defecto`);
+  return ok({ id, name, gender: gender as Voice['gender'], engine, license, isDefault: raw.por_defecto });
 };
 
 const exampleFrom = (value: unknown): Example | null => {

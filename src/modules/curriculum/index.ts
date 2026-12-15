@@ -12,6 +12,8 @@ export {
   type Register,
   type ReviewStatus,
   type Unit,
+  type Voice,
+  type VoiceGender,
 } from './domain/item';
 export { FADE_AFTER_SUCCESSES, pinyinVisibility, type PinyinMode } from './domain/pinyinVisibility';
 export { toneOf, toSyllables, type ItemSyllable, type Tone } from './domain/syllables';

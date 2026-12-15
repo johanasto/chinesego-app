@@ -23,10 +23,10 @@ export function ItemNotices({ item }: { item: Item }) {
   return <ItemTags item={item} compact />;
 }
 
-type AudioProps = { item: Item; audio: AudioPlayerPort; rate: number; autoLabel?: string };
+type AudioProps = { item: Item; audio: AudioPlayerPort; rate: number; voice: string | null; autoLabel?: string };
 
 /** Botón "Escuchar". Si el ítem no tiene audio (paquete de desarrollo), lo dice con texto. */
-export function ListenButton({ item, audio, rate, autoLabel = 'Escuchar' }: AudioProps) {
+export function ListenButton({ item, audio, rate, voice, autoLabel = 'Escuchar' }: AudioProps) {
   const [problem, setProblem] = useState<string | null>(null);
   if (!item.audio) {
     return (
@@ -42,7 +42,7 @@ export function ListenButton({ item, audio, rate, autoLabel = 'Escuchar' }: Audi
         label={autoLabel}
         variant="secondary"
         onPress={async () => {
-          const result = await audio.play(ref, { rate });
+          const result = await audio.play(ref, { rate, voice });
           setProblem(result.ok ? null : 'No se pudo reproducir el audio.');
         }}
       />

@@ -29,6 +29,13 @@ describe('parseSettings', () => {
     ['reminderTime', '24:00', null],
     ['reminderTime', '23:59', '23:59'],
     ['pace', 'turbo', 'estandar'],
+    // Voz (RF-11.2): null = la voz por defecto del paquete.
+    ['voice', 'melo-zh', 'melo-zh'],
+    ['voice', 'kokoro-zm014', 'kokoro-zm014'],
+    ['voice', null, null],
+    ['voice', '', null],
+    ['voice', 'Voz Rara', null],
+    ['voice', 7, null],
   ])('%s = %p → %p', (field, value, expected) => {
     expect(parseSettings({ [field]: value })[field as keyof typeof DEFAULT_SETTINGS]).toBe(expected);
   });

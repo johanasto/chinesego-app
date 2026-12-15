@@ -103,7 +103,7 @@ La lista vive en `content/packs/<paquete>/voces.json`.
 | targetRetention | number | 0.90 | 0.80–0.95 |
 | pinyinMode | `siempre` \| `desvanecido` \| `nunca` | `siempre` | — |
 | audioRate | number | 1.0 | 0.5–1.25 |
-| voice | VoiceId | `kokoro-zf001` | texto `[a-z0-9-]+`; si el paquete no la tiene, suena la voz por defecto |
+| voice | VoiceId \| null | null (= la voz por defecto del paquete) | texto `[a-z0-9-]+`; si el audio no existe en esa voz, suena la de por defecto |
 | theme | `claro` \| `oscuro` \| `auto` | `auto` | — |
 | reduceMotion | boolean | sigue al sistema | — |
 | uiSounds | boolean | true | — |

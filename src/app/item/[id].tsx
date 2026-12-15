@@ -46,7 +46,7 @@ export default function ItemScreen() {
           item={state.detail.item}
           showPinyin={state.detail.showPinyin}
           onPlay={async (ref) => {
-            const result = await audio.play(ref, { rate: state.detail.audioRate });
+            const result = await audio.play(ref, { rate: state.detail.audioRate, voice: state.detail.voice });
             return result.ok ? 'ok' : result.error === 'missing_audio' ? 'missing' : 'failed';
           }}
         />

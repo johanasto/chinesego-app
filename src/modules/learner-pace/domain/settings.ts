@@ -10,6 +10,8 @@ export type Settings = {
   readonly targetRetention: number;
   readonly pinyinMode: PinyinMode;
   readonly audioRate: number;
+  /** Voz del audio (RF-11.2); null = la voz por defecto del paquete. */
+  readonly voice: string | null;
   readonly theme: ThemeSetting;
   readonly reduceMotion: boolean | null; // null = sigue al sistema
   readonly uiSounds: boolean;
@@ -26,6 +28,7 @@ export const DEFAULT_SETTINGS: Settings = {
   targetRetention: 0.9,
   pinyinMode: 'siempre',
   audioRate: 1,
+  voice: null,
   theme: 'auto',
   reduceMotion: null,
   uiSounds: true,
@@ -55,6 +58,7 @@ export const parseSettings = (raw: unknown): Settings => {
     targetRetention: inRange(r.targetRetention, 0.8, 0.95) ? r.targetRetention : d.targetRetention,
     pinyinMode: oneOf(r.pinyinMode, ['siempre', 'desvanecido', 'nunca'] as const) ? r.pinyinMode : d.pinyinMode,
     audioRate: inRange(r.audioRate, 0.5, 1.25) ? r.audioRate : d.audioRate,
+    voice: typeof r.voice === 'string' && /^[a-z0-9-]+$/.test(r.voice) ? r.voice : d.voice,
     theme: oneOf(r.theme, ['claro', 'oscuro', 'auto'] as const) ? r.theme : d.theme,
     reduceMotion: bool(r.reduceMotion) || r.reduceMotion === null ? (r.reduceMotion as boolean | null) : d.reduceMotion,
     uiSounds: bool(r.uiSounds) ? r.uiSounds : d.uiSounds,

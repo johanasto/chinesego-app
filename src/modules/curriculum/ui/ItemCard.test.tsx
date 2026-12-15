@@ -25,7 +25,7 @@ const item = (over: Partial<Item> = {}): Item => ({
   reviewedAt: null,
   source: 'autor',
   license: 'CC BY-SA 4.0',
-  audio: { file: 'audio/c001.opus', durationMs: 900, voice: 'melo-zh', synthetic: true },
+  audio: { file: 'audio/c001.opus', durationsMs: { 'kokoro-zf001': 900 }, synthetic: true },
   examples: [
     {
       hanzi: '没事儿，别担心。',
@@ -34,7 +34,7 @@ const item = (over: Partial<Item> = {}): Item => ({
       es: 'No pasa nada, no te preocupes.',
       source: 'autor',
       license: 'CC BY-SA 4.0',
-      audio: { file: 'audio/c001-e1.opus', durationMs: 1500, voice: 'melo-zh', synthetic: true },
+      audio: { file: 'audio/c001-e1.opus', durationsMs: { 'kokoro-zf001': 1500 }, synthetic: true },
     },
   ],
   unitId: null,

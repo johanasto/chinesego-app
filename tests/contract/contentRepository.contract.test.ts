@@ -87,6 +87,48 @@ describe('ContentRepository · JSON', () => {
     expect(orphan.ok).toBe(false);
   });
 
+  it('lee el audio con la duración de cada voz (RF-11.2)', async () => {
+    const audio = { archivo: 'audio/w0001.opus', duracion_ms: { 'kokoro-zf001': 900, 'melo-zh': 800 }, sintetica: true };
+    const repo = load({ ...pack, items: [record('w0001', { audio })], units: [] });
+    expect((await repo.getItem(asItemId('w0001')))?.audio).toEqual({
+      file: 'audio/w0001.opus',
+      durationsMs: { 'kokoro-zf001': 900, 'melo-zh': 800 },
+      synthetic: true,
+    });
+  });
+
+  it.each([
+    [{ archivo: 'audio/w0001.opus', duracion_ms: 800, voz: 'x', sintetica: true }],
+    [{ archivo: 'audio/w0001.opus', duracion_ms: {}, sintetica: true }],
+    [{ archivo: 'audio/w0001.opus', duracion_ms: { 'melo-zh': -1 }, sintetica: true }],
+  ])('un audio con otro formato se trata como "sin audio" %p', async (audio) => {
+    const repo = load({ ...pack, items: [record('w0001', { audio })], units: [] });
+    expect((await repo.getItem(asItemId('w0001')))?.audio).toBeNull();
+  });
+
+  it('lista las voces del paquete con la de por defecto primero (RF-11.2)', async () => {
+    const voces = [
+      { id: 'melo-zh', nombre: 'Mujer 2', genero: 'mujer', motor: 'MeloTTS-Chinese', voz_motor: 'ZH', licencia: 'MIT', por_defecto: false },
+      { id: 'kokoro-zf001', nombre: 'Mujer 1', genero: 'mujer', motor: 'Kokoro-82M v1.1-zh', voz_motor: 'zf_001', licencia: 'Apache-2.0', por_defecto: true },
+    ];
+    const voices = await load({ ...pack, voices: voces }).listVoices();
+    expect(voices.map((v) => [v.id, v.name, v.gender, v.isDefault])).toEqual([
+      ['kokoro-zf001', 'Mujer 1', 'mujer', true],
+      ['melo-zh', 'Mujer 2', 'mujer', false],
+    ]);
+    expect(voices[1]).toMatchObject({ engine: 'MeloTTS-Chinese', license: 'MIT' });
+  });
+
+  it('un paquete sin voces (desarrollo) no tiene ninguna', async () => {
+    expect(await load(pack).listVoices()).toEqual([]);
+  });
+
+  it('rechaza voces sin una sola por defecto', () => {
+    const v = (id: string, por_defecto: boolean) => ({ id, nombre: id, genero: 'mujer', motor: 'm', voz_motor: 'v', licencia: 'MIT', por_defecto });
+    expect(loadJsonContentRepository({ ...pack, voices: [v('a', false), v('b', false)] }).ok).toBe(false);
+    expect(loadJsonContentRepository({ ...pack, voices: [v('a', true), v('b', true)] }).ok).toBe(false);
+  });
+
   it('carga la semilla del repositorio sin errores (paquete de desarrollo)', async () => {
     const seed = fs.readFileSync(path.join(__dirname, '../../content/seed/chunks-semilla.jsonl'), 'utf8');
     const items = seed.split('\n').filter(Boolean).map((line) => JSON.parse(line) as Record<string, unknown>);

@@ -2,12 +2,13 @@
 import { createAudioPlayer, type AudioPlayer, type AudioSource } from 'expo-audio';
 
 import { err, ok } from '../../../shared';
+import { pickVoice } from '../domain/voice';
 import { clampRate, type AudioPlayerPort } from '../ports/audioPlayer';
 
-/** Traduce la ruta del paquete a un recurso reproducible; null si no está en el dispositivo. */
-export type AudioResolver = (file: string) => AudioSource | null;
+/** Traduce la ruta del paquete y la voz a un recurso reproducible; null si no está en el dispositivo. */
+export type AudioResolver = (file: string, voice: string) => AudioSource | null;
 
-export const createExpoAudioPlayer = (resolve: AudioResolver): AudioPlayerPort => {
+export const createExpoAudioPlayer = (resolve: AudioResolver, defaultVoice: string): AudioPlayerPort => {
   let current: AudioPlayer | null = null;
   const stop = () => {
     current?.pause();
@@ -27,8 +28,9 @@ export const createExpoAudioPlayer = (resolve: AudioResolver): AudioPlayerPort =
     }
   };
   return {
-    play: async (ref, { rate }) => {
-      const source = resolve(ref.file);
+    play: async (ref, { rate, voice }) => {
+      const chosen = pickVoice(Object.keys(ref.durationsMs), voice, defaultVoice);
+      const source = chosen === null ? null : resolve(ref.file, chosen);
       return source ? start(source, rate) : err('missing_audio');
     },
     playRecording: async (uri) => start({ uri }, 1),

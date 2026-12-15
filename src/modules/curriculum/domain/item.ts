@@ -19,11 +19,23 @@ export type ItemFunction =
   | 'tratamiento'
   | 'chengyu';
 
+/** Audio sintético en varias voces (RF-11.2): `durationsMs` dice en qué voces existe. */
 export type AudioRef = {
   readonly file: string;
-  readonly durationMs: number;
-  readonly voice: string;
+  readonly durationsMs: Readonly<Record<string, number>>;
   readonly synthetic: true;
+};
+
+export type VoiceGender = 'mujer' | 'hombre';
+
+/** Una voz del paquete (content/packs/<paquete>/voces.json). */
+export type Voice = {
+  readonly id: string;
+  readonly name: string;
+  readonly gender: VoiceGender;
+  readonly engine: string;
+  readonly license: string;
+  readonly isDefault: boolean;
 };
 
 export type Example = {

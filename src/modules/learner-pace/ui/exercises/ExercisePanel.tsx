@@ -43,7 +43,7 @@ export function ExercisePanel({ exercise, audio, recorder, onAnswer, busy, onOpe
     onAnswer(rating);
   };
   const [revealed, setRevealed] = useState(false);
-  const { item, showPinyin, audioRate } = exercise;
+  const { item, showPinyin, audioRate, voice } = exercise;
 
   const openItem = onOpenItem ? (
     <Button label="Ver ficha completa" variant="secondary" onPress={() => onOpenItem(item.id)} />
@@ -67,7 +67,7 @@ export function ExercisePanel({ exercise, audio, recorder, onAnswer, busy, onOpe
       <ItemHanzi item={item} showPinyin hero />
       <AppText variant="bodyLarge">{item.es}</AppText>
       {item.usage ? <AppText color="textSecondary">{item.usage}</AppText> : null}
-      <ListenButton item={item} audio={audio} rate={audioRate} autoLabel="Escuchar el modelo" />
+      <ListenButton item={item} audio={audio} rate={audioRate} voice={voice} autoLabel="Escuchar el modelo" />
       {openItem}
       <AppText color="textSecondary">¿Qué tal te fue?</AppText>
       <RatingButtons onRate={rate} disabled={busy} />
@@ -84,7 +84,7 @@ export function ExercisePanel({ exercise, audio, recorder, onAnswer, busy, onOpe
 
         {exercise.type === 'audio_to_meaning' ? (
           <View style={{ gap: spacing.md }}>
-            <ListenButton item={item} audio={audio} rate={audioRate} />
+            <ListenButton item={item} audio={audio} rate={audioRate} voice={voice} />
             {!item.audio || showPinyin ? <ItemHanzi item={item} showPinyin={showPinyin} hero /> : null}
             {chosen === null ? <Choices options={exercise.options} correctId={exercise.correctId} chosen={chosen} onChoose={setChosen} /> : null}
             {choiceFeedback}

@@ -29,7 +29,7 @@ const item = (over: Partial<Item> = {}): Item => ({
   reviewedAt: null,
   source: 'autor',
   license: 'CC BY-SA 4.0',
-  audio: { file: 'audio/c001.opus', durationMs: 900, voice: 'melo-zh', synthetic: true },
+  audio: { file: 'audio/c001.opus', durationsMs: { 'kokoro-zf001': 900 }, synthetic: true },
   examples: [],
   unitId: null,
   ...over,
@@ -49,7 +49,7 @@ const inTheme = (ui: ReactElement) =>
     </ThemeProvider>,
   );
 
-const base = { showPinyin: true, audioRate: 1, keepRecordings: false };
+const base = { showPinyin: true, audioRate: 1, voice: null, keepRecordings: false };
 
 describe('ExercisePanel', () => {
   it('audio → significado: acertar muestra "correcto" y califica "bien"', async () => {
@@ -58,11 +58,20 @@ describe('ExercisePanel', () => {
     const exercise: SessionExercise = { ...base, type: 'audio_to_meaning', item: item(), options, correctId: 'c001' };
     await inTheme(<ExercisePanel exercise={exercise} audio={audio.player} recorder={createFakeRecorder().recorder} onAnswer={onAnswer} />);
     await fireEvent.press(screen.getByRole('button', { name: 'Escuchar' }));
-    expect(audio.played).toEqual([{ file: 'audio/c001.opus', rate: 1 }]);
+    expect(audio.played).toEqual([{ file: 'audio/c001.opus', rate: 1, voice: 'kokoro-zf001' }]);
     await fireEvent.press(screen.getByRole('button', { name: 'Tranqui, no pasa nada' }));
     expect(screen.getByText('¡Bien! Es correcto.')).toBeTruthy();
     await fireEvent.press(screen.getByRole('button', { name: 'Continuar' }));
     expect(onAnswer).toHaveBeenCalledWith('good');
+  });
+
+  it('el audio suena con la voz elegida en Ajustes (RF-11.2)', async () => {
+    const audio = createFakeAudioPlayer();
+    const twoVoices = item({ audio: { file: 'audio/c001.opus', durationsMs: { 'kokoro-zf001': 900, 'melo-zh': 800 }, synthetic: true } });
+    const exercise: SessionExercise = { ...base, voice: 'melo-zh', type: 'audio_to_meaning', item: twoVoices, options, correctId: 'c001' };
+    await inTheme(<ExercisePanel exercise={exercise} audio={audio.player} recorder={createFakeRecorder().recorder} onAnswer={jest.fn()} />);
+    await fireEvent.press(screen.getByRole('button', { name: 'Escuchar' }));
+    expect(audio.played).toEqual([{ file: 'audio/c001.opus', rate: 1, voice: 'melo-zh' }]);
   });
 
   it('audio → significado: fallar califica "otra vez" y enseña la respuesta', async () => {
@@ -179,7 +188,7 @@ describe('ExercisePanel', () => {
       expect(audio.played).toEqual([{ file: 'fake://grabacion-1', rate: 1 }]);
       await fireEvent.press(screen.getByRole('button', { name: 'Ya lo dije: ver respuesta' }));
       await fireEvent.press(screen.getByRole('button', { name: 'Escuchar el modelo' }));
-      expect(audio.played.at(-1)).toEqual({ file: 'audio/c001.opus', rate: 1 });
+      expect(audio.played.at(-1)).toEqual({ file: 'audio/c001.opus', rate: 1, voice: 'kokoro-zf001' });
       // Se puede volver a escuchar la propia voz después de ver la respuesta, para comparar.
       expect(screen.getByRole('button', { name: 'Escuchar mi voz' })).toBeTruthy();
       await fireEvent.press(screen.getByRole('button', { name: 'Bien' }));

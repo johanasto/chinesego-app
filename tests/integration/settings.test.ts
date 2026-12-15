@@ -69,6 +69,16 @@ describe('Ajustes (US7)', () => {
     expect(await w.service.get(L)).toMatchObject({ theme: 'oscuro', pinyinMode: 'nunca', audioRate: 0.75, uiSounds: false });
   });
 
+  it('guarda la voz elegida y vuelve a la de por defecto con null (RF-11.2)', async () => {
+    const w = await world();
+    expect((await w.service.get(L)).voice).toBeNull();
+    expect(isOk(await w.service.update(L, { voice: 'kokoro-zm014' }))).toBe(true);
+    expect((await w.service.get(L)).voice).toBe('kokoro-zm014');
+    expect(await w.service.update(L, { voice: 'Voz Rara' })).toEqual({ ok: false, error: { kind: 'invalid', fields: ['voice'] } });
+    expect(isOk(await w.service.update(L, { voice: null }))).toBe(true);
+    expect((await w.service.get(L)).voice).toBeNull();
+  });
+
   it('un valor fuera de rango no guarda nada y dice qué campo falla', async () => {
     const w = await world();
     const result = await w.service.update(L, { theme: 'oscuro', targetRetention: 0.99, minDaysPerWeek: 0 });

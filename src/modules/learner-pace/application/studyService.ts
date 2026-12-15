@@ -15,6 +15,8 @@ import { buildExerciseView, type ExerciseView } from './exerciseView';
 export type SessionExercise = ExerciseView & {
   readonly showPinyin: boolean;
   readonly audioRate: number;
+  /** Voz elegida (RF-11.2); null = la voz por defecto del paquete. */
+  readonly voice: string | null;
   /** RF-07a.1: por defecto las grabaciones se borran al terminar la actividad. */
   readonly keepRecordings: boolean;
 };
@@ -117,7 +119,7 @@ export const createStudyService = (deps: StudyDeps): StudyService => {
         cards.get(session.learnerId, item.id),
       ]);
       const showPinyin = pinyinVisibility(prefs.pinyinMode, card?.successCount ?? 0);
-      return { ...buildExerciseView(activity, item, sameLevel, `${session.id}:${index}`), showPinyin, audioRate: prefs.audioRate, keepRecordings: prefs.keepRecordings };
+      return { ...buildExerciseView(activity, item, sameLevel, `${session.id}:${index}`), showPinyin, audioRate: prefs.audioRate, voice: prefs.voice, keepRecordings: prefs.keepRecordings };
     },
 
     answer: async ({ learnerId, sessionId, index, rating, elapsedMs }) => {

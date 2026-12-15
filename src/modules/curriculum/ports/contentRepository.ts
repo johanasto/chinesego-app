@@ -1,5 +1,5 @@
 import type { ItemId, Result } from '../../../shared';
-import type { Item, Level, Unit } from '../domain/item';
+import type { Item, Level, Unit, Voice } from '../domain/item';
 
 /**
  * Contenido de solo lectura (contracts/puertos.md). Elegir qué ítems son "nuevos" para un
@@ -11,6 +11,8 @@ export interface ContentRepository {
   listItems(level: Level): Promise<readonly Item[]>;
   listUnits(level: Level): Promise<readonly Unit[]>;
   contentVersion(): Promise<string>;
+  /** Voces del audio (RF-11.2), la de por defecto primero; vacío si el paquete no trae audio. */
+  listVoices(): Promise<readonly Voice[]>;
 }
 
 export type ContentLoadError = { readonly kind: 'invalid_record'; readonly id: string; readonly reason: string };
