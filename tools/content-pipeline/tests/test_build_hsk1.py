@@ -232,3 +232,10 @@ def test_licenses_list_the_voices():
     assert "Mujer 1" in text and "Kokoro-82M v1.1-zh (`zf_001`), Apache-2.0" in text
     assert "MeloTTS-Chinese (`ZH`), MIT" in text
     assert "voz sintética" in text
+
+
+def test_pack_version_depends_only_on_the_content():
+    a = b.pack_version([{"id": "w1"}], [{"id": "u1"}])
+    assert a == b.pack_version([{"id": "w1"}], [{"id": "u1"}])
+    assert a != b.pack_version([{"id": "w2"}], [{"id": "u1"}])
+    assert a.startswith("hsk1-") and len(a) == len("hsk1-") + 10

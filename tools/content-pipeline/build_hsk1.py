@@ -609,6 +609,14 @@ def attach_audio(items: list[dict], voices: list[dict], durations: dict[str, dic
     return missing
 
 
+def pack_version(items: list[dict], units: list[dict]) -> str:
+    """Versión del paquete: cambia solo si cambia el contenido (va en los respaldos)."""
+    import hashlib
+
+    data = json.dumps([items, units], ensure_ascii=False, sort_keys=True).encode("utf-8")
+    return "hsk1-" + hashlib.sha256(data).hexdigest()[:10]
+
+
 def load_durations(audio_dir: pathlib.Path, voices: list[dict]) -> dict[str, dict[str, int]]:
     out = {}
     for voice in voices:
@@ -679,12 +687,13 @@ def main(argv: list[str] | None = None) -> int:
     if report.errors:
         return 1
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "items.json").write_text(json.dumps(items, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    (OUT / "units.json").write_text(json.dumps(units, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     voices = json.loads(VOICES_FILE.read_text(encoding="utf-8"))
     missing = attach_audio(items, voices, load_durations(OUT / "audio", voices))
     if missing:
         print(f"audios que faltan: {len(missing)} (por ejemplo, {missing[0]})")
+    (OUT / "items.json").write_text(json.dumps(items, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (OUT / "units.json").write_text(json.dumps(units, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (OUT / "meta.json").write_text(json.dumps({"version": pack_version(items, units)}) + "\n", encoding="utf-8")
     (OUT / "voces.json").write_text(json.dumps(voices, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (OUT / "LICENSES.md").write_text(licenses_md(items, voices), encoding="utf-8")
     print(f"escrito en {OUT.relative_to(ROOT)}")
