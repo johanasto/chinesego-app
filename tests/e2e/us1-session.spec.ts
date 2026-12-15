@@ -7,6 +7,15 @@ import { answerOne, progress, skipWelcome } from './support';
 const seriousViolations = async (page: Page) =>
   (await new AxeBuilder({ page }).analyze()).violations.filter((v) => v.impact === 'serious' || v.impact === 'critical');
 
+test('sin terminar la sesión, "fin" no la da por completada y vuelve a Hoy (D-02)', async ({ page }) => {
+  await skipWelcome(page);
+  // D-01: Hoy ya no dice que el contenido es de prueba y sin audio.
+  await expect(page.getByText(/sin audio todavía/)).toHaveCount(0);
+  await page.goto('/sesion/fin');
+  await expect(page.getByRole('button', { name: 'Empezar sesión' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: '¡Sesión completada!' })).toHaveCount(0);
+});
+
 test('sesión completa sin conexión, con guardar y salir a mitad y retomar', async ({ page, context }) => {
   await skipWelcome(page);
 

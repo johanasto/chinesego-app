@@ -73,9 +73,6 @@ export default function TodayScreen() {
       {state.kind === 'ready' && state.backupDue ? <BackupReminder /> : null}
       {state.kind === 'ready' ? <TodayCard session={state.session} tomorrow={state.tomorrow} onStart={() => router.push('/sesion')} /> : null}
 
-      <AppText color="textSecondary" variant="caption">
-        Versión de prueba: contenido de la semilla, sin audio todavía.
-      </AppText>
       <Button label="Mi progreso" variant="secondary" onPress={() => router.push('/progreso')} />
       <Button label="Ajustes" variant="secondary" onPress={() => router.push('/ajustes')} />
       <Button label="Prueba técnica (T003)" variant="secondary" onPress={() => router.push('/spike')} />

@@ -206,7 +206,7 @@ nada (quickstart §2.8).
 - [x] T080 [P] Comprobar que no hay secretos (búsqueda de claves y tokens en el bundle y el repo) en `tools/check-secrets.mjs` (RNF-05)
 - [ ] T081 Medir en el teléfono: apertura < 2 s desde la segunda vez, audio < 0,5 s y fluidez, y anotarlo en `docs/mediciones-v0.1.md` (RNF-03)
 - [ ] T082 Build del APK con EAS y despliegue de la web en Cloudflare Pages (requiere las cuentas gratuitas del usuario); descargar la clave y respaldarla en 2 lugares (RNF-08)
-- [ ] T083 Prueba exploratoria guiada (2 sesiones de 45 min, con su informe) en `docs/exploratoria-v0.1.md`
+- [ ] T083 Prueba exploratoria guiada (2 sesiones de 45 min, con su informe) en `docs/exploratoria-v0.1.md` — sesión 1 hecha (2026-12-15); falta la sesión 2 con el usuario
 - [ ] T084 Aceptación del usuario: lista de 8 pasos de docs/estrategia-pruebas.md §10 en su teléfono; defectos en `docs/defectos.md`; salida según SC-008
 
 ---

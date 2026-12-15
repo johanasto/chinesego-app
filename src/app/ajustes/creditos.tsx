@@ -40,7 +40,7 @@ export default function CreditsScreen() {
         </AppText>
         {credits.content.map((c) => (
           <AppText key={`${c.source}-${c.license}`}>
-            {c.source}: {c.items} {c.items === 1 ? 'frase' : 'frases'}, licencia {c.license}.
+            {c.source}: {c.items} {c.items === 1 ? 'ítem' : 'ítems'}, licencia {c.license}.
           </AppText>
         ))}
       </Card>

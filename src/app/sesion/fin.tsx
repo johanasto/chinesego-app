@@ -18,6 +18,12 @@ export default function SessionEndScreen() {
     (async () => {
       const learner = await auth.currentLearner();
       const session = await study.today(learner);
+      // Si se llega aquí sin haber terminado la sesión (enlace directo, historial), no se
+      // celebra nada: se vuelve a Hoy (defecto D-02 de docs/defectos.md).
+      if (session.status !== 'completed') {
+        router.replace('/');
+        return;
+      }
       const count = (kind: string) => session.activities.filter((a) => a.kind === kind).length;
       // US6: sellos estampados en esta sesión (nada si se ocultan, RF-19).
       const stamped = session.startedAt === null ? [] : await progress.stampedSince(learner, session.startedAt);
@@ -31,13 +37,15 @@ export default function SessionEndScreen() {
         stamped,
       });
     })();
-  }, [auth, study, progress, feedback]);
+  }, [auth, study, progress, feedback, router]);
 
   return (
     <ScrollView contentContainerStyle={{ flexGrow: 1, justifyContent: 'center', padding: spacing.xl, gap: spacing.lg }}>
-      <AppText variant="display" accessibilityRole="header">
-        ¡Sesión completada!
-      </AppText>
+      {summary ? (
+        <AppText variant="display" accessibilityRole="header">
+          ¡Sesión completada!
+        </AppText>
+      ) : null}
       {summary ? (
         <Card>
           <View style={{ gap: spacing.sm }}>
