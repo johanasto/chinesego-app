@@ -73,7 +73,7 @@ def main(plan_file: str, audio_dir: str, voice_id: str, voice: str, repo: str = 
             audio = [r.audio.numpy() for r in tts.generate_from_tokens(phonemes, voice=voice, speed=1.0)]
             wav = pathlib.Path(tmp) / f"{entry['key']}.wav"
             sf.write(wav, audio[0] if len(audio) == 1 else __import__("numpy").concatenate(audio), 24000)
-            durations[entry["key"]] = to_opus(wav, out_dir / f"{entry['key']}.opus")
+            durations[entry["key"]] = to_opus(wav, out_dir / f"{entry['key']}.opus", trim=repo == REPO_V10)
             if len(durations) % 10 == 0:
                 save_durations(out_dir, durations, warnings)
     save_durations(out_dir, durations, warnings, final=True)
