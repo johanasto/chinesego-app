@@ -13,7 +13,7 @@ headless con la emulación de Pixel 7 (412 × 915), en tema claro y oscuro, rama
 | D-02 | "Fin de sesión" celebraba una sesión no terminada | media | alta | RF-10, RF-11.1 | corregido |
 | D-03 | Botón "Créditos y licencias" de 26 px de alto | media | alta | RNF-13 | corregido |
 | D-04 | Créditos llamaba "frases" a las palabras | baja | media | RF-03.3 | corregido |
-| D-05 | El botón "Prueba técnica (T003)" sale en Hoy | media | alta | Supuestos de la spec | nuevo: decide el usuario |
+| D-05 | El botón "Prueba técnica (T003)" sale en Hoy | media | alta | Supuestos de la spec | corregido |
 | D-06 | Los enlaces directos abren pantallas sin pasar la bienvenida | baja | baja | RF-01 | nuevo |
 | D-07 | Pruebas e2e intermitentes al correr todas juntas | baja | media | RF-17c, RF-11 | corregido |
 
@@ -57,13 +57,12 @@ headless con la emulación de Pixel 7 (412 × 915), en tema claro y oscuro, rama
 - **Esperado:** según los supuestos de la spec, la prueba de la curva de tono "no forma
   parte de la app publicada".
 - **Obtenido:** un botón "Prueba técnica (T003)" abre `/spike`.
-- **[NECESITA CLARIFICACIÓN]:** el usuario todavía necesita esa pantalla para hacer la
-  prueba de un día en su teléfono. Opciones:
-  - (a) quitar el botón antes de publicar y dejar la pantalla solo en la build de
-    desarrollo;
-  - (b) dejarlo hasta hacer la prueba y quitarlo después.
-
-  No se cambia sin el OK del usuario.
+- **Decisión del usuario (2026-12-15):** quitar el botón.
+- **Corrección:** se quitó el botón y se borró la pantalla `src/app/spike.tsx`. Su propio
+  comentario decía que se borraría cuando la US5 tuviera el grabador real, y ya lo tiene.
+  Lo que comprobaba (SQLite, altavoz y grabación) lo cubre ahora la app real, y en el
+  teléfono lo cubre la lista de aceptación (T084, pasos 2 y 4).
+- **Prueba:** `tests/e2e/us1-session.spec.ts` comprueba que Hoy no tiene el botón.
 
 ### D-06 — Enlaces directos sin bienvenida
 - **Pasos:** en un navegador limpio, abrir `/sesion`, `/progreso`, `/ajustes` o

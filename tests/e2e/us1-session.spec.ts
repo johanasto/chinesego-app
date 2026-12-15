@@ -11,6 +11,8 @@ test('sin terminar la sesión, "fin" no la da por completada y vuelve a Hoy (D-0
   await skipWelcome(page);
   // D-01: Hoy ya no dice que el contenido es de prueba y sin audio.
   await expect(page.getByText(/sin audio todavía/)).toHaveCount(0);
+  // D-05: la prueba técnica (T003) no va en la app publicada.
+  await expect(page.getByRole('button', { name: /Prueba técnica/ })).toHaveCount(0);
   await page.goto('/sesion/fin');
   await expect(page.getByRole('button', { name: 'Empezar sesión' })).toBeVisible();
   await expect(page.getByRole('heading', { name: '¡Sesión completada!' })).toHaveCount(0);

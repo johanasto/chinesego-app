@@ -75,7 +75,6 @@ export default function TodayScreen() {
 
       <Button label="Mi progreso" variant="secondary" onPress={() => router.push('/progreso')} />
       <Button label="Ajustes" variant="secondary" onPress={() => router.push('/ajustes')} />
-      <Button label="Prueba técnica (T003)" variant="secondary" onPress={() => router.push('/spike')} />
     </ScrollView>
   );
 }
