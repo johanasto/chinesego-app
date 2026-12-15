@@ -51,7 +51,22 @@ Tipos base:
 | source / license | string | Tatoeba: `CC BY 2.0 FR` + id de la frase |
 
 ### AudioRef
-`{ file: string, durationMs: number, voice: string, synthetic: true }`
+`{ file: string, durationsMs: Record<VoiceId, number>, synthetic: true }`
+
+- `file` es el nombre lógico (`audio/w147.opus`). El archivo real de cada voz vive en
+  `audio/<voz>/w147.opus`.
+- `durationsMs` dice en qué voces existe el audio y cuánto dura en cada una.
+- En los archivos de contenido: `{ archivo, duracion_ms: { <voz>: ms }, sintetica: true }`.
+
+### Voces (RF-11.2)
+| VoiceId | Nombre visible | Motor y voz | Licencia |
+|---|---|---|---|
+| `kokoro-zf001` | Mujer 1 (por defecto) | Kokoro-82M v1.1-zh, `zf_001` | Apache-2.0 |
+| `melo-zh` | Mujer 2 | MeloTTS-Chinese (única voz china) | MIT |
+| `kokoro-zm010` | Hombre 1 | Kokoro-82M v1.1-zh, `zm_010` | Apache-2.0 |
+| `kokoro-zm014` | Hombre 2 | Kokoro-82M v1.1-zh, `zm_014` | Apache-2.0 |
+
+La lista vive en `content/packs/<paquete>/voces.json`.
 
 ### Unit
 | Campo | Tipo | Regla |
@@ -88,6 +103,7 @@ Tipos base:
 | targetRetention | number | 0.90 | 0.80–0.95 |
 | pinyinMode | `siempre` \| `desvanecido` \| `nunca` | `siempre` | — |
 | audioRate | number | 1.0 | 0.5–1.25 |
+| voice | VoiceId | `kokoro-zf001` | texto `[a-z0-9-]+`; si el paquete no la tiene, suena la voz por defecto |
 | theme | `claro` \| `oscuro` \| `auto` | `auto` | — |
 | reduceMotion | boolean | sigue al sistema | — |
 | uiSounds | boolean | true | — |

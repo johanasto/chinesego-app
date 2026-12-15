@@ -346,8 +346,13 @@ la web sin reinstalar.
 - **RF-16**: Temas Claro (月白), Oscuro (黛) y Automático; el cambio DEBE ser instantáneo
   y recordarse.
 - **RF-11**: Ajustes: ritmo, jerga de internet (suspende sin borrar), pinyin, velocidad
-  de audio, retención, tema, reducir movimiento, sonidos, vibración, días mínimos por
+  de audio, voz, retención, tema, reducir movimiento, sonidos, vibración, días mínimos por
   semana, ocultar constancia y hora del recordatorio.
+- **RF-11.2**: El audio de estudio DEBE existir en 4 voces sintéticas (2 de mujer y 2 de
+  hombre) y el estudiante DEBE poder elegir una en Ajustes, con una muestra para
+  escucharla. El cambio vale desde el siguiente audio. Si un audio no existe en la voz
+  elegida, suena la voz por defecto. (Cambio del 2026-12-15, pedido por el usuario para
+  probar las voces en el teléfono; ver la bitácora.)
 - **RF-11.1**: Los sonidos y vibraciones de interfaz DEBEN seguir la tabla de
   docs/design-system.md, respetar el modo silencio y callar mientras se graba o suena
   audio de estudio.
@@ -441,7 +446,8 @@ la web sin reinstalar.
 - Dispositivo principal: el teléfono Android del usuario; la web se usa en el PC y,
   opcionalmente, en iPhone instalada en la pantalla de inicio.
 - Sin cuentas ni sincronización en la v0.1; el respaldo es manual (exportar/importar).
-- El audio es una voz sintética generada una vez con un TTS local y libre.
+- El audio es sintético, generado una vez con TTS locales y libres (Kokoro y MeloTTS),
+  en 4 voces a elegir (RF-11.2).
 - La semana va de lunes a domingo en la hora local del teléfono.
 - Valores por defecto: ritmo Estándar; N = 5 días por semana; un día cuenta con ≥ 1
   repaso o ≥ 2 minutos; sello al 80 % recordado; prueba inicial de 30 ítems; pinyin
