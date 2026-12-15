@@ -56,8 +56,10 @@
     "export:web": "expo export -p web && workbox generateSW workbox-config.js",
     "test:e2e": "npm run export:web && playwright test",
     "content:validate": "node tools/py.mjs tools/content-pipeline/validate.py",
-    "check": "npm run typecheck && npm run lint && npm run arch && npm run test",
-    "content:test": "node tools/py.mjs -m pytest -q tools/content-pipeline/tests"
+    "check": "npm run typecheck && npm run lint && npm run arch && npm run secrets && npm run tools:test && npm run test",
+    "content:test": "node tools/py.mjs -m pytest -q tools/content-pipeline/tests",
+    "secrets": "node tools/check-secrets.mjs",
+    "tools:test": "node --test tools/check-secrets.test.mjs"
   },
   "private": true,
   "engines": {
